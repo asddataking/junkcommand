@@ -17,6 +17,7 @@ import {
   LocationServices,
 } from "@/components/locations/LocationSections";
 import Link from "next/link";
+import { HotTubCityCallout } from "@/components/shared/HotTubCityCallout";
 import { CityServiceLinks } from "@/components/shared/CityServiceLinks";
 
 function Sidebar({ location }: { location: LocationPage }) {
@@ -61,6 +62,7 @@ function EditorialLayout({ location }: { location: LocationPage }) {
             <LocationNearby location={location} />
             <LocationMap location={location} />
             <LocationReviews location={location} />
+            <HotTubCityCallout cityName={location.name} />
             <LocationFaqs location={location} />
           </div>
           <Sidebar location={location} />
@@ -89,6 +91,7 @@ function SplitLayout({ location }: { location: LocationPage }) {
               <LocationMap location={location} />
             </div>
             <LocationReviews location={location} />
+            <HotTubCityCallout cityName={location.name} />
             <LocationFaqs location={location} />
           </div>
           <Sidebar location={location} />
@@ -115,6 +118,7 @@ function GalleryLayout({ location }: { location: LocationPage }) {
             <LocationNearby location={location} compact />
             <LocationMap location={location} />
             <LocationReviews location={location} />
+            <HotTubCityCallout cityName={location.name} />
             <LocationFaqs location={location} narrow />
           </div>
           <Sidebar location={location} />

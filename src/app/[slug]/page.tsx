@@ -11,6 +11,8 @@ import {
 import { JsonLd } from "@/components/seo/JsonLd";
 import { SiteShell } from "@/components/layout/SiteShell";
 import { ServicePageContent } from "@/components/pages/ServicePageContent";
+import { HotTubPageContent } from "@/components/pages/HotTubPageContent";
+import { HOT_TUB_OG_IMAGE } from "@/data/hot-tub-page";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -28,7 +30,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: service.metaTitle,
     description: service.metaDescription,
     path: `/${service.slug}`,
-    image: service.image,
+    image: service.slug === "hot-tub-removal" ? HOT_TUB_OG_IMAGE : service.image,
     imageAlt: service.imageAlt,
   });
 }
@@ -56,7 +58,11 @@ export default async function ServiceSlugPage({ params }: Props) {
           getBreadcrumbSchema(crumbs),
         ]}
       />
-      <ServicePageContent service={service} />
+      {service.slug === "hot-tub-removal" ? (
+        <HotTubPageContent service={service} />
+      ) : (
+        <ServicePageContent service={service} />
+      )}
     </SiteShell>
   );
 }
