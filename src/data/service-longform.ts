@@ -1,6 +1,11 @@
 /** Unique local body copy for kept service pages. Rendered in SSR HTML. */
 
 export const SERVICE_LONGFORM: Record<string, string[]> = {
+  "property-cleanout": [
+    "A property cleanout is the job where the whole building has to be emptied, not one room or one bulky piece. It might be a house that has to be cleared before a sale, a rental that has to be turned before the next tenant, a home that has filled up past what the family can sort, or a place being emptied after a move. Junk Command is a veteran-owned, family-operated crew based in Port Huron, and these jobs are part of our regular work across St. Clair County and the Blue Water Area.",
+    "This page covers four kinds of property cleanouts. Landlords and property managers can start with [rental property cleanouts](#rental-property-cleanouts). Families and owners emptying a full house can go to [whole-home cleanouts](#whole-home-cleanouts). Jobs where a home has become packed with belongings are covered under [hoarding cleanouts](#hoarding-cleanouts). Garages, basements, sheds, and other outbuildings are under [basements, garages, and outbuildings](#outbuildings).",
+    "Every property cleanout starts the same way. You send photos or ask for a walkthrough, we talk through what stays and what leaves, and you approve the price before we load. Nothing is priced from a menu. The number depends on how much space the load takes in the truck and how hard it is to reach. If the property belongs to a family member who has passed away, an [estate cleanout](/estate-cleanout) is the same work with extra care for the family. If it is a single space, a [garage cleanout](/garage-cleanout) may be all you need.",
+  ],
   "furniture-removal": [
     "Furniture removal in Port Huron is rarely a one-box job. Older homes around Military Street, Pine Grove, and Lakeside have tight stair turns, plaster corners, and doorways that will not accept a sectional on the first try. River-town ranches in Marysville and Fort Gratiot township houses off Lakeshore Road have the opposite problem: long carries from a finished basement or a garage that was never meant to be a furniture warehouse. Junk Command is the local crew that treats those layouts as everyday work, not a special trip from Detroit.",
     "We haul sofas, sectionals, recliners, mattresses, box springs, bed frames, dressers, dining sets, desks, bookshelves, and broken pieces that will not sell. If the item is in usable shape, we route it toward donation when a local partner can take it. If it is water-damaged, torn, or past saving, it leaves with the rest of the load. You do not need to disassemble everything first. Tell us about stairs, tight halls, and whether the piece is on a second floor when you send photos so we can plan the crew.",
@@ -52,6 +57,8 @@ export const SERVICE_LONGFORM: Record<string, string[]> = {
 
 export type ServiceDetailSection = {
   heading: string;
+  /** Optional anchor id; sections with an id appear in the page's "On this page" list. */
+  id?: string;
   paragraphs: string[];
   /** Optional section photo. Stock or generic images only; never captioned as a Junk Command job. */
   image?: string;
@@ -60,6 +67,49 @@ export type ServiceDetailSection = {
 
 /** Extra H2 sections for service pages that need more than the intro. */
 export const SERVICE_DETAIL_SECTIONS: Record<string, ServiceDetailSection[]> = {
+  "property-cleanout": [
+    {
+      heading: "RENTAL PROPERTY CLEANOUTS",
+      id: "rental-property-cleanouts",
+      paragraphs: [
+        "Landlords and property managers call Junk Command when a tenant has moved out and left furniture, mattresses, appliances, bags, and boxes behind, or when a unit has to be emptied before the next move-in. Send photos of each room and the exterior, and tell us how we get in: a lockbox, a key, or someone meeting the crew. If you manage several units, send photos of each so we can plan one route instead of several trips.",
+        "Junk Command handles the haul, not the paperwork. Please make sure you have the legal right to clear the unit before we arrive. Once that is settled, we remove what is left, load it, and leave the unit broom-clean so the cleaners, painters, and repair crews can start.",
+      ],
+    },
+    {
+      heading: "WHOLE-HOME CLEANOUTS",
+      id: "whole-home-cleanouts",
+      paragraphs: [
+        "A whole-home cleanout covers everything from the attic to the basement, plus the garage and any sheds. It is the right fit when a house is being sold, handed over, or emptied after a move. Walk the property with us, by photo or in person, and tell us what stays. Set aside keepsakes, documents, jewelry, cash, and anything else you do not want hauled before the crew arrives.",
+        "The size of the house and the amount of stuff decide whether the job takes one visit or several. We will tell you which from the photos. Junk Command can sort donation-worthy items when you ask and route them to local partners. We do not clean, repair, or appraise. If something needs a specialist, we will say so.",
+      ],
+    },
+    {
+      heading: "HOARDING CLEANOUTS",
+      id: "hoarding-cleanouts",
+      paragraphs: [
+        "Hoarding situations need patience and privacy. Junk Command crews do not comment on what they see and do not judge the people involved. Many families work alongside us to save sentimental items while we haul the rest, and we are happy to stage the work in phases when a large job is easier to handle in steps.",
+        "Tell us what you can about the property when you reach out: how much of each room is full, whether stairs or walkways are blocked, whether there are animals, and whether any floors feel soft. That helps us plan the crew and keeps everyone safe. If conditions call for specialized remediation, we will tell you upfront rather than after we arrive.",
+      ],
+    },
+    {
+      heading: "BASEMENTS, GARAGES, AND OUTBUILDINGS",
+      id: "outbuildings",
+      paragraphs: [
+        "Property cleanouts often include more than the house. Basements, attics, garages, sheds, and barns can hold years of stored items. Include them in your photos so the quote covers the whole job. If the garage is the only space that needs work, see [garage cleanouts](/garage-cleanout).",
+        "Junk Command removes the contents of these spaces. We do not tear down sheds or buildings. If a structure has to come down, tell us when you book and we will tell you what we can and cannot take on.",
+      ],
+    },
+    {
+      heading: "WHO SHOWS UP",
+      image: "/images/dan-gage-luna.webp",
+      imageAlt:
+        "Dan, Gage, and Luna of Junk Command in front of the crew truck and trailer",
+      paragraphs: [
+        "Junk Command is veteran owned and family operated, based in Port Huron. When you book a property cleanout, you get a local crew you can call or text at [810-242-0429](tel:+18102420429), and we work from your photos so the plan is clear before we arrive.",
+      ],
+    },
+  ],
   "hot-tub-removal": [
     {
       heading: "HOW HOT TUB REMOVAL WORKS",

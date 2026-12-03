@@ -29,6 +29,7 @@ const ICON_MAP: Record<string, LucideIcon> = {
   "couch-removal": Sofa,
   "garage-cleanout": Warehouse,
   "basement-cleanout": Home,
+  "property-cleanout": Home,
   "estate-cleanout": Building2,
   "storage-unit-cleanout": Package,
   "hoarder-cleanout": Truck,

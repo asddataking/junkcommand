@@ -67,8 +67,38 @@ export function ServicePageContent({ service }: { service: Service }) {
               </div>
             )}
 
+            {detailSections.some((section) => section.id) ? (
+              <nav
+                aria-label="On this page"
+                className="rounded-[2px] border border-[rgba(0,135,255,0.3)] bg-card p-5"
+              >
+                <h2 className="font-display text-xl tracking-[0.08em] text-white">
+                  ON THIS PAGE
+                </h2>
+                <ul className="mt-3 grid gap-2 sm:grid-cols-2">
+                  {detailSections
+                    .filter((section) => section.id)
+                    .map((section) => (
+                      <li key={section.id}>
+                        <a
+                          href={`#${section.id}`}
+                          className="text-sm text-bright transition-colors hover:text-white"
+                        >
+                          {section.heading.charAt(0) +
+                            section.heading.slice(1).toLowerCase()}
+                        </a>
+                      </li>
+                    ))}
+                </ul>
+              </nav>
+            ) : null}
+
             {detailSections.map((section) => (
-              <div key={section.heading}>
+              <div
+                key={section.heading}
+                id={section.id}
+                className={section.id ? "scroll-mt-24" : undefined}
+              >
                 <h2 className="font-display text-3xl tracking-[0.06em] text-white sm:text-4xl">
                   {section.heading}
                 </h2>
@@ -181,8 +211,13 @@ export function ServicePageContent({ service }: { service: Service }) {
             </div>
 
             <CtaBanner
-              title={`NEED ${service.shortTitle.toUpperCase()} GONE?`}
-              description={`Junk Command removes ${service.shortTitle.toLowerCase()} across Port Huron and St. Clair County. Get your free estimate now.`}
+              title={
+                service.ctaTitle ?? `NEED ${service.shortTitle.toUpperCase()} GONE?`
+              }
+              description={
+                service.ctaDescription ??
+                `Junk Command removes ${service.shortTitle.toLowerCase()} across Port Huron and St. Clair County. Get your free estimate now.`
+              }
               className="border-x border-[rgba(0,135,255,0.25)]"
               ctaPosition={`${service.slug}_mid`}
               pageType="service_page"
