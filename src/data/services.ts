@@ -19,6 +19,9 @@ export type Service = {
   relatedSlugs: string[];
   startingPrice?: string;
   extraRelatedLinks?: { label: string; href: string; description: string }[];
+  /** Optional overrides for the mid-page CTA banner when the default noun reads awkwardly. */
+  ctaTitle?: string;
+  ctaDescription?: string;
 };
 
 export const SERVICES: Service[] = [
@@ -448,6 +451,107 @@ export const SERVICES: Service[] = [
     startingPrice: "Volume-based",
   },
   {
+    slug: "property-cleanout",
+    title: "Property Cleanouts",
+    shortTitle: "Property Cleanout",
+    metaTitle: "Property Cleanouts in Port Huron & St. Clair County, MI | Junk Command",
+    metaDescription:
+      "Property cleanouts for homes, rentals, hoarding situations, and whole-home cleanouts in Port Huron and St. Clair County. Free photo estimate. Call 810-242-0429.",
+    h1: "Property Cleanouts in Port Huron & St. Clair County, MI",
+    eyebrow: "Rentals. Whole Homes. Hoarding.",
+    intro:
+      "When a whole property has to be emptied, Junk Command clears it room by room: rentals after a move-out, full houses, and hoarding situations handled with discretion.",
+    description:
+      "Junk Command is a veteran-owned, family-operated crew based in Port Huron. We handle property cleanouts for owners, landlords, property managers, realtors, and families across St. Clair County and the Blue Water Area, including rental property cleanouts, hoarding cleanouts, and whole-home cleanouts.",
+    image: "/images/dan-gage-luna.webp",
+    imageAlt:
+      "Dan, Gage, and Luna of Junk Command standing in front of the crew truck and trailer",
+    benefits: [
+      "Rental, whole-home, and hoarding cleanouts in one place",
+      "Photo estimate first, price approved before we load",
+      "Discreet crews and no judgment on any job",
+      "Multi-day and multi-unit jobs are welcome",
+    ],
+    process: [
+      {
+        title: "Send photos or book a walkthrough",
+        description:
+          "Show us each room, the garage, the basement, and the outbuildings. Tell us what stays and what goes.",
+      },
+      {
+        title: "Approve the plan and price",
+        description:
+          "We confirm the scope, the schedule, and the price before anything goes on the trailer.",
+      },
+      {
+        title: "We empty the property",
+        description:
+          "The crew clears it out, loads it, hauls it away, and leaves the space broom-clean.",
+      },
+    ],
+    whatWeTake: [
+      "Furniture and mattresses",
+      "Appliances and electronics",
+      "Boxes, bags, and household contents",
+      "Items left behind by tenants",
+      "Basement and attic clutter",
+      "Garage, shed, and outbuilding contents",
+      "Yard and outdoor items",
+      "Damaged goods and general junk",
+    ],
+    faqs: [
+      {
+        question: "What counts as a property cleanout?",
+        answer:
+          "A property cleanout is a job where a whole house, rental unit, or property needs its contents removed, not just a few bulky items. It can include the garage, basement, attic, and any outbuildings. Junk Command hauls the contents away. We do not demolish or repair the structure.",
+      },
+      {
+        question: "Do you handle hoarding cleanouts?",
+        answer:
+          "Yes. Junk Command treats hoarding cleanouts with privacy and no judgment, and large jobs can be phased over more than one visit. If a property has conditions that need specialized remediation, we will tell you upfront.",
+      },
+      {
+        question: "Can you clear a rental after a tenant moves out?",
+        answer:
+          "Yes. Landlords and property managers send photos of the unit and we haul out what was left behind. Please confirm you have the legal right to clear the unit before we arrive. Junk Command handles the haul, not notices or legal steps.",
+      },
+      {
+        question: "How do I get a price for a property cleanout?",
+        answer:
+          "Send photos or request a free estimate. Pricing depends on how much space the load takes in the truck, plus access such as stairs, distance, and parking. You approve the price before we load.",
+      },
+      {
+        question: "Do you clean or repair the property afterward?",
+        answer:
+          "No. Junk Command removes the contents and leaves the space broom-clean. Deep cleaning, repairs, and restoration are separate trades.",
+      },
+      {
+        question: "Which areas do you serve for property cleanouts?",
+        answer:
+          "Port Huron, Fort Gratiot, Marysville, Kimball Township, St. Clair, Marine City, and Smiths Creek, plus Romeo, Imlay City, and Lapeer on routes we already run.",
+      },
+    ],
+    relatedSlugs: ["estate-cleanout", "garage-cleanout", "furniture-removal"],
+    startingPrice: "Custom quote",
+    ctaTitle: "READY TO CLEAR A PROPERTY?",
+    ctaDescription:
+      "Junk Command handles property cleanouts across Port Huron and St. Clair County. Send photos and get your free estimate now.",
+    extraRelatedLinks: [
+      {
+        label: "Estate Cleanouts",
+        href: "/estate-cleanout",
+        description:
+          "Settling a loved one's home? An estate cleanout is a property cleanout handled with extra care for families, executors, and realtors.",
+      },
+      {
+        label: "Downsizing & Home Transitions",
+        href: "/downsizing-moving",
+        description:
+          "Moving into a smaller place and keeping some of the furniture? Start on our downsizing page.",
+      },
+    ],
+  },
+  {
     slug: "estate-cleanout",
     title: "Estate Cleanouts",
     shortTitle: "Estate",
@@ -516,6 +620,12 @@ export const SERVICES: Service[] = [
     relatedSlugs: ["garage-cleanout", "furniture-removal", "appliance-removal"],
     startingPrice: "Custom quote",
     extraRelatedLinks: [
+      {
+        label: "Property Cleanouts",
+        href: "/property-cleanout",
+        description:
+          "Clearing a rental, a full house, or a hoarding situation that is not an estate? See our property cleanout page.",
+      },
       {
         label: "Downsizing & Home Transitions",
         href: "/downsizing-moving",

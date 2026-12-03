@@ -9,6 +9,7 @@ export const KEPT_SERVICE_SLUGS = [
   "appliance-removal",
   "hot-tub-removal",
   "swing-set-trampoline-disassembly-removal",
+  "property-cleanout",
   "estate-cleanout",
   "construction-debris-removal",
   "garage-cleanout",
@@ -54,6 +55,7 @@ export const KEPT_PAGES: {
     label: "Swing Set & Trampoline Disassembly",
     group: "services",
   },
+  { path: "/property-cleanout", label: "Property Cleanouts", group: "services" },
   { path: "/estate-cleanout", label: "Estate Cleanouts", group: "services" },
   { path: "/garage-cleanout", label: "Garage Cleanouts", group: "services" },
   {
