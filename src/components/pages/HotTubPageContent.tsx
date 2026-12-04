@@ -7,6 +7,7 @@ import {
   HOT_TUB_ANCHOR_AREAS,
   HOT_TUB_INCLUDED,
   HOT_TUB_NOT_INCLUDED,
+  HOT_TUB_PREP,
   HOT_TUB_PHOTOS,
   HOT_TUB_PATH,
 } from "@/data/hot-tub-page";
@@ -146,6 +147,7 @@ export function HotTubPageContent({ service }: { service: Service }) {
 
             <div id="included" className="scroll-mt-28">
               <h2 className={H2}>WHAT&apos;S INCLUDED</h2>
+              <p className="mt-4 leading-relaxed text-muted">{HOT_TUB_PREP}</p>
               <ul className="mt-6 grid gap-4 sm:grid-cols-2">
                 {HOT_TUB_INCLUDED.map((item) => (
                   <li

@@ -869,7 +869,7 @@ export const SERVICES: Service[] = [
     benefits: [
       "Gate, side yard, deck, and stair access planned from photos",
       "Cut-up, haul-away, and disposal handled by one crew",
-      "Prep guidance for power and water before we arrive",
+      "Please have power and plumbing disconnected before your appointment.",
       "You approve the quote before we cut or load anything",
     ],
     process: HOT_TUB_PROCESS,

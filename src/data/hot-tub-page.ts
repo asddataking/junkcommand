@@ -27,7 +27,7 @@ export const HOT_TUB_PHOTOS = [
     label: "Removal",
     caption: "Shell and components come apart on site.",
     src: "/images/hot-tub/hot-tub-teardown-in-progress.webp",
-    alt: "Hot tub with its cabinet panels cut away, exposing insulation and plumbing, while a crew member works beside it",
+    alt: "Hot tub with its cabinet panels cut away, exposing insulation and interior components, while a crew member works beside it",
     width: 810,
     height: 1080,
   },
@@ -60,12 +60,12 @@ export const HOT_TUB_PROCESS = [
   {
     title: "Plan the visit",
     description:
-      "We confirm a day that fits the property. Gates, stairs, and tight side yards are the details that shape the plan, so mention them up front.",
+      "We confirm a day that fits the property. Gates, stairs, and tight side yards are the details that shape the plan, so mention them up front. Please have power and plumbing disconnected before your appointment.",
   },
   {
     title: "Take it apart",
     description:
-      "The cabinet, shell, and plumbing are broken down on site so the pieces can move through the available path.",
+      "The cabinet and shell are broken down on site so the pieces can move through the available path.",
   },
   {
     title: "Haul it and clear the space",
@@ -74,12 +74,10 @@ export const HOT_TUB_PROCESS = [
   },
 ];
 
+export const HOT_TUB_PREP =
+  "Please have power and plumbing disconnected before your appointment.";
+
 export const HOT_TUB_INCLUDED = [
-  {
-    title: "Disconnect",
-    description:
-      "Hardwired power is disconnected by a qualified electrician before we arrive, and the tub should be drained. On site we separate the tub from its plumbing and equipment as part of taking it apart.",
-  },
   {
     title: "Cut-up",
     description:
@@ -140,9 +138,9 @@ export const HOT_TUB_FAQS = [
       "Yes. A tub that is still full of water is much heavier and unsafe to move, and standing water on the path makes the work harder. Empty it and leave the area around it as clear as you can. If the drain valve has failed or you cannot empty it, say so when you call.",
   },
   {
-    question: "Who disconnects the electrical and plumbing?",
+    question: "What should be ready before the crew arrives?",
     answer:
-      "Have a qualified electrician disconnect hardwired power before removal, and shut power off at the breaker before we arrive. Close water valves and cap lines you can safely reach. Junk Command hauls the tub. We are not your electrical or plumbing contractor, so confirm who handles the disconnect when you arrange the quote.",
+      "Drain the tub and leave the area around it as clear as you can. Please have power and plumbing disconnected before your appointment.",
   },
   {
     question: "How do a gate and a side yard affect hot tub removal?",
@@ -177,7 +175,7 @@ export const HOT_TUB_FAQS = [
   {
     question: "Do I need a permit to remove a hot tub?",
     answer:
-      "Hauling a drained, disconnected above-ground spa is usually a junk-removal job, not a new installation. A permit or association notice is more likely when a deck, surround, or in-ground structure comes out with the tub, and those rules vary by city, township, and HOA. Junk Command does not pull permits, so check with your local office or association if a structure is being demolished.",
+      "Hauling a drained above-ground spa is usually a junk-removal job, not a new installation. A permit or association notice is more likely when a deck, surround, or in-ground structure comes out with the tub, and those rules vary by city, township, and HOA. Junk Command does not pull permits, so check with your local office or association if a structure is being demolished.",
   },
   {
     question: "Why is a hot tub usually handled by a hauler instead of set at the curb?",
