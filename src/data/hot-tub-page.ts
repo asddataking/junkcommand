@@ -98,31 +98,55 @@ export const HOT_TUB_INCLUDED = [
 export const HOT_TUB_NOT_INCLUDED =
   "Removing the hot tub does not include the concrete pad, a deck, or a built-in surround unless we talk about it before the visit. Tell us if you want that work quoted too.";
 
-/** New anchor sections for towns that do not (yet) have a Junk Command city page. */
+/** Featured coverage towns, each linked to its Junk Command city page. */
 export const HOT_TUB_ANCHOR_AREAS = [
-  {
-    id: "fraser",
-    name: "Fraser",
-    detail: "Fraser, Macomb County",
-    jcPath: null as string | null,
-  },
-  {
-    id: "troy",
-    name: "Troy",
-    detail: "Troy, Oakland County",
-    jcPath: null as string | null,
-  },
   {
     id: "clinton-township",
     name: "Clinton Township",
     detail: "Clinton Township, Macomb County",
-    jcPath: null as string | null,
+    jcPath: "/service-areas/clinton-township" as string | null,
   },
   {
     id: "lapeer",
     name: "Lapeer",
     detail: "Lapeer, Lapeer County",
     jcPath: "/service-areas/lapeer" as string | null,
+  },
+  {
+    id: "burton",
+    name: "Burton",
+    detail: "Burton, Genesee County",
+    jcPath: "/service-areas/burton" as string | null,
+  },
+  {
+    id: "grand-blanc",
+    name: "Grand Blanc",
+    detail: "Grand Blanc, Genesee County",
+    jcPath: "/service-areas/grand-blanc" as string | null,
+  },
+  {
+    id: "marine-city",
+    name: "Marine City",
+    detail: "Marine City, St. Clair County",
+    jcPath: "/service-areas/marine-city" as string | null,
+  },
+  {
+    id: "algonac",
+    name: "Algonac",
+    detail: "Algonac, St. Clair County",
+    jcPath: "/service-areas/algonac" as string | null,
+  },
+  {
+    id: "lexington",
+    name: "Lexington",
+    detail: "Lexington, Sanilac County",
+    jcPath: "/service-areas/lexington" as string | null,
+  },
+  {
+    id: "port-sanilac",
+    name: "Port Sanilac",
+    detail: "Port Sanilac, Sanilac County",
+    jcPath: "/service-areas/port-sanilac" as string | null,
   },
 ];
 

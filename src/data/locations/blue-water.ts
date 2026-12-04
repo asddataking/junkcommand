@@ -622,64 +622,71 @@ export const BLUE_WATER_LOCATIONS: LocationPage[] = [
     regionId: "blue-water",
     layout: "editorial",
     eyebrow: "Serving Algonac",
-    metaTitle: "Junk Removal Algonac MI | Junk Command",
+    metaTitle: "Junk Removal in Algonac, MI | Junk Command",
     metaDescription:
-      "Need junk removal in Algonac, Michigan? Junk Command hauls furniture, appliances, and cottage clutter for river and canal properties. Get a free estimate.",
+      "Junk removal in Algonac, St. Clair County, on the lower St. Clair River. Furniture, appliances, garage and property cleanouts, and hot tub removal. Free photo estimate.",
     h1: "Junk Removal in Algonac, MI",
     heroIntro:
-      "Algonac junk removal often involves cottages, canal homes, garages, and boat-season clutter tucked away for years. Junk Command provides full-service hauling throughout the lower St. Clair River and Flats area.",
+      "Junk Command provides junk removal in Algonac, a St. Clair County river town south of Marine City. Send photos of the furniture, appliances, garage or cottage items, or hot tub you need hauled. You approve the price before we load.",
     localIntro: [
-      "Algonac is shaped by the river, canals, marinas, and a mix of year-round homes and seasonal places. M-29 and Pointe Tremble Road, the downtown boardwalk, and neighborhoods toward the Flats all produce the same problem: bulky items that are awkward to move around decks, sheds, and waterfront parking.",
-      "Outdoor furniture, grills, dock boxes, garage shelves, cottage mattresses, and old appliances are typical. Soft ground, deck routes, and detached garages change how we stage the truck, so a couple of photos of the path matter as much as photos of the pile.",
-      "If you are opening a cottage, closing a season, or listing a canal home, we can combine [furniture removal](/furniture-removal) with a [garage cleanout](/garage-cleanout) in one visit. We also serve [Marine City](/service-areas/marine-city) and [New Baltimore](/service-areas/new-baltimore) on neighboring water routes.",
+      "Algonac sits on the lower St. Clair River in St. Clair County, along M-29, south of [Marine City](/service-areas/marine-city). The town has year-round homes and seasonal places near the river and canals, so parking, decks, and the path from the house to the truck are useful details to include with your photos.",
+      "Junk Command is based in Port Huron and serves Algonac as a lower-river service-area stop, not a local storefront. We haul household furniture, mattresses, appliances, boxed clutter, and garage overflow. [Furniture removal](/furniture-removal) and [appliance removal](/appliance-removal) can usually share one visit. Larger piles are a [garage cleanout](/garage-cleanout) or [property cleanout](/property-cleanout). A spa is [hot tub removal](/hot-tub-removal).",
+      "Pricing is the same published model as the rest of the site: Curbside Command starts at $99 when qualifying items are already outside, full-service Command starts at $129 when we carry items out, and larger loads are quoted by truck volume. Nearby indexed pages include [Marine City](/service-areas/marine-city), [St. Clair](/service-areas/st-clair), and [Port Huron](/service-areas/port-huron).",
     ],
-    featuredServiceSlugs: [...SERVICE_PRESETS.waterfront],
+    localContext: {
+      municipality:
+        "City of Algonac, St. Clair County, Michigan, on the lower St. Clair River and M-29, south of Marine City.",
+      neighborhoods:
+        "Homes and seasonal places near the river, canals, and M-29. Tell us about parking, a deck, or a long carry when you send photos.",
+      landmarks:
+        "Algonac is commonly described by the St. Clair River, the M-29 corridor, and its place on the route south of Marine City. If a road or landmark helps us find the property, include it with the photos.",
+      disposal:
+        "City curbside programs have their own bulk rules. Items still inside, cottage or garage cleanouts, appliances, and hot tubs are the jobs Junk Command quotes from photos.",
+    },
+    featuredServiceSlugs: [
+      "furniture-removal",
+      "appliance-removal",
+      "garage-cleanout",
+      "estate-cleanout",
+      "hot-tub-removal",
+      "property-cleanout",
+    ],
     servicesIntro:
-      "Algonac customers call for cottage furniture, [appliance removal](/appliance-removal), patio and yard items, and [estate cleanouts](/estate-cleanout) when a waterfront property changes hands. [Yard debris removal](/yard-debris-removal) can be included when it is mixed with household junk and not a standalone landscaping job.",
-    cleanoutHeading: "More Than Just Junk Pickup",
+      "Algonac pickups are quoted for [furniture removal](/furniture-removal), [appliance removal](/appliance-removal), [garage cleanouts](/garage-cleanout), [property cleanouts](/property-cleanout), and [hot tub removal](/hot-tub-removal).",
+    cleanoutHeading: "Garage, Cottage, and Property Cleanouts",
     cleanoutBody: [
-      "Waterfront and canal properties collect seasonal gear in sheds, garages, and spare rooms. When it is time to sell, rent, or simply use the space again, Junk Command can clear the household side of that pile — furniture, appliances, boxed clutter, and outdoor junk.",
-      "We help with inherited cottages, rental turnovers, moving cleanouts, and whole-property jobs. We ask about decks, lawns, and parking so the work does not tear up the route to the truck.",
+      "If a garage, cottage, or house needs more than a few bulky items removed, send photos of each area and the path to the truck. We quote by volume and access, and you approve the price before we load.",
+      "We haul what you want gone and leave the space broom-clean. We do not do repairs or deep cleaning.",
     ],
-    midCtaTitle: "Got Junk in Algonac?",
+    midCtaTitle: "Need Junk Gone in Algonac?",
     midCtaDescription:
-      "Cottage furniture, garage shelves, or a whole-property cleanout — send photos and Junk Command will quote a pickup on the lower river route.",
-    nearbySlugs: [
-      "marine-city",
-      "anchorville",
-      "chesterfield",
-      "new-baltimore",
-    ],
+      "Send photos of the items and the path out. Junk Command will quote an Algonac pickup before we load.",
+    nearbySlugs: ["marine-city", "st-clair", "marysville", "port-huron"],
     faqs: [
       {
-        question: "Do you serve canal and waterfront homes in Algonac?",
+        question: "Do you serve canal and riverfront homes in Algonac?",
         answer:
-          "Yes. Tell us about parking, decks, and whether the truck can get close. We plan the carry so lawns and dock areas are respected.",
+          "Yes, we serve Algonac as a service area. Tell us about parking, decks, and whether a truck can get close so we can plan the carry from the photos.",
       },
       {
-        question: "Can you haul patio furniture and household junk together?",
+        question: "How much does junk removal cost in Algonac?",
         answer:
-          "Yes. Mixed outdoor and indoor loads are common in Algonac, especially around seasonal turnovers.",
+          "Volume and access set the price. Curbside Command starts at $99. Full-service Command starts at $129. You approve the price before we load.",
       },
       {
-        question: "How are Algonac jobs priced?",
+        question: "Do I have to move items to the curb first?",
         answer:
-          "By volume, weight, and access. Long carries from a canal home can affect the quote. Photos of the items and the path out help.",
+          "No. If items are safely accessible, we remove them from the home, garage, or yard.",
       },
       {
-        question: "Do I need to be there?",
+        question: "How do I get a quote?",
         answer:
-          "Someone should confirm what goes, or leave clear written instructions. We do not guess on keepers.",
-      },
-      {
-        question: "How soon can you come?",
-        answer:
-          "Algonac is on our lower-river route. Same-day or next-day service may be available depending on the schedule.",
+          "Use the free estimate form on this page or text photos to 810-242-0429.",
       },
     ],
     images: buildLocationImages(
       "Algonac",
-      "the St. Clair River and Anchor Bay area",
+      "the St. Clair River",
       "waterfront",
     ),
   },

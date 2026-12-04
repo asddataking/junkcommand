@@ -196,6 +196,31 @@ export const LOCATION_GEO: Record<string, LocationGeo> = {
     longitude: -82.918,
     searchName: "Macomb County",
   },
+  "clinton-township": {
+    latitude: 42.587,
+    longitude: -82.92,
+    searchName: "Clinton Township",
+    aliases: ["Clinton Charter Township"],
+    zips: ["48035", "48036", "48038"],
+  },
+  burton: {
+    latitude: 42.9995,
+    longitude: -83.6163,
+    searchName: "Burton",
+    zips: ["48509", "48519", "48529"],
+  },
+  "grand-blanc": {
+    latitude: 42.9275,
+    longitude: -83.63,
+    searchName: "Grand Blanc",
+    zips: ["48439"],
+  },
+  "port-sanilac": {
+    latitude: 43.4311,
+    longitude: -82.5424,
+    searchName: "Port Sanilac",
+    zips: ["48469"],
+  },
 };
 
 export function getLocationGeo(slug: string): LocationGeo | undefined {

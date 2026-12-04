@@ -26,6 +26,12 @@ export const KEPT_CITY_SLUGS = [
   "romeo",
   "imlay-city",
   "lapeer",
+  "clinton-township",
+  "burton",
+  "grand-blanc",
+  "algonac",
+  "lexington",
+  "port-sanilac",
 ] as const;
 
 export type KeptPath =
@@ -98,6 +104,20 @@ export const KEPT_PAGES: {
   { path: "/service-areas/romeo", label: "Romeo", group: "areas" },
   { path: "/service-areas/imlay-city", label: "Imlay City", group: "areas" },
   { path: "/service-areas/lapeer", label: "Lapeer", group: "areas" },
+  {
+    path: "/service-areas/clinton-township",
+    label: "Clinton Township",
+    group: "areas",
+  },
+  { path: "/service-areas/burton", label: "Burton", group: "areas" },
+  { path: "/service-areas/grand-blanc", label: "Grand Blanc", group: "areas" },
+  { path: "/service-areas/algonac", label: "Algonac", group: "areas" },
+  { path: "/service-areas/lexington", label: "Lexington", group: "areas" },
+  {
+    path: "/service-areas/port-sanilac",
+    label: "Port Sanilac",
+    group: "areas",
+  },
   { path: "/about", label: "About", group: "company" },
   { path: "/contact", label: "Contact", group: "company" },
   {
@@ -148,7 +168,6 @@ const SERVICE_REDIRECTS: RedirectRule[] = [
 const CITY_REDIRECTS: RedirectRule[] = [
   { source: "/service-areas/kimball", destination: "/service-areas/kimball-township" },
   { source: "/service-areas/clyde-township", destination: "/service-areas/kimball-township" },
-  { source: "/service-areas/algonac", destination: "/service-areas/st-clair" },
   { source: "/service-areas/new-baltimore", destination: "/service-areas/st-clair" },
   { source: "/service-areas/chesterfield", destination: "/service-areas/st-clair" },
   { source: "/service-areas/lenox-township", destination: "/service-areas/marysville" },
@@ -158,7 +177,6 @@ const CITY_REDIRECTS: RedirectRule[] = [
   { source: "/service-areas/armada", destination: "/service-areas/marysville" },
   { source: "/service-areas/yale", destination: "/service-areas/port-huron" },
   { source: "/service-areas/croswell", destination: "/service-areas/port-huron" },
-  { source: "/service-areas/lexington", destination: "/service-areas/port-huron" },
   { source: "/service-areas/emmett", destination: "/service-areas/kimball-township" },
   { source: "/service-areas/capac", destination: "/service-areas/port-huron" },
   { source: "/service-areas/attica", destination: "/service-areas/port-huron" },

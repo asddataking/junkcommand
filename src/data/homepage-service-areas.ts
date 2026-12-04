@@ -9,6 +9,12 @@ export const HOMEPAGE_SERVICE_AREAS = [
   { name: "Romeo", slug: "romeo" },
   { name: "Imlay City", slug: "imlay-city" },
   { name: "Lapeer", slug: "lapeer" },
+  { name: "Clinton Township", slug: "clinton-township" },
+  { name: "Burton", slug: "burton" },
+  { name: "Grand Blanc", slug: "grand-blanc" },
+  { name: "Algonac", slug: "algonac" },
+  { name: "Lexington", slug: "lexington" },
+  { name: "Port Sanilac", slug: "port-sanilac" },
 ] as const;
 
 /** Linked cities for the homepage "Serving the Blue Water Area" section */
@@ -35,8 +41,16 @@ export const SCHEMA_SERVICE_AREAS = [
   "Romeo",
   "Imlay City",
   "Lapeer",
+  "Clinton Township",
+  "Burton",
+  "Grand Blanc",
+  "Algonac",
+  "Lexington",
+  "Port Sanilac",
   "St. Clair County",
   "Lapeer County",
   "Macomb County",
+  "Genesee County",
+  "Sanilac County",
   "Blue Water Area",
 ] as const;

@@ -58,11 +58,15 @@ export const LOCATION_REGIONS: LocationRegion[] = [
     name: "Also Served",
     heading: "Also Served",
     description:
-      "Additional towns and townships on our regular Blue Water, Sanilac, and county-line routes.",
+      "Additional towns on our Blue Water, Sanilac, Macomb, and Genesee routes.",
     slugs: [
       "yale",
       "croswell",
       "lexington",
+      "port-sanilac",
+      "clinton-township",
+      "burton",
+      "grand-blanc",
       "anchorville",
       "emmett",
       "clyde-township",

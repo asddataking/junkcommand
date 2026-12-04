@@ -105,30 +105,68 @@ export const ALSO_SERVED_LOCATIONS: LocationPage[] = [
     regionId: "also-served",
     layout: "gallery",
     eyebrow: "Serving Lexington",
-    metaTitle: "Junk Removal Lexington MI | Junk Command",
+    metaTitle: "Junk Removal in Lexington, MI | Junk Command",
     metaDescription:
-      "Need junk removal in Lexington, Michigan? Junk Command hauls cottage furniture, appliances, and lake-home clutter on the M-25 corridor. Get a free estimate.",
+      "Junk removal in Lexington, Sanilac County, on the Lake Huron shore. Furniture, appliances, cottage and garage cleanouts, and hot tub removal. Free photo estimate.",
     h1: "Junk Removal in Lexington, MI",
     heroIntro:
-      "Lexington cleanouts often happen on a deadline — guests, listings, weekends, or seasonal turnover. Junk Command hauls furniture, appliances, mattresses, and cottage junk along the Lake Huron shore.",
+      "Junk Command provides junk removal in Lexington, a Sanilac County village on Lake Huron, north of Port Huron on M-25. Send photos of the furniture, appliances, cottage or garage items, or hot tub you need hauled.",
     localIntro: [
-      "Lexington is a Lake Huron destination with cottages, rentals, year-round homes, harbor traffic, and downtown shops. Owners often need cleanup finished before guests arrive.",
-      "We plan Lexington through the M-25 corridor, Huron Avenue, the harbor area, and inland roads toward Croswell. Cottage mattresses, sleeper sofas, patio sets, rental leftovers, and replaced appliances are typical.",
-      "[Furniture removal](/furniture-removal) and [garage cleanouts](/garage-cleanout) handle most lake-home jobs. Nearby [Croswell](/service-areas/croswell) and [Fort Gratiot](/service-areas/fort-gratiot) sit on the same northern Blue Water rhythm.",
+      "Lexington sits on the Lake Huron shore in Sanilac County, on M-25 north of [Fort Gratiot](/service-areas/fort-gratiot) and [Port Huron](/service-areas/port-huron). The village has year-round homes and seasonal places, a harbor, and downtown blocks along the lakeshore. Parking, stairs, and the path from the house or garage to the truck are useful details to include with your photos.",
+      "Junk Command is based in Port Huron and serves Lexington as a northern lakeshore service-area stop, not a local storefront. We haul household furniture, mattresses, appliances, boxed clutter, and garage overflow. [Furniture removal](/furniture-removal) and [appliance removal](/appliance-removal) can usually share one visit. Cottage and garage piles are a [garage cleanout](/garage-cleanout) or [property cleanout](/property-cleanout). A spa is [hot tub removal](/hot-tub-removal).",
+      "Pricing is the same published model as the rest of the site: curbside from $99, full-service from $129, larger loads by truck volume, approved before we load. Nearby indexed pages include [Port Sanilac](/service-areas/port-sanilac), [Fort Gratiot](/service-areas/fort-gratiot), and [Port Huron](/service-areas/port-huron).",
     ],
-    featuredServiceSlugs: [...SERVICE_PRESETS.waterfront],
+    localContext: {
+      municipality:
+        "Village of Lexington, Sanilac County, Michigan, on M-25 and the Lake Huron shore, north of Port Huron and Fort Gratiot.",
+      neighborhoods:
+        "Homes and seasonal places near the harbor, downtown, and inland roads off M-25. Tell us about parking or a long carry when you send photos.",
+      landmarks:
+        "Lexington is commonly described by its harbor, the M-25 lakeshore, and Huron Avenue downtown. If a road or landmark helps us find the property, include it with the photos.",
+      disposal:
+        "Village or private curbside programs have their own bulk limits. Cottage cleanouts, items still inside, appliances, and hot tubs are quoted by Junk Command from photos.",
+    },
+    featuredServiceSlugs: [
+      "furniture-removal",
+      "appliance-removal",
+      "garage-cleanout",
+      "estate-cleanout",
+      "hot-tub-removal",
+      "property-cleanout",
+    ],
     servicesIntro:
-      "Lexington customers call for cottage furniture, [appliance removal](/appliance-removal), patio items, and [estate cleanouts](/estate-cleanout) when a lake home changes hands.",
-    cleanoutHeading: "More Than Just Junk Pickup",
+      "Lexington pickups are quoted for [furniture removal](/furniture-removal), [appliance removal](/appliance-removal), [garage cleanouts](/garage-cleanout), [property cleanouts](/property-cleanout), and [hot tub removal](/hot-tub-removal).",
+    cleanoutHeading: "Cottage, Garage, and Property Cleanouts",
     cleanoutBody: [
-      "Cottages and older lake homes may have narrow doors, stairs, limited parking, or items stored in sheds. Access notes help us quote accurately.",
-      "We help Lexington owners keep lake homes, rentals, and garages guest-ready without spending the weekend on heavy hauling.",
+      "If a cottage, garage, or house needs to be cleared, send photos of each area and the path to the truck. We quote by volume and access, and you approve the price before we load.",
+      "We haul what you want gone and leave the space broom-clean. We do not do repairs or deep cleaning.",
     ],
-    midCtaTitle: "Got Junk in Lexington?",
+    midCtaTitle: "Need Junk Gone in Lexington?",
     midCtaDescription:
-      "Cottage furniture, a rental turnover, or garage clutter — send photos and Junk Command will quote a Lake Huron pickup.",
-    nearbySlugs: ["croswell", "fort-gratiot", "port-huron", "yale"],
-    faqs: migratedFaqs("Lexington"),
+      "Send photos of the items and the path out. Junk Command will quote a Lexington pickup before we load.",
+    nearbySlugs: ["port-sanilac", "fort-gratiot", "port-huron", "marysville"],
+    faqs: [
+      {
+        question: "Do you serve Lexington from Port Huron?",
+        answer:
+          "Yes. We are based in Port Huron and serve Lexington as a service area on the M-25 lakeshore. There is no Lexington storefront.",
+      },
+      {
+        question: "How much does junk removal cost in Lexington?",
+        answer:
+          "Volume and access set the price. Curbside Command starts at $99. Full-service Command starts at $129. You approve the price before we load.",
+      },
+      {
+        question: "Can you haul cottage furniture and garage items together?",
+        answer:
+          "Usually, yes, when the photos show the full scope and the load fits the truck. Tell us about both areas when you request the quote.",
+      },
+      {
+        question: "How do I get a quote?",
+        answer:
+          "Use the free estimate form on this page or text photos to 810-242-0429.",
+      },
+    ],
     images: buildLocationImages(
       "Lexington",
       "the Lake Huron shore",

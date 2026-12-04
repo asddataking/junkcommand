@@ -855,15 +855,15 @@ export const SERVICES: Service[] = [
     slug: "hot-tub-removal",
     title: "Hot Tub Removal",
     shortTitle: "Hot Tub",
-    metaTitle: "Hot Tub Removal in Port Huron, Macomb & Lapeer, MI | Junk Command",
+    metaTitle: "Hot Tub Removal in Port Huron & Southeast Michigan | Junk Command",
     metaDescription:
-      "Junk Command takes hot tubs apart and hauls them away in Port Huron, St. Clair County, Macomb County, and Lapeer. See real job photos and send photos for a free quote.",
-    h1: "Hot Tub Removal in Port Huron, Macomb County & Lapeer, MI",
+      "Junk Command takes hot tubs apart and hauls them away in Port Huron, St. Clair County, Macomb County, Lapeer, Genesee County, and the Lake Huron shore. See real job photos and send photos for a free quote.",
+    h1: "Hot Tub Removal in Port Huron and Southeast Michigan",
     eyebrow: "From the Yard to the Haul",
     intro:
       "Junk Command takes hot tubs apart on site and hauls them away, so the deck or pad is usable again. Call or text photos of the tub, the gate, and the path out for a free quote.",
     description:
-      "Hot tub removal in Port Huron, Marysville, Fort Gratiot, St. Clair, Marine City, Smiths Creek, Fraser, Troy, Clinton Township, Romeo, Imlay City, and Lapeer. Junk Command cuts up, hauls, and disposes of hot tubs, with quotes based on photos.",
+      "Hot tub removal in Port Huron, Marysville, Fort Gratiot, St. Clair, Marine City, Algonac, Smiths Creek, Clinton Township, Romeo, Imlay City, Lapeer, Burton, Grand Blanc, Lexington, and Port Sanilac. Junk Command cuts up, hauls, and disposes of hot tubs, with quotes based on photos.",
     image: HOT_TUB_HERO_IMAGE,
     imageAlt: HOT_TUB_HERO_ALT,
     benefits: [

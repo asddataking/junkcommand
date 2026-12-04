@@ -208,6 +208,12 @@ export const FOOTER_LINKS = {
     { label: "Romeo", href: "/service-areas/romeo" },
     { label: "Imlay City", href: "/service-areas/imlay-city" },
     { label: "Lapeer", href: "/service-areas/lapeer" },
+    { label: "Clinton Township", href: "/service-areas/clinton-township" },
+    { label: "Burton", href: "/service-areas/burton" },
+    { label: "Grand Blanc", href: "/service-areas/grand-blanc" },
+    { label: "Algonac", href: "/service-areas/algonac" },
+    { label: "Lexington", href: "/service-areas/lexington" },
+    { label: "Port Sanilac", href: "/service-areas/port-sanilac" },
   ],
 } as const;
 

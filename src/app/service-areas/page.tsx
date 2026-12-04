@@ -13,6 +13,7 @@ import { BRAND, LOCATION, MAPS_SEARCH_QUERY } from "@/lib/constants";
 import { buildPageMetadata } from "@/lib/seo";
 import { getBreadcrumbSchema } from "@/lib/schema";
 import { LOCATION_REGIONS, getLocationBySlug } from "@/data/locations";
+import { isKeptCitySlug } from "@/data/indexing";
 
 const crumbs = [
   { name: "Home", href: "/" },
@@ -90,6 +91,7 @@ export default function ServiceAreasPage() {
           <div className="mt-16 space-y-16">
             {LOCATION_REGIONS.map((region) => {
               const cities = region.slugs
+                .filter((slug) => isKeptCitySlug(slug))
                 .map((slug) => getLocationBySlug(slug))
                 .filter((city): city is NonNullable<typeof city> =>
                   Boolean(city),

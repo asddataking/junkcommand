@@ -7,6 +7,7 @@ import {
   ALSO_SERVED_LOCATIONS,
   COUNTY_LOCATIONS,
 } from "@/data/locations/existing-other";
+import { EXPANDED_AREA_LOCATIONS } from "@/data/locations/expanded-areas";
 import { LOCATION_REGIONS } from "@/data/locations/regions";
 import { isKeptCitySlug } from "@/data/indexing";
 
@@ -17,6 +18,7 @@ export const LOCATIONS: LocationPage[] = [
   ...SOUTHERN_LAPEER_LOCATIONS,
   ...ALSO_SERVED_LOCATIONS,
   ...COUNTY_LOCATIONS,
+  ...EXPANDED_AREA_LOCATIONS,
 ];
 
 const bySlug = new Map(LOCATIONS.map((location) => [location.slug, location]));

@@ -204,8 +204,9 @@ export function HotTubPageContent({ service }: { service: Service }) {
               <h2 className={H2}>WHERE WE REMOVE HOT TUBS</h2>
               <p className="mt-4 leading-relaxed text-muted">
                 Junk Command is based in Port Huron and removes hot tubs across
-                St. Clair County, plus Macomb County, Lapeer, and nearby towns
-                on routes we run. Pick your town for its page.
+                St. Clair County, Macomb County, Lapeer County, Genesee County,
+                and the Lake Huron shore in Sanilac County. Pick your town for
+                its page.
               </p>
               <ul className="mt-6 grid gap-2 sm:grid-cols-2">
                 {AREA_PAGES.map((city) => (

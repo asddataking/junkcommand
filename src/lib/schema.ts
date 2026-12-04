@@ -162,7 +162,7 @@ export function getLocalBusinessSchema() {
     alternateName: ["Junk Command Junk Removal", "Junk Command Port Huron"],
     additionalType: "https://schema.org/WasteManagement",
     description:
-      "Fast, professional junk removal in Port Huron, Marysville, Fort Gratiot, and throughout St. Clair County and the Blue Water Area. Serving Port Huron, Fort Gratiot Township, Marysville, Kimball Township, St. Clair, Marine City, Smiths Creek, Romeo, Imlay City, and Lapeer. Curbside pickup from $99; full-service from $129.",
+      "Fast, professional junk removal in Port Huron, Marysville, Fort Gratiot, and throughout St. Clair County and the Blue Water Area. Serving Port Huron, Fort Gratiot Township, Marysville, Kimball Township, St. Clair, Marine City, Algonac, Smiths Creek, Romeo, Clinton Township, Imlay City, Lapeer, Burton, Grand Blanc, Lexington, and Port Sanilac. Curbside pickup from $99; full-service from $129.",
     url: SITE_URL,
     telephone: PHONE_E164,
     email: BRAND.email,
@@ -361,13 +361,16 @@ function hotTubAreaServed() {
     placeInCounty("City", "Marine City", "St. Clair County"),
     placeInCounty("AdministrativeArea", "Smiths Creek", "St. Clair County"),
     placeInCounty("AdministrativeArea", "Kimball Township", "St. Clair County"),
+    placeInCounty("City", "Algonac", "St. Clair County"),
     { "@type": "AdministrativeArea", name: "St. Clair County" },
-    placeInCounty("City", "Fraser", "Macomb County"),
     placeInCounty("AdministrativeArea", "Clinton Township", "Macomb County"),
-    placeInCounty("City", "Troy", "Oakland County"),
     placeInCounty("City", "Romeo", "Macomb County"),
     placeInCounty("City", "Imlay City", "Lapeer County"),
     placeInCounty("City", "Lapeer", "Lapeer County"),
+    placeInCounty("City", "Burton", "Genesee County"),
+    placeInCounty("City", "Grand Blanc", "Genesee County"),
+    placeInCounty("City", "Lexington", "Sanilac County"),
+    placeInCounty("City", "Port Sanilac", "Sanilac County"),
   ];
 }
 
