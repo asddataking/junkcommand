@@ -214,6 +214,9 @@ export const FOOTER_LINKS = {
     { label: "Algonac", href: "/service-areas/algonac" },
     { label: "Lexington", href: "/service-areas/lexington" },
     { label: "Port Sanilac", href: "/service-areas/port-sanilac" },
+    { label: "Memphis", href: "/service-areas/memphis" },
+    { label: "Richmond", href: "/service-areas/richmond" },
+    { label: "New Baltimore", href: "/service-areas/new-baltimore" },
   ],
 } as const;
 

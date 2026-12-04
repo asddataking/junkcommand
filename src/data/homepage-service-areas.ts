@@ -15,6 +15,9 @@ export const HOMEPAGE_SERVICE_AREAS = [
   { name: "Algonac", slug: "algonac" },
   { name: "Lexington", slug: "lexington" },
   { name: "Port Sanilac", slug: "port-sanilac" },
+  { name: "Memphis", slug: "memphis" },
+  { name: "Richmond", slug: "richmond" },
+  { name: "New Baltimore", slug: "new-baltimore" },
 ] as const;
 
 /** Linked cities for the homepage "Serving the Blue Water Area" section */
@@ -47,6 +50,9 @@ export const SCHEMA_SERVICE_AREAS = [
   "Algonac",
   "Lexington",
   "Port Sanilac",
+  "Memphis",
+  "Richmond",
+  "New Baltimore",
   "St. Clair County",
   "Lapeer County",
   "Macomb County",

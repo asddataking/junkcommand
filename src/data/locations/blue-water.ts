@@ -697,59 +697,78 @@ export const BLUE_WATER_LOCATIONS: LocationPage[] = [
     regionId: "blue-water",
     layout: "split",
     eyebrow: "Serving New Baltimore",
-    metaTitle: "Junk Removal New Baltimore MI | Junk Command",
+    metaTitle: "Junk Removal in New Baltimore, MI | Junk Command",
     metaDescription:
-      "Need junk removal in New Baltimore, Michigan? Junk Command hauls furniture, appliances, and lake-area cleanouts near Anchor Bay. Get a free estimate.",
+      "Junk removal in New Baltimore, Macomb County, on Anchor Bay. Furniture, appliances, garage and property cleanouts, and hot tub removal. Send photos for a free estimate.",
     h1: "Junk Removal in New Baltimore, MI",
     heroIntro:
-      "New Baltimore homes and businesses count on Junk Command for clean haul-away near Anchor Bay, downtown Washington Street, and the neighborhoods off Jefferson and 23 Mile. Send photos for a free estimate.",
+      "Junk Command provides junk removal in New Baltimore, a Macomb County city on Anchor Bay. Send photos of the furniture, appliances, garage items, or hot tub you need hauled. You approve the price before we load.",
     localIntro: [
-      "New Baltimore blends Anchor Bay waterfront homes, a walkable historic downtown, subdivisions, marinas, and rentals that turn over with the lake season. Curb appeal and timing matter here — leftover piles in a driveway or on a downtown block stand out immediately.",
-      "We serve New Baltimore as part of our Anchor Bay and northeastern Macomb route with Chesterfield and Richmond. Lake-home furniture, patio sets, rental mattresses, garage overflow, and business fixtures before a remodel are the usual loads.",
-      "If you are getting a house ready for guests or a listing, [furniture removal](/furniture-removal) and a [garage cleanout](/garage-cleanout) often solve most of it. We also run nearby [Chesterfield](/service-areas/chesterfield) and [Richmond](/service-areas/richmond) on the same corridor.",
+      "New Baltimore sits on the north shore of Anchor Bay (Lake St. Clair) in Macomb County. Downtown runs along Washington Street toward the water, and 23 Mile Road connects the city with I-94. Waterfront streets, downtown blocks, and inland neighborhoods all have different parking and carry paths, so those details help when you send photos.",
+      "Junk Command is based in Port Huron and serves New Baltimore as a scheduled service-area stop, not a local storefront. We haul household furniture, mattresses, appliances, boxed clutter, and garage overflow. [Furniture removal](/furniture-removal) and [appliance removal](/appliance-removal) can usually share one visit. Larger jobs are a [garage cleanout](/garage-cleanout), [property cleanout](/property-cleanout), or [estate cleanout](/estate-cleanout). A spa is [hot tub removal](/hot-tub-removal).",
+      "Pricing is the same published model as the rest of the site: Curbside Command starts at $99 when qualifying items are already outside, full-service Command starts at $129 when we carry items out, and larger loads are quoted by truck volume. You approve the number before we load. Nearby indexed pages include [Algonac](/service-areas/algonac), [Marine City](/service-areas/marine-city), [Richmond](/service-areas/richmond), and [St. Clair](/service-areas/st-clair).",
     ],
-    featuredServiceSlugs: [...SERVICE_PRESETS.urban],
+    localContext: {
+      municipality:
+        "City of New Baltimore, Macomb County, Michigan, on the north shore of Anchor Bay (Lake St. Clair), with downtown along Washington Street and access to I-94 at 23 Mile Road.",
+      neighborhoods:
+        "Downtown blocks around Washington Street, waterfront streets along Anchor Bay, and inland neighborhoods toward 23 Mile Road. Tell us about parking, a long carry, or stairs when you send photos.",
+      landmarks:
+        "Well-known markers include Anchor Bay, downtown Washington Street, and Walter and Mary Burke Park on the waterfront. If a road or landmark helps us find the property, include it with the photos.",
+      disposal:
+        "City curbside programs have their own bulk rules. Items still inside, garage or property cleanouts, appliances, and hot tubs are the jobs Junk Command quotes from photos.",
+    },
+    featuredServiceSlugs: [
+      "furniture-removal",
+      "appliance-removal",
+      "garage-cleanout",
+      "estate-cleanout",
+      "hot-tub-removal",
+      "property-cleanout",
+    ],
     servicesIntro:
-      "New Baltimore calls mix lake-house furniture, [appliance removal](/appliance-removal), condo and rental contents, and [estate cleanouts](/estate-cleanout). We can also take [storage unit](/storage-unit-cleanout) overflow when a household has been parking extras off-site.",
-    cleanoutHeading: "More Than Just Junk Pickup",
+      "New Baltimore pickups are quoted for [furniture removal](/furniture-removal), [appliance removal](/appliance-removal), [garage cleanouts](/garage-cleanout), [property cleanouts](/property-cleanout), and [hot tub removal](/hot-tub-removal).",
+    cleanoutHeading: "Property, Rental, and Garage Cleanouts",
     cleanoutBody: [
-      "Anchor Bay properties and downtown rentals often need a coordinated cleanout rather than a single pickup — especially before summer, a showing, or a tenant change. Junk Command handles inherited homes, move-outs, garages, basements, and whole-house jobs.",
-      "Property managers and landlords can send photos of the unit and we will tell you whether it is a light haul or a full turnover cleanout. We stage neatly so neighbors and association rules are not an afterthought.",
+      "If a house, rental, or garage needs more than a few bulky items removed, send photos of each area and the path to the truck. We quote by volume and access, and you approve the price before we load.",
+      "We haul what you want gone and leave the space broom-clean. We do not do repairs or deep cleaning.",
     ],
-    midCtaTitle: "Got Junk in New Baltimore?",
+    midCtaTitle: "Need Junk Gone in New Baltimore?",
     midCtaDescription:
-      "Lake-house furniture, a rental turnover, or garage clutter — send a few photos and Junk Command will quote the Anchor Bay pickup.",
+      "Send photos of the items and the path out. Junk Command will quote a New Baltimore pickup before we load.",
     nearbySlugs: [
-      "chesterfield",
-      "richmond",
-      "anchorville",
       "algonac",
+      "marine-city",
+      "richmond",
+      "st-clair",
+      "marysville",
+      "port-huron",
     ],
     faqs: [
       {
+        question: "Do you serve downtown and waterfront homes in New Baltimore?",
+        answer:
+          "Yes, we serve New Baltimore as a service area. Tell us about parking, stairs, or a long carry so we can plan the visit from the photos.",
+      },
+      {
         question: "How much does junk removal cost in New Baltimore?",
         answer:
-          "Volume and access set the price. Downtown or waterfront parking notes help. Photos usually produce a confirmed range before we arrive.",
+          "Volume and access set the price. Curbside Command starts at $99. Full-service Command starts at $129. You approve the price before we load.",
       },
       {
-        question: "Do you work in HOAs and condos?",
+        question: "Can you help with a rental or house cleanout?",
         answer:
-          "Yes. Tell us about shared drives, loading rules, and elevator or stair access so we can plan a clean, low-disruption stop.",
+          "Yes. Send photos of the rooms and any garage or leftover items. We will quote the load and tell you if it looks like more than one trip.",
       },
       {
-        question: "Can you handle a rental turnover?",
+        question: "Do I have to move items to the curb first?",
         answer:
-          "Yes. Left-behind furniture, appliances, and boxed junk are a common New Baltimore request. We can often combine it into one visit.",
+          "No. If items are safely accessible, we remove them from the home, garage, or yard.",
       },
       {
-        question: "Do I have to move items outside first?",
+        question: "How do I get a quote?",
         answer:
-          "No. We remove items from inside the home or garage when they are safely accessible.",
-      },
-      {
-        question: "How fast can you schedule?",
-        answer:
-          "New Baltimore is on our regular Anchor Bay route. Same-day or next-day service may be available depending on the schedule.",
+          "Use the free estimate form on this page or text photos to 810-242-0429.",
       },
     ],
     images: buildLocationImages(

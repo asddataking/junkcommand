@@ -12,54 +12,71 @@ export const NORTH_MACOMB_LOCATIONS: LocationPage[] = [
     regionId: "north-macomb",
     layout: "gallery",
     eyebrow: "Serving Memphis",
-    metaTitle: "Junk Removal Memphis MI | Junk Command",
+    metaTitle: "Junk Removal in Memphis, MI | Junk Command",
     metaDescription:
-      "Need junk removal in Memphis, Michigan? Junk Command serves this Macomb–St. Clair border town for furniture, appliances, garages, and estates. Get a free estimate.",
+      "Junk removal in Memphis, on the Macomb–St. Clair County line. Furniture, appliances, garage and property cleanouts, and hot tub removal. Send photos for a free estimate.",
     h1: "Junk Removal in Memphis, MI",
     heroIntro:
-      "Memphis sits on the Macomb and St. Clair County line, which is why it is a natural Junk Command stop — not an edge-of-the-map maybe. We haul furniture, appliances, garage clutter, and rural debris for village and country properties.",
+      "Junk Command provides junk removal in Memphis, a border city on the Macomb and St. Clair County line. Send photos of the furniture, appliances, garage items, or hot tub you need hauled. You approve the price before we load.",
     localIntro: [
-      "Memphis is a true border town. Village homes, Main Street businesses, and rural roads can feel connected to Richmond, Capac, Emmett, and Armada all at once. Customers should not have to guess whether a “Macomb hauler” or a “St. Clair hauler” will show up. We already run both sides of the line.",
-      "Jobs here range from a Main Street basement to a farm garage, an inherited house, or a rental that needs to be empty. Gravel drives, barns, older stairs, and village parking can all show up on the same route.",
-      "If you are between communities, we can usually combine the trip. We also serve [Richmond](/service-areas/richmond), [Armada](/service-areas/armada), [Capac](/service-areas/capac), and the [St. Clair](/service-areas/st-clair) area when the load and the day’s map line up. [Estate cleanouts](/estate-cleanout) and [garage cleanouts](/garage-cleanout) are the larger Memphis requests.",
+      "Memphis sits on the Macomb and St. Clair County line, along M-19 north of [Richmond](/service-areas/richmond). Village streets and nearby rural roads are both part of the same small city, so a driveway, barn, or older stairway is useful to mention when you send photos.",
+      "Junk Command is based in Port Huron and serves Memphis as a scheduled service-area stop, not a local storefront. We haul household furniture, mattresses, appliances, boxed clutter, and garage or outbuilding overflow. [Furniture removal](/furniture-removal) and [appliance removal](/appliance-removal) can usually share one visit. Larger jobs are a [garage cleanout](/garage-cleanout), [property cleanout](/property-cleanout), or [estate cleanout](/estate-cleanout). A spa is [hot tub removal](/hot-tub-removal).",
+      "Pricing is the same published model as the rest of the site: Curbside Command starts at $99 when qualifying items are already outside, full-service Command starts at $129 when we carry items out, and larger loads are quoted by truck volume. You approve the number before we load. Nearby indexed pages include [Richmond](/service-areas/richmond), [Marysville](/service-areas/marysville), and [Port Huron](/service-areas/port-huron).",
     ],
-    featuredServiceSlugs: [...SERVICE_PRESETS.village],
+    localContext: {
+      municipality:
+        "City of Memphis, on the Macomb and St. Clair County line in Michigan, along M-19 north of Richmond.",
+      neighborhoods:
+        "Village streets and nearby rural properties. Tell us about a long driveway, an outbuilding, or tight stairs when you send photos.",
+      landmarks:
+        "Memphis is commonly described by the county line and the M-19 corridor toward Richmond. If a road or cross street helps us find the property, include it with the photos.",
+      disposal:
+        "City or township curbside programs have their own bulk rules. Items still inside, garage or outbuilding cleanouts, appliances, and hot tubs are the jobs Junk Command quotes from photos.",
+    },
+    featuredServiceSlugs: [
+      "furniture-removal",
+      "appliance-removal",
+      "garage-cleanout",
+      "estate-cleanout",
+      "hot-tub-removal",
+      "property-cleanout",
+    ],
     servicesIntro:
-      "Memphis pickups often mix [furniture removal](/furniture-removal), [appliance removal](/appliance-removal), boxed household junk, and outbuilding contents. [Shed](/shed-removal) and garage overflow is common on the rural edges of town.",
-    cleanoutHeading: "More Than Just Junk Pickup",
+      "Memphis pickups are quoted for [furniture removal](/furniture-removal), [appliance removal](/appliance-removal), [garage cleanouts](/garage-cleanout), [property cleanouts](/property-cleanout), and [hot tub removal](/hot-tub-removal).",
+    cleanoutHeading: "Garage, Outbuilding, and Property Cleanouts",
     cleanoutBody: [
-      "Border-town properties are rarely one-room jobs. Inherited homes, moving cleanouts, rental turnovers, and whole-property work are why people call instead of borrowing a trailer.",
-      "Junk Command can clear the house, garage, and extra building in a coordinated visit. Send photos of each area so the quote matches the property, not just the sofa in the living room.",
+      "If a house, garage, or outbuilding needs more than a few bulky items removed, send photos of each area and the path to the truck. We quote by volume and access, and you approve the price before we load.",
+      "We haul what you want gone and leave the space broom-clean. We do not do repairs or deep cleaning.",
     ],
-    midCtaTitle: "Got Junk in Memphis?",
+    midCtaTitle: "Need Junk Gone in Memphis?",
     midCtaDescription:
-      "Village house, rural garage, or a full-property cleanout — send photos and Junk Command will quote a pickup on the county line.",
-    nearbySlugs: ["richmond", "armada", "capac", "st-clair"],
+      "Send photos of the items and the path out. Junk Command will quote a Memphis pickup before we load.",
+    nearbySlugs: ["richmond", "marysville", "st-clair", "port-huron", "romeo"],
     faqs: [
       {
         question: "Do you serve both the Macomb and St. Clair sides of Memphis?",
         answer:
-          "Yes. Memphis is on our regular border-town route. Confirm the address with your photos and we will treat it as one service area.",
+          "Yes. Memphis is one service area for us. Include the address with your photos so we can plan the visit.",
       },
       {
         question: "How much does junk removal cost in Memphis?",
         answer:
-          "Volume and access. Rural carries and packed outbuildings can change the quote. Photos of every area that needs to be cleared help.",
+          "Volume and access set the price. Curbside Command starts at $99. Full-service Command starts at $129. You approve the price before we load.",
       },
       {
-        question: "Can you clean out a barn and a house together?",
+        question: "Can you clear a house and an outbuilding in the same visit?",
         answer:
-          "Yes, when the contents are household junk, furniture, appliances, and non-hazardous debris. We will tell you if it looks like more than one load.",
+          "Often, when the contents are household junk, furniture, appliances, and non-hazardous debris. Send photos of each area and we will tell you if it looks like more than one load.",
       },
       {
-        question: "Do I have to move items to the curb?",
+        question: "Do I have to move items to the curb first?",
         answer:
-          "No. Full-service removal means we come to the items when they are safely accessible.",
+          "No. If items are safely accessible, we remove them from the home, garage, or outbuilding.",
       },
       {
-        question: "How soon can you schedule?",
+        question: "How do I get a quote?",
         answer:
-          "Memphis fits routes we already run toward Richmond, Capac, and Armada. Same-day or next-day service may be available depending on the schedule.",
+          "Use the free estimate form on this page or text photos to 810-242-0429.",
       },
     ],
     images: buildLocationImages(
@@ -71,63 +88,87 @@ export const NORTH_MACOMB_LOCATIONS: LocationPage[] = [
   {
     slug: "richmond",
     name: "Richmond",
-    county: "Macomb County",
+    county: "Macomb / St. Clair County",
     regionId: "north-macomb",
     layout: "editorial",
     eyebrow: "Serving Richmond",
-    metaTitle: "Junk Removal Richmond MI | Junk Command",
+    metaTitle: "Junk Removal in Richmond, MI | Junk Command",
     metaDescription:
-      "Need junk removal in Richmond, Michigan? Junk Command hauls furniture, appliances, and property cleanouts between the Blue Water Area and northern Macomb. Get a free estimate.",
+      "Junk removal in Richmond, on the Macomb and St. Clair County line. Furniture, appliances, garage and property cleanouts, and hot tub removal. Send photos for a free estimate.",
     h1: "Junk Removal in Richmond, MI",
     heroIntro:
-      "Richmond sits where Macomb County, St. Clair County, farms, subdivisions, and Main Street businesses meet. Junk Command provides junk removal and cleanouts for homes, rentals, and properties along Gratiot and the county line.",
+      "Junk Command provides junk removal in Richmond, a city that sits mostly in Macomb County with a small portion in St. Clair County. Send photos of the furniture, appliances, garage items, or hot tub you need hauled. You approve the price before we load.",
     localIntro: [
-      "Richmond is a connector town — Main Street businesses, Gratiot Avenue traffic, family neighborhoods, and rural roads toward Memphis and Armada. Property turnover is real here: rentals, inherited houses, storefront resets, and garages that have been storage for years.",
-      "Because Richmond sits between the Blue Water Area and northern Macomb County, it is a key stop on routes we already run with Memphis, Chesterfield, New Baltimore, and Capac. You should recognize the coverage: we serve this border on purpose.",
-      "If you are turning a rental or clearing a house for sale, [estate cleanouts](/estate-cleanout) and [furniture removal](/furniture-removal) usually overlap. We also serve [Memphis](/service-areas/memphis), [Armada](/service-areas/armada), [New Baltimore](/service-areas/new-baltimore), and [Chesterfield](/service-areas/chesterfield).",
+      "Richmond is on the Macomb and St. Clair County line, along M-19 (Main Street) and the Gratiot Avenue corridor, south of [Memphis](/service-areas/memphis). The city has a compact downtown, nearby neighborhoods, and rural roads toward the county line, so parking or a long carry is useful to mention with your photos.",
+      "Junk Command is based in Port Huron and serves Richmond as a scheduled service-area stop, not a local storefront. We haul household furniture, mattresses, appliances, boxed clutter, and garage overflow. [Furniture removal](/furniture-removal) and [appliance removal](/appliance-removal) can usually share one visit. Larger jobs are a [garage cleanout](/garage-cleanout), [property cleanout](/property-cleanout), or [estate cleanout](/estate-cleanout). A spa is [hot tub removal](/hot-tub-removal).",
+      "Pricing is the same published model as the rest of the site: Curbside Command starts at $99 when qualifying items are already outside, full-service Command starts at $129 when we carry items out, and larger loads are quoted by truck volume. You approve the number before we load. Nearby indexed pages include [Memphis](/service-areas/memphis), [New Baltimore](/service-areas/new-baltimore), [Marysville](/service-areas/marysville), and [Port Huron](/service-areas/port-huron).",
     ],
-    featuredServiceSlugs: [...SERVICE_PRESETS.village],
+    localContext: {
+      municipality:
+        "City of Richmond, mostly in Macomb County with a small portion in St. Clair County, along M-19 (Main Street) and Gratiot Avenue.",
+      neighborhoods:
+        "Downtown streets, nearby neighborhoods, and rural roads toward the county line. Tell us about parking or a long carry when you send photos.",
+      landmarks:
+        "Richmond is commonly described by Main Street (M-19), Gratiot Avenue, and the Macomb–St. Clair county line. If a road or cross street helps us find the property, include it with the photos.",
+      disposal:
+        "City curbside programs have their own bulk rules. Items still inside, garage or property cleanouts, appliances, and hot tubs are the jobs Junk Command quotes from photos.",
+    },
+    featuredServiceSlugs: [
+      "furniture-removal",
+      "appliance-removal",
+      "garage-cleanout",
+      "estate-cleanout",
+      "hot-tub-removal",
+      "property-cleanout",
+    ],
     servicesIntro:
-      "Richmond jobs include storefront fixtures, garage clutter, estate furniture, rental debris, and [appliance removal](/appliance-removal) from basements or utility rooms. [Garage cleanouts](/garage-cleanout) and [basement cleanouts](/basement-cleanout) are the residential workhorses.",
-    cleanoutHeading: "More Than Just Junk Pickup",
+      "Richmond pickups are quoted for [furniture removal](/furniture-removal), [appliance removal](/appliance-removal), [garage cleanouts](/garage-cleanout), [property cleanouts](/property-cleanout), and [hot tub removal](/hot-tub-removal).",
+    cleanoutHeading: "Property, Rental, and Garage Cleanouts",
     cleanoutBody: [
-      "A Richmond cleanout can look suburban in the front and rural in the back — house, garage, and an outbuilding on the same property. Junk Command plans for that mix instead of quoting only the living-room sofa.",
-      "We help with inherited homes, rental turnovers, moving cleanouts, foreclosure leftovers, and whole-property jobs. Landlords and realtors can send photos and a deadline; we will be direct about the next available window.",
+      "If a house, rental, or garage needs more than a few bulky items removed, send photos of each area and the path to the truck. We quote by volume and access, and you approve the price before we load.",
+      "We haul what you want gone and leave the space broom-clean. We do not do repairs or deep cleaning.",
     ],
-    midCtaTitle: "Got Junk in Richmond?",
+    midCtaTitle: "Need Junk Gone in Richmond?",
     midCtaDescription:
-      "Main Street, subdivision, or a county-line property — send photos and Junk Command will quote junk removal in Richmond, Michigan.",
-    nearbySlugs: ["memphis", "armada", "new-baltimore", "chesterfield"],
+      "Send photos of the items and the path out. Junk Command will quote a Richmond pickup before we load.",
+    nearbySlugs: [
+      "memphis",
+      "new-baltimore",
+      "marysville",
+      "st-clair",
+      "romeo",
+      "port-huron",
+    ],
     faqs: [
+      {
+        question: "Do you serve both the Macomb and St. Clair parts of Richmond?",
+        answer:
+          "Yes. Richmond is one service area for us. Include the address with your photos so we can plan the visit.",
+      },
       {
         question: "How much does junk removal cost in Richmond?",
         answer:
-          "We quote by truck volume and access. Downtown parking, stairs, or a long rural carry can affect the price. Photos keep the estimate honest.",
+          "Volume and access set the price. Curbside Command starts at $99. Full-service Command starts at $129. You approve the price before we load.",
       },
       {
-        question: "Can you help with a rental turnover?",
+        question: "Can you help with a rental or house cleanout?",
         answer:
-          "Yes. Left-behind furniture, appliances, bags, and garage items are a common Richmond request and can often be combined into one visit.",
+          "Yes. Send photos of the rooms and any garage or leftover items. We will quote the load and tell you if it looks like more than one trip.",
       },
       {
-        question: "Do you take furniture and appliances together?",
+        question: "Do I have to move items to the curb first?",
         answer:
-          "Yes. Combining bulky items is usually more efficient than two separate pickups.",
+          "No. If items are safely accessible, we remove them from the home, garage, or yard.",
       },
       {
-        question: "Do I need to be home?",
+        question: "How do I get a quote?",
         answer:
-          "Someone should confirm keepers versus junk, or leave clear instructions. We walk the pile before loading.",
-      },
-      {
-        question: "How fast can you get to Richmond?",
-        answer:
-          "Richmond is on our regular northeastern Macomb / county-line route. Same-day or next-day service may be available depending on the schedule.",
+          "Use the free estimate form on this page or text photos to 810-242-0429.",
       },
     ],
     images: buildLocationImages(
       "Richmond",
-      "northern Macomb and the Blue Water border",
+      "the Macomb–St. Clair county line",
       "village",
     ),
   },

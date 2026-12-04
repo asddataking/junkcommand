@@ -162,7 +162,7 @@ export function getLocalBusinessSchema() {
     alternateName: ["Junk Command Junk Removal", "Junk Command Port Huron"],
     additionalType: "https://schema.org/WasteManagement",
     description:
-      "Fast, professional junk removal in Port Huron, Marysville, Fort Gratiot, and throughout St. Clair County and the Blue Water Area. Serving Port Huron, Fort Gratiot Township, Marysville, Kimball Township, St. Clair, Marine City, Algonac, Smiths Creek, Romeo, Clinton Township, Imlay City, Lapeer, Burton, Grand Blanc, Lexington, and Port Sanilac. Curbside pickup from $99; full-service from $129.",
+      "Fast, professional junk removal in Port Huron, Marysville, Fort Gratiot, and throughout St. Clair County and the Blue Water Area. Serving Port Huron, Fort Gratiot Township, Marysville, Kimball Township, St. Clair, Marine City, Algonac, Smiths Creek, Memphis, Richmond, New Baltimore, Romeo, Clinton Township, Imlay City, Lapeer, Burton, Grand Blanc, Lexington, and Port Sanilac. Curbside pickup from $99; full-service from $129.",
     url: SITE_URL,
     telephone: PHONE_E164,
     email: BRAND.email,
@@ -371,6 +371,9 @@ function hotTubAreaServed() {
     placeInCounty("City", "Grand Blanc", "Genesee County"),
     placeInCounty("City", "Lexington", "Sanilac County"),
     placeInCounty("City", "Port Sanilac", "Sanilac County"),
+    placeInCounty("City", "Memphis", "Macomb County"),
+    placeInCounty("City", "Richmond", "Macomb County"),
+    placeInCounty("City", "New Baltimore", "Macomb County"),
   ];
 }
 

@@ -32,6 +32,9 @@ export const KEPT_CITY_SLUGS = [
   "algonac",
   "lexington",
   "port-sanilac",
+  "memphis",
+  "richmond",
+  "new-baltimore",
 ] as const;
 
 export type KeptPath =
@@ -118,6 +121,13 @@ export const KEPT_PAGES: {
     label: "Port Sanilac",
     group: "areas",
   },
+  { path: "/service-areas/memphis", label: "Memphis", group: "areas" },
+  { path: "/service-areas/richmond", label: "Richmond", group: "areas" },
+  {
+    path: "/service-areas/new-baltimore",
+    label: "New Baltimore",
+    group: "areas",
+  },
   { path: "/about", label: "About", group: "company" },
   { path: "/contact", label: "Contact", group: "company" },
   {
@@ -168,12 +178,9 @@ const SERVICE_REDIRECTS: RedirectRule[] = [
 const CITY_REDIRECTS: RedirectRule[] = [
   { source: "/service-areas/kimball", destination: "/service-areas/kimball-township" },
   { source: "/service-areas/clyde-township", destination: "/service-areas/kimball-township" },
-  { source: "/service-areas/new-baltimore", destination: "/service-areas/st-clair" },
   { source: "/service-areas/chesterfield", destination: "/service-areas/st-clair" },
   { source: "/service-areas/lenox-township", destination: "/service-areas/marysville" },
   { source: "/service-areas/anchorville", destination: "/service-areas/marysville" },
-  { source: "/service-areas/memphis", destination: "/service-areas/marysville" },
-  { source: "/service-areas/richmond", destination: "/service-areas/marysville" },
   { source: "/service-areas/armada", destination: "/service-areas/marysville" },
   { source: "/service-areas/yale", destination: "/service-areas/port-huron" },
   { source: "/service-areas/croswell", destination: "/service-areas/port-huron" },

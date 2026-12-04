@@ -148,6 +148,48 @@ export const HOT_TUB_ANCHOR_AREAS = [
     detail: "Port Sanilac, Sanilac County",
     jcPath: "/service-areas/port-sanilac" as string | null,
   },
+  {
+    id: "marysville",
+    name: "Marysville",
+    detail: "Marysville, St. Clair County",
+    jcPath: "/service-areas/marysville" as string | null,
+  },
+  {
+    id: "st-clair",
+    name: "St. Clair",
+    detail: "St. Clair, St. Clair County",
+    jcPath: "/service-areas/st-clair" as string | null,
+  },
+  {
+    id: "port-huron",
+    name: "Port Huron",
+    detail: "Port Huron, St. Clair County",
+    jcPath: "/service-areas/port-huron" as string | null,
+  },
+  {
+    id: "smiths-creek",
+    name: "Smiths Creek",
+    detail: "Smiths Creek, St. Clair County",
+    jcPath: "/service-areas/smiths-creek" as string | null,
+  },
+  {
+    id: "memphis",
+    name: "Memphis",
+    detail: "Memphis, Macomb and St. Clair Counties",
+    jcPath: "/service-areas/memphis" as string | null,
+  },
+  {
+    id: "richmond",
+    name: "Richmond",
+    detail: "Richmond, Macomb and St. Clair Counties",
+    jcPath: "/service-areas/richmond" as string | null,
+  },
+  {
+    id: "new-baltimore",
+    name: "New Baltimore",
+    detail: "New Baltimore, Macomb County",
+    jcPath: "/service-areas/new-baltimore" as string | null,
+  },
 ];
 
 export const HOT_TUB_FAQS = [

@@ -863,7 +863,7 @@ export const SERVICES: Service[] = [
     intro:
       "Junk Command takes hot tubs apart on site and hauls them away, so the deck or pad is usable again. Call or text photos of the tub, the gate, and the path out for a free quote.",
     description:
-      "Hot tub removal in Port Huron, Marysville, Fort Gratiot, St. Clair, Marine City, Algonac, Smiths Creek, Clinton Township, Romeo, Imlay City, Lapeer, Burton, Grand Blanc, Lexington, and Port Sanilac. Junk Command cuts up, hauls, and disposes of hot tubs, with quotes based on photos.",
+      "Hot tub removal in Port Huron, Marysville, Fort Gratiot, St. Clair, Marine City, Algonac, Smiths Creek, Memphis, Richmond, New Baltimore, Clinton Township, Romeo, Imlay City, Lapeer, Burton, Grand Blanc, Lexington, and Port Sanilac. Junk Command cuts up, hauls, and disposes of hot tubs, with quotes based on photos.",
     image: HOT_TUB_HERO_IMAGE,
     imageAlt: HOT_TUB_HERO_ALT,
     benefits: [
