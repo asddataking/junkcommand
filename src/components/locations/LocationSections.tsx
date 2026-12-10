@@ -256,7 +256,7 @@ export function LocationLocalContext({ location }: { location: LocationPage }) {
           {context.landmarks}
         </p>
         <div>
-          <span className="font-semibold text-white">Trash &amp; bulk pickup: </span>
+          <span className="font-semibold text-white">Local disposal: </span>
           <RichText text={context.disposal} className="mt-1 leading-relaxed text-muted" />
         </div>
       </div>
@@ -331,13 +331,6 @@ export function LocationServices({
         {" "}and{" "}
         <Link href="/what-we-take" className="text-bright hover:text-white">
           what we take
-        </Link>
-        . City carts vs. a hauler:{" "}
-        <Link
-          href="/service-areas/port-huron"
-          className="text-bright hover:text-white"
-        >
-          Port Huron trash &amp; bulk pickup
         </Link>
         .
       </p>

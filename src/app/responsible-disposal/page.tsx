@@ -29,14 +29,14 @@ const pageFaqs = [
   {
     question: "Where does the junk go?",
     answer:
-      "It depends on the mix: donation partners, scrap and e-waste recyclers, and licensed transfer stations serving St. Clair County. We do not dump. Restricted hazardous materials stay with you or a licensed handler — see /what-we-dont-take.",
+      "It depends on the mix: donation partners, scrap and e-waste recyclers, and permitted transfer stations serving St. Clair County. We do not dump. Restricted hazardous materials stay with you or a qualified handler — see /what-we-dont-take.",
   },
 ];
 
 export const metadata = buildPageMetadata({
   title: "Responsible Disposal & Recycling | Junk Command Port Huron",
   description:
-    "Junk Command donates usable items, recycles scrap and electronics when outlets accept them, and uses licensed disposal for the rest in Port Huron and St. Clair County.",
+    "Junk Command donates usable items, recycles scrap and electronics when outlets accept them, and uses permitted disposal facilities for the rest in Port Huron and St. Clair County.",
   path: "/responsible-disposal",
 });
 
@@ -65,7 +65,7 @@ export default function ResponsibleDisposalPage() {
           <p className="mt-4 max-w-2xl text-muted">
             Hauling is only half the job. Junk Command sorts loads so usable
             furniture can be donated, metal and e-waste can be recycled, and
-            true trash goes to licensed facilities — not a ditch off the
+            true trash goes to permitted facilities — not a ditch off the
             expressway.
           </p>
           <div className="mt-8">
@@ -97,7 +97,7 @@ export default function ResponsibleDisposalPage() {
             {
               icon: LandPlot,
               title: "Legal disposal last",
-              body: "What cannot be reused is dumped at licensed transfer stations. We do not take hazardous waste, paint, oil, or propane — those need a different channel.",
+              body: "What cannot be reused is dumped at permitted transfer stations. We do not take hazardous waste, paint, oil, or propane — those need a different channel.",
             },
           ].map((item) => (
             <article

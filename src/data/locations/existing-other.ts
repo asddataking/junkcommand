@@ -497,6 +497,13 @@ export const COUNTY_LOCATIONS: LocationPage[] = [
           "Curbside Command is for qualifying items already outside. Full-service is for items we carry out. A packed garage or whole house is quoted as a load, not as a stack of per-item stickers.",
         ],
       },
+      {
+        heading: "Senior downsizing, including Mount Clemens",
+        body: [
+          "Helping a parent downsize in northern or eastern Macomb County — or in Mount Clemens, which does not have its own page yet? Start with [senior downsizing](/senior-transition). Whole-house jobs after a death or listing are an [estate cleanout](/estate-cleanout). A locker that still holds overflow is a [storage unit cleanout](/storage-unit-cleanout).",
+          "Families who live out of town can send walkthrough photos or a short video. Junk Command quotes from that, then coordinates access with a local relative, realtor, or facility staff. Pricing is quoted after we see the job. You approve the number before we load.",
+        ],
+      },
     ],
     cleanoutHeading: "HOA streets, lake homes, and rural lots",
     cleanoutBody: [

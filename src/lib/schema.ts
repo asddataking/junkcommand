@@ -206,6 +206,8 @@ export function getLocalBusinessSchema() {
       "Appliance removal",
       "Garage cleanouts",
       "Estate cleanouts",
+      "Senior downsizing",
+      "Storage unit cleanouts",
       "Curbside junk pickup",
     ],
     hasOfferCatalog: {

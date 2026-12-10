@@ -166,7 +166,9 @@ export const DOWNSIZING_MOVING: DeliveryPage = {
     "Downsizing help in Port Huron and St. Clair County — removal, donation, delivery, placement, and basic assembly.",
   endCtaLabel: "Plan Your Home Transition",
   relatedLinks: [
+    { label: "Senior Downsizing", href: "/senior-transition" },
     { label: "Estate Cleanouts", href: "/estate-cleanout" },
+    { label: "Storage Unit Cleanouts", href: "/storage-unit-cleanout" },
     { label: "Furniture Removal", href: "/furniture-removal" },
     { label: "Furniture Pickup & Delivery", href: "/furniture-delivery" },
     { label: "Furniture Assembly", href: "/furniture-assembly" },

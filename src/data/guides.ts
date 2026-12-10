@@ -169,7 +169,7 @@ export const GUIDES: Guide[] = [
         id: "when-to-hire-professionals",
         heading: "When to hire professionals for junk removal",
         paragraphs: [
-          "Hire professionals when the items are too heavy, too numerous, too far from the curb, or too time-sensitive for regular trash service. A city trash pickup might handle small weekly waste, but it will not empty a basement, clear an estate, remove a refrigerator, or load a truck full of bulky furniture. Renting a trailer can work for some people, but it still leaves you with lifting, loading, dump fees, sorting, and multiple trips.",
+          "Hire professionals when the items are too heavy, too numerous, too far from the curb, or too time-sensitive for regular garbage service. A weekly cart might handle small household waste, but it will not empty a basement, clear an estate, remove a refrigerator, or load a truck full of bulky furniture. Renting a trailer can work for some people, but it still leaves you with lifting, loading, dump fees, sorting, and multiple trips.",
           "Professional removal is also the safer choice when the path is difficult. Older Port Huron homes can have steep basement stairs, narrow doorways, tight porches, and uneven driveways. Our crew plans the lift, protects the property as much as possible, and carries proper insurance for the work. That matters when a heavy dresser has to turn through a hallway or a washer has to come up from a basement.",
           "For bigger life events, the value is not just muscle. Downsizing, clearing a rental, helping a parent move, or handling an estate comes with enough decisions already. Junk Command brings structure to the removal part so you can focus on what needs your attention. If the project sounds bigger than a single item pickup, start with /estate-cleanout or /garage-cleanout and we will help shape the plan.",
         ],
@@ -659,18 +659,18 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: "licensed-insured-junk-hauler",
-    title: "Are You Licensed and Insured? How to Choose a Junk Hauler",
-    metaTitle: "Licensed Insured Junk Hauler Port Huron MI | Junk Command",
+    title: "Are You Bonded and Insured? How to Choose a Junk Hauler",
+    metaTitle: "Bonded Insured Junk Hauler Port Huron MI | Junk Command",
     metaDescription:
-      "Learn why licensing, insurance, local accountability, clear pricing, and responsible disposal matter when choosing a junk hauler in Port Huron.",
+      "Learn why insurance, local accountability, clear pricing, and responsible disposal matter when choosing a junk hauler in Port Huron.",
     excerpt:
       "Choosing a junk hauler is about more than who can show up cheapest. Learn what to ask before someone removes items from your property.",
     intro: [
-      "When you hire a junk hauler, you are inviting a crew onto your property to move heavy items through your home, load a truck, and take responsibility for where those items go. The cheapest name on a social media post is not always the safest choice. Licensing, insurance, clear communication, and local accountability matter because junk removal can involve property damage, injury risk, disposal rules, and customer trust.",
+      "When you hire a junk hauler, you are inviting a crew onto your property to move heavy items through your home, load a truck, and take responsibility for where those items go. The cheapest name on a social media post is not always the safest choice. Insurance, clear communication, and local accountability matter because junk removal can involve property damage, injury risk, disposal rules, and customer trust.",
       "Junk Command is a veteran-owned Port Huron area company serving the Blue Water Area with professional junk removal, furniture hauling, appliance removal, garage cleanouts, and estate cleanouts. We believe customers should know what to ask before hiring any hauler, whether they choose us or not. A few questions up front can prevent a bad experience later.",
     ],
     quickAnswer:
-      "Choose a junk hauler that is properly licensed where required, insured for the work, locally accountable, clear about pricing, careful inside your property, and responsible about disposal. Ask for the company name, phone number, service area, what is included, what is not accepted, and whether the quote is confirmed before loading. To speak with Junk Command, call 810-242-0429.",
+      "Choose a junk hauler that is insured for the work, locally accountable, clear about pricing, careful inside your property, and responsible about disposal. Ask for the company name, phone number, service area, what is included, what is not accepted, and whether the quote is confirmed before loading. To speak with Junk Command, call 810-242-0429.",
     image: "/images/services/hot-tub-removal.webp",
     imageAlt:
       "Professional junk hauler preparing safe removal of a bulky item in Michigan",
@@ -682,9 +682,9 @@ export const GUIDES: Guide[] = [
     sections: [
       {
         id: "detailed-explanation",
-        heading: "Detailed explanation: what licensing and insurance protect",
+        heading: "Detailed explanation: what insurance and accountability protect",
         paragraphs: [
-          "Licensing and business legitimacy show that the hauler is operating as a real company, not just someone with a truck taking cash on the side. Requirements can vary by location and by the type of work, but the principle is simple: the company should be identifiable, reachable, and willing to stand behind the job. You should know who is coming to your property and how to contact them if there is a question afterward.",
+          "Business legitimacy shows that the hauler is operating as a real company, not just someone with a truck taking cash on the side. Requirements can vary by location and by the type of work, but the principle is simple: the company should be identifiable, reachable, and willing to stand behind the job. You should know who is coming to your property and how to contact them if there is a question afterward.",
           "Insurance matters because junk removal involves risk. A crew may carry a refrigerator across flooring, move a dresser down stairs, load heavy debris, or maneuver around parked vehicles. Even careful crews work around real-world hazards. Insurance is part of professional responsibility, along with training, good communication, and refusing unsafe work when the situation calls for it.",
           "Responsible disposal is another piece of legitimacy. A cut-rate hauler who dumps items illegally can create problems for property owners and the community. Ask where items go and whether the company separates donation, recycling, scrap, or specialty disposal when practical. A professional answer does not have to be complicated, but it should be more than 'do not worry about it.'",
           "Professionalism also shows in boundaries. A responsible hauler will tell you when an item is hazardous, when a gas line needs a qualified disconnect, when demolition is outside the agreed scope, or when a job needs more crew than expected. Saying no or slowing down for safety is not poor service; it is part of doing the work correctly.",

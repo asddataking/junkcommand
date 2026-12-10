@@ -11,6 +11,8 @@ export const KEPT_SERVICE_SLUGS = [
   "swing-set-trampoline-disassembly-removal",
   "property-cleanout",
   "estate-cleanout",
+  "senior-transition",
+  "storage-unit-cleanout",
   "construction-debris-removal",
   "garage-cleanout",
 ] as const;
@@ -75,6 +77,16 @@ export const KEPT_PAGES: {
   },
   { path: "/property-cleanout", label: "Property Cleanouts", group: "services" },
   { path: "/estate-cleanout", label: "Estate Cleanouts", group: "services" },
+  {
+    path: "/senior-transition",
+    label: "Senior Downsizing",
+    group: "services",
+  },
+  {
+    path: "/storage-unit-cleanout",
+    label: "Storage Unit Cleanouts",
+    group: "services",
+  },
   { path: "/garage-cleanout", label: "Garage Cleanouts", group: "services" },
   {
     path: "/construction-debris-removal",
@@ -203,7 +215,6 @@ const SERVICE_REDIRECTS: RedirectRule[] = [
   { source: "/tv-removal", destination: "/appliance-removal" },
   { source: "/refrigerator-removal", destination: "/appliance-removal" },
   { source: "/basement-cleanout", destination: "/garage-cleanout" },
-  { source: "/storage-unit-cleanout", destination: "/estate-cleanout" },
   { source: "/hoarder-cleanout", destination: "/estate-cleanout" },
   { source: "/foreclosure-cleanout", destination: "/estate-cleanout" },
   { source: "/shed-removal", destination: "/construction-debris-removal" },
@@ -342,6 +353,8 @@ export const DEFAULT_PAGE_LASTMOD = "2026-12-04";
 
 export const PAGE_LASTMOD: Partial<Record<KeptPath, string>> = {
   "/": "2026-12-10",
+  "/senior-transition": "2026-12-10",
+  "/storage-unit-cleanout": "2026-12-10",
   "/about": "2026-12-10",
   "/contact": "2026-12-10",
   "/furniture-removal": "2026-12-10",

@@ -71,6 +71,16 @@ export function JunkRemovalServices() {
             </Link>
           </li>
           <li>
+            <Link href="/senior-transition" className="font-semibold text-bright hover:text-white">
+              Senior downsizing
+            </Link>
+          </li>
+          <li>
+            <Link href="/storage-unit-cleanout" className="font-semibold text-bright hover:text-white">
+              Storage unit cleanouts
+            </Link>
+          </li>
+          <li>
             <Link href="/swing-set-trampoline-disassembly-removal" className="font-semibold text-bright hover:text-white">
               Swing set &amp; trampoline disassembly
             </Link>

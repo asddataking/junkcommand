@@ -297,14 +297,6 @@ export function ServicePageContent({ service }: { service: Service }) {
                   </li>
                 ))}
               </ul>
-              <p className="mt-4 text-sm text-muted">
-                <Link
-                  href="/service-areas/port-huron"
-                  className="text-bright hover:text-white"
-                >
-                  Port Huron trash &amp; bulk pickup →
-                </Link>
-              </p>
             </div>
           </div>
         </div>

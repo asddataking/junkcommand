@@ -38,14 +38,6 @@ export function CityServiceLinks({
             </Link>
           </li>
         ))}
-        <li>
-          <Link
-            href="/service-areas/port-huron"
-            className="block text-sm text-muted transition-colors hover:text-bright"
-          >
-            Port Huron trash &amp; bulk pickup
-          </Link>
-        </li>
       </ul>
     </div>
   );
