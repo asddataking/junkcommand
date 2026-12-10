@@ -32,6 +32,18 @@ export const SERVICE_LONGFORM: Record<string, string[]> = {
     "Port Huron has a lot of property turnover — workforce rentals near SC4, older housing stock, and families settling an estate while still living out of town. Kimball Township jobs often include a pole barn or a second garage. St. Clair and Marysville river houses need careful carrying through finished interiors. We already run those streets. If a dead spa is sitting in the yard, include it in the photos. [Hot tub removal](/hot-tub-removal) can be planned with the house instead of as a second trip. If the cleanout also needs a dedicated garage day or construction debris from a light remodel, we can plan it as one project.",
     "Send photos of the rooms that need to be empty, plus any deadline. Call or text 810-242-0429 or use the free estimate form. We will tell you whether it is a one-visit job or a staged cleanout.",
   ],
+  "senior-transition": [
+    "Senior downsizing in Port Huron and the rest of St. Clair County is rarely one sofa. It is a house that held a life — furniture in every room, a garage that has not been parked in, and a family trying to get a parent into a smaller place, assisted living, or a relative’s home without turning the week into a second job. Junk Command is the local crew that hauls what will not come along.",
+    "This page is for adult children helping parents downsize, for a senior moving out of a longtime house in [Port Huron](/service-areas/port-huron), [Marysville](/service-areas/marysville), [Fort Gratiot](/service-areas/fort-gratiot), [Kimball Township](/service-areas/kimball-township), [St. Clair](/service-areas/st-clair), or [Marine City](/service-areas/marine-city), and for the same work in Macomb County towns we already run: [Richmond](/service-areas/richmond), [New Baltimore](/service-areas/new-baltimore), [Chesterfield](/service-areas/chesterfield), and Mount Clemens on the [Macomb County](/service-areas/macomb-county) hub. An [estate cleanout](/estate-cleanout) is the right page when the house has to be emptied after a death or for a sale. A locker full of overflow is a [storage unit cleanout](/storage-unit-cleanout).",
+    "Pricing is quoted after we see the job. Curbside Command starts at $99 when qualifying items are already outside. Full-service Command starts at $129 when we carry items out. Whole-house downsizes are quoted by truck volume from photos or a walkthrough. You approve the price before we load. We do not publish a per-room menu.",
+    "We aim to offer same-day or next-day service whenever our schedule allows. Appointments are booked on a first-come, first-served basis. Closing dates, facility move-in days, and listing photos are useful to mention when you send the address. Call or text 810-242-0429 or use the free estimate form on this page.",
+  ],
+  "storage-unit-cleanout": [
+    "Storage unit cleanouts around Port Huron are the jobs people put off until the monthly bill hurts more than the pile inside. A 5x10 of boxes, a 10x10 of furniture, or a 10x20 that swallowed a garage still has to be emptied before you can stop paying. Junk Command hauls the contents, works within facility hours, and leaves the floor sweepable so the unit can be returned.",
+    "Renters, families, and storage facility managers all use this page. Move-outs, unpaid or abandoned units after the facility has the legal right to clear them, and leftover lockers from a [senior downsizing](/senior-transition) or [estate cleanout](/estate-cleanout) are the usual reasons. We serve [Port Huron](/service-areas/port-huron), [Marysville](/service-areas/marysville), [Fort Gratiot](/service-areas/fort-gratiot), [Kimball Township](/service-areas/kimball-township), and Macomb County stops including [New Baltimore](/service-areas/new-baltimore), [Chesterfield](/service-areas/chesterfield), and [Richmond](/service-areas/richmond).",
+    "Pricing is quoted after we see the job. Photos of the open door, the aisle, and the walls are enough for most units. Curbside Command starts at $99. Full-service Command starts at $129. Dense units are quoted by truck volume. You approve the price before we load.",
+    "We aim to offer same-day or next-day service whenever our schedule allows. Appointments are booked on a first-come, first-served basis. Gate hours matter as much as our calendar. Call or text 810-242-0429 or use the free estimate form. Include the facility name and the unit number.",
+  ],
   "garage-cleanout": [
     "Garage cleanouts are the job Port Huron households put off until they cannot park inside before winter. One-car stalls downtown, two-car attached garages in Marysville, township shops in Kimball, and Fort Gratiot spaces packed with lake gear all look different — and they all end the same way if nobody hauls the overflow. Junk Command clears the junk, leaves the keepers, and sweeps so the floor is actually usable.",
     "We take boxed clutter, old tools, workbenches, sports gear, tires within reason, broken mowers, furniture that migrated to the garage, and mixed household junk. Basement overflow that has been staged in the garage counts. You do not have to bag everything first. Mark what stays or walk us through the stall before we load. If the garage is only the front door to a larger house cleanout, we will say so and point you toward an estate cleanout instead of pretending a single stall quote covers the whole property.",
@@ -236,6 +248,90 @@ export const SERVICE_DETAIL_SECTIONS: Record<string, ServiceDetailSection[]> = {
       paragraphs: [
         "Disassembly is only half of the job. Junk Command loads the pieces and hauls them away. You should not be left with a stack of lumber, a rolled trampoline mat, or a pile of bolts in the grass. After the structure is down, the debris goes on the trailer, and the work path is cleared.",
         "If there is other junk in the same yard — a grill, a pile of brush, or items from a garage — include it in the photos. We would rather quote one combined load than leave you with a second pile to deal with later.",
+      ],
+    },
+  ],
+  "senior-transition": [
+    {
+      heading: "HOW THE PROCESS WORKS",
+      id: "how-it-works",
+      paragraphs: [
+        "Step one is seeing the job. Send room-by-room photos, or a slow walkthrough video from the front door through the garage. Adult children who live out of town do this on a weekend visit or ask a local relative to walk the house on FaceTime. Junk Command replies with a quote from what we can see.",
+        "Step two is the sort. Keepers stay. Donation-worthy furniture and household goods go to local partners when they can take them. Scrap and some electronics are recycled when an outlet accepts them. The rest is hauled. Mark rooms or tape boxes if you already know the plan. We do not guess on photo albums, jewelry, or documents.",
+        "Step three is access. A lockbox, a neighbor with a key, a realtor, or facility staff can meet the crew. We confirm the window, the parking, and who is on site. Step four is the haul. We carry items out, load the truck, and leave the work area broom-clean. You approve the price before we load.",
+      ],
+    },
+    {
+      heading: "KEEP, DONATE, RECYCLE, HAUL",
+      id: "sorting",
+      paragraphs: [
+        "A respectful downsize is a sort, not a dump. Keepers — the chair that is going to the new apartment, the boxes for a sibling, the file of papers — should be in one room or clearly tagged before we start. If you are still deciding, say so. We would rather wait on a marked pile than haul something you wanted.",
+        "Donation is for clean, usable furniture, kitchen goods, and clothing that a local partner can accept. Condition matters. Broken frames, stained mattresses, and water-damaged pieces usually cannot be donated. Recycling covers scrap metal and some electronics when a facility will take them. Everything else is hauled. Junk Command does not appraise items or run an estate sale. If you need that, finish it before the haul date.",
+      ],
+    },
+    {
+      heading: "FAMILIES WHO LIVE OUT OF TOWN",
+      id: "out-of-town",
+      paragraphs: [
+        "Many of the senior move-outs we do are for adult children in another state. You do not have to fly in for the truck day. Send a walkthrough video, a floor-plan note, and photos of stairs, the driveway, and anything heavy. Name a local contact — a sibling, a neighbor, a realtor, or facility staff — who can let us in.",
+        "We text updates as rooms are cleared. If a keeper turns up that was not marked, we pause and ask. Invoices can go to the person paying, even when they are not on site. Call or text 810-242-0429 so the thread stays with the same crew that will show up.",
+      ],
+    },
+    {
+      heading: "REALTORS AND FACILITY STAFF",
+      id: "realtors-and-facilities",
+      paragraphs: [
+        "Realtors use Junk Command when a listing cannot photograph until the extra furniture is gone, or when a seller has already moved to assisted living and the house is still full. Send the lockbox code, HOA loading rules, and the date photos need to happen. We invoice the name you give us.",
+        "Assisted living and nursing home staff can share loading-dock hours, where a truck may park, and whether a unit has to be empty by a set day. We work inside those rules. Junk Command hauls furniture and household goods. We do not pack medical equipment that is still in use, and we do not handle the facility lease.",
+      ],
+    },
+    {
+      heading: "ST. CLAIR AND MACOMB COUNTY TOWNS",
+      id: "service-area",
+      paragraphs: [
+        "Port Huron is home base, so senior move-outs here are neighborhood stops. [Marysville](/service-areas/marysville) and [Fort Gratiot](/service-areas/fort-gratiot) are minutes away. [Kimball Township](/service-areas/kimball-township) jobs often include a second garage or a barn. [St. Clair](/service-areas/st-clair) and [Marine City](/service-areas/marine-city) are river-town houses with tighter entries. In Macomb County we already run [Richmond](/service-areas/richmond), [New Baltimore](/service-areas/new-baltimore), and [Chesterfield](/service-areas/chesterfield). Mount Clemens does not have its own page yet; start from the [Macomb County](/service-areas/macomb-county) hub and send the address with the photos.",
+      ],
+    },
+  ],
+  "storage-unit-cleanout": [
+    {
+      heading: "ABANDONED AND UNPAID UNITS",
+      id: "abandoned-units",
+      paragraphs: [
+        "Facility managers call when a unit is unpaid, the notices are done, and the contents still have to leave so the locker can be rented again. Junk Command hauls that load. We do not cut locks, post legal notices, or run the auction. Please confirm you have the legal right to clear the unit before we arrive.",
+        "Send photos after the door is open, the facility address, the unit numbers, gate hours, and who will meet the crew. Several units on one property can often share a visit. Invoicing can go to the facility when you give us a billing name.",
+      ],
+    },
+    {
+      heading: "MOVE-OUTS AND OVERFLOW FROM A HOUSE",
+      id: "move-outs",
+      paragraphs: [
+        "Renters empty a unit because the monthly bill is now the problem, or because a move is done and the leftover furniture never got a second trip. Families use the same visit after a [senior downsizing](/senior-transition) or [estate cleanout](/estate-cleanout), when overflow was parked in a locker “for later” and later never came.",
+        "Mark keepers or move them to one side. We load the rest. If a few pieces still need to go to a relative’s house, say so in the notes — that may be a delivery question, not a haul.",
+      ],
+    },
+    {
+      heading: "HELP FOR STORAGE FACILITY MANAGERS",
+      id: "facility-managers",
+      paragraphs: [
+        "Managers in Port Huron, St. Clair County, and Macomb County can treat Junk Command like a hauling vendor: photos, unit list, access window, billing name. We work within your gate hours and loading rules. We do not need a public shop appointment. The truck comes to the facility.",
+        "If the same property also has a dumpster enclosure or a shop cleanout, include those photos. One driveway visit is usually better than two. Light commercial loads belong on our [commercial junk removal](/commercial-junk-removal) page when the job is a storefront or warehouse rather than a rented locker.",
+      ],
+    },
+    {
+      heading: "WHAT WE HAUL, DONATE, AND RECYCLE",
+      id: "what-we-haul",
+      paragraphs: [
+        "Furniture, mattresses, boxed household goods, appliances, electronics, exercise gear, seasonal decorations, and mixed junk are the usual unit. We do not take wet paint, fuels, chemicals, asbestos, or medical waste. If a tote looks like chemicals, send a close photo before the appointment.",
+        "Clean, usable pieces can go to local donation partners when they can take them. Scrap metal and some electronics are recycled when an outlet accepts them. The rest is hauled. We do not appraise contents or cherry-pick a unit for resale.",
+      ],
+    },
+    {
+      heading: "HOW A UNIT CLEANOUT IS PRICED",
+      id: "pricing",
+      paragraphs: [
+        "Pricing is quoted after we see the job. Open-door photos beat a size label. A loosely packed 10x10 can be smaller than a dense 5x10. Curbside Command starts at $99 when qualifying items are already outside. Full-service Command starts at $129. Most units sit above those floors because of volume. You approve the price before we load.",
+        "Access changes the number: long carries from a back row, stairs, a narrow aisle, or a gate that only opens for a short window. Include those details. We aim to offer same-day or next-day service whenever our schedule allows. Appointments are booked on a first-come, first-served basis.",
       ],
     },
   ],

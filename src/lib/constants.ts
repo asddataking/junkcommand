@@ -160,6 +160,8 @@ export const SERVICES_NAV = {
       links: [
         { label: "Property Cleanouts", href: "/property-cleanout" },
         { label: "Estate Cleanouts", href: "/estate-cleanout" },
+        { label: "Senior Downsizing", href: "/senior-transition" },
+        { label: "Storage Unit Cleanouts", href: "/storage-unit-cleanout" },
         { label: "Garage Cleanouts", href: "/garage-cleanout" },
       ],
     },
@@ -192,6 +194,8 @@ export const FOOTER_LINKS = {
     { label: "Swing Set & Trampoline Disassembly", href: "/swing-set-trampoline-disassembly-removal" },
     { label: "Property Cleanouts", href: "/property-cleanout" },
     { label: "Estate Cleanouts", href: "/estate-cleanout" },
+    { label: "Senior Downsizing", href: "/senior-transition" },
+    { label: "Storage Unit Cleanouts", href: "/storage-unit-cleanout" },
     { label: "Garage Cleanouts", href: "/garage-cleanout" },
     { label: "Construction Debris", href: "/construction-debris-removal" },
     { label: "Commercial Junk Removal", href: "/commercial-junk-removal" },

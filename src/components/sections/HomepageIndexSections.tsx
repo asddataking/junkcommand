@@ -32,6 +32,20 @@ export function HomepageIndexSections() {
               Michigan. We run furniture, appliances, garage cleanouts, estate
               cleanouts,{" "}
               <Link
+                href="/senior-transition"
+                className="font-semibold text-bright hover:text-white"
+              >
+                senior downsizing
+              </Link>
+              ,{" "}
+              <Link
+                href="/storage-unit-cleanout"
+                className="font-semibold text-bright hover:text-white"
+              >
+                storage unit cleanouts
+              </Link>
+              ,{" "}
+              <Link
                 href="/hot-tub-removal"
                 className="font-semibold text-bright hover:text-white"
               >

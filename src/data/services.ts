@@ -645,75 +645,253 @@ export const SERVICES: Service[] = [
         description:
           "Kept pieces can be delivered to a family member or a new home instead of being hauled away.",
       },
+      {
+        label: "Senior Downsizing",
+        href: "/senior-transition",
+        description:
+          "Helping a parent move into assisted living or a smaller home? Start on the senior downsizing page.",
+      },
+      {
+        label: "Storage Unit Cleanouts",
+        href: "/storage-unit-cleanout",
+        description:
+          "A locker that still holds leftover furniture and boxes is a storage unit cleanout, not an estate job.",
+      },
+    ],
+  },
+  {
+    slug: "senior-transition",
+    title: "Senior Downsizing",
+    shortTitle: "Senior Downsizing",
+    metaTitle: "Senior Downsizing in St. Clair & Macomb | Junk Command",
+    metaDescription:
+      "Helping parents downsize in Port Huron, St. Clair & Macomb Counties. Assisted living move-outs and estate cleanouts. Photo quote. 810-242-0429.",
+    h1: "Senior Downsizing & Move-Out Help in St. Clair & Macomb Counties",
+    eyebrow: "Families, Facilities & Realtors",
+    intro:
+      "Helping a parent leave a longtime home is a lot of decisions on a hard timeline. Junk Command hauls what will not come along — furniture, appliances, boxed clutter, and garage overflow — so the family can focus on the move, not the pile.",
+    description:
+      "Junk Command helps families with senior downsizing, assisted living and nursing home move-outs, and estate cleanouts across Port Huron, St. Clair County, and Macomb County. Quotes come from photos. You approve the price before we load.",
+    image: "/images/services/estate-cleanout.webp",
+    imageAlt:
+      "Household contents staged during a property cleanout — the kind of load Junk Command hauls for senior move-outs in St. Clair County",
+    benefits: [
+      "Photo or video walkthroughs for families who live out of town",
+      "Keep, donate, recycle, and haul sorting when you ask",
+      "Coordination with realtors and facility staff",
+      "Bonded and insured crew based in Port Huron",
+    ],
+    process: [
+      {
+        title: "Send photos or a walkthrough video",
+        description:
+          "Adult children, a local relative, or a realtor can walk the rooms on video. We quote from what we can see — no guesswork on hidden piles.",
+      },
+      {
+        title: "Sort keep, donate, recycle, haul",
+        description:
+          "Mark keepers, donation-worthy pieces, and what leaves. We follow that plan. We do not guess on heirlooms.",
+      },
+      {
+        title: "Coordinate access and clear the home",
+        description:
+          "We work around lockboxes, facility windows, and family schedules. The space is left broom-clean so the next step — listing, keys, or a smaller home — can happen.",
+      },
+    ],
+    whatWeTake: [
+      "Furniture, mattresses, and bed frames",
+      "Appliances and electronics",
+      "Boxed household goods",
+      "Garage, basement, and attic overflow",
+      "Patio sets and outdoor furniture",
+      "Items left after a move to assisted living",
+      "Estate contents after keepers are claimed",
+      "Storage leftover from a downsize",
+    ],
+    faqs: [
+      {
+        question: "Can Junk Command help with senior downsizing in Port Huron?",
+        answer:
+          "Yes. Junk Command hauls the furniture, appliances, and household goods that will not fit the next place. We serve Port Huron, Marysville, Fort Gratiot, Kimball Township, St. Clair, Marine City, and Macomb County towns including Richmond, New Baltimore, Chesterfield, and Mount Clemens on routes we already run. Call or text 810-242-0429 with photos.",
+      },
+      {
+        question: "Do you handle assisted living or nursing home move-outs?",
+        answer:
+          "Yes. Families use Junk Command when a parent is moving into assisted living or a nursing home and the house, apartment, or extra furniture still has to leave. We can also haul items from a facility unit when staff allow access. Tell us the address, the access plan, and any facility rules when you send photos.",
+      },
+      {
+        question: "We live out of town. Can you still do the job?",
+        answer:
+          "Yes. Send a walkthrough video or room-by-room photos. Mark keepers in the notes or have a local relative, realtor, or neighbor meet the crew. Junk Command quotes from the photos, confirms access, and texts updates. You do not have to be in Michigan on the work day.",
+      },
+      {
+        question: "Do you work with realtors and facility staff?",
+        answer:
+          "Yes. Realtors send listing-prep photos and lockbox codes. Facility staff can share loading-dock hours and where the truck may park. We invoice the name you give us. Junk Command handles the haul, not the lease paperwork or medical arrangements.",
+      },
+      {
+        question: "How does keep, donate, recycle, and haul sorting work?",
+        answer:
+          "Walk the property with us, or mark boxes and rooms in advance. Keepers stay. Clean, usable furniture and household goods can go to local donation partners when they can take them. Scrap metal and some electronics are recycled when an outlet accepts them. The rest is hauled. We do not appraise items or run an estate sale.",
+      },
+      {
+        question: "How much does a senior move-out cost?",
+        answer:
+          "Pricing is quoted after we see the job — photos or a walkthrough. Curbside Command starts at $99 when qualifying items are already outside. Full-service Command starts at $129 when we carry items out. Whole-house downsizes and estate cleanouts are quoted by truck volume. You approve the price before we load.",
+      },
+      {
+        question: "How soon can you come?",
+        answer:
+          "We aim to offer same-day or next-day service whenever our schedule allows. Appointments are booked on a first-come, first-served basis. Closing dates, facility move-in days, and listing photos are useful to mention when you send the address.",
+      },
+      {
+        question: "How is this different from an estate cleanout?",
+        answer:
+          "Senior downsizing is for a living person moving into a smaller home, assisted living, or a family member’s house. An estate cleanout is usually a whole property after a death or for a sale. Many families use both. If the house has to be emptied, start on the estate cleanout page. If some furniture is still going to the new place, this page is the better start.",
+      },
+    ],
+    relatedSlugs: ["estate-cleanout", "garage-cleanout", "furniture-removal"],
+    startingPrice: "Custom quote",
+    ctaTitle: "READY TO HELP A PARENT DOWNSIZE?",
+    ctaDescription:
+      "Send Junk Command photos of the rooms that need to be empty. We quote from what we can see. You approve the price before we load.",
+    extraRelatedLinks: [
+      {
+        label: "Estate Cleanouts",
+        href: "/estate-cleanout",
+        description:
+          "Settling a loved one's home, or emptying a house for a listing? Start on the estate cleanout page.",
+      },
+      {
+        label: "Downsizing & Home Transitions",
+        href: "/downsizing-moving",
+        description:
+          "Need kept furniture delivered, placed, or assembled in the new home? Use the downsizing page.",
+      },
+      {
+        label: "Storage Unit Cleanouts",
+        href: "/storage-unit-cleanout",
+        description:
+          "A locker that still holds overflow from the house is a storage unit cleanout.",
+      },
     ],
   },
   {
     slug: "storage-unit-cleanout",
     title: "Storage Unit Cleanouts",
-    shortTitle: "Storage",
-    metaTitle: "Storage Unit Cleanout Port Huron MI | Junk Command",
+    shortTitle: "Storage Unit",
+    metaTitle: "Storage Unit Cleanout in Port Huron, MI | Junk Command",
     metaDescription:
-      "Storage unit cleanouts near Port Huron & St. Clair County. End the rental, clear the unit, reclaim your budget. Call 810-242-0429.",
-    h1: "Storage Unit Cleanouts in Port Huron",
-    eyebrow: "Stop Paying for Clutter",
+      "Storage unit cleanouts in Port Huron, St. Clair County, and Macomb County. Abandoned units, move-outs, facility help. Photo quote. 810-242-0429.",
+    h1: "Storage Unit Cleanouts in Port Huron & St. Clair County, MI",
+    eyebrow: "Units, Move-Outs & Facility Managers",
     intro:
-      "If your storage unit has become an expensive junk drawer, we empty it fast — furniture, boxes, and forgotten projects — so you can cancel the rental.",
+      "A storage unit that has become an expensive extra room still has to be emptied. Junk Command hauls the furniture, boxes, and leftover projects so you can return the unit — or so a facility manager can clear an unpaid locker.",
     description:
-      "Junk Command clears storage units throughout Southeast Michigan with flexible scheduling that works around facility access hours.",
-    image: "/images/services/storage-unit-cleanout.webp",
-    imageAlt: "Junk Command emptying a storage unit filled with household junk",
+      "Junk Command empties storage units in Port Huron, St. Clair County, and Macomb County. We work around facility hours, quote from photos, and haul mixed household junk, furniture, and appliances. You approve the price before we load.",
+    image: "/images/services/garage-cleanout.webp",
+    imageAlt:
+      "Boxes and household items ready for haul-away — typical of a storage unit cleanout Junk Command quotes from photos",
     benefits: [
-      "Full unit wipeouts or partial removals",
-      "Works with most storage facility access rules",
-      "Furniture, boxes, and mixed junk welcome",
-      "Helps you stop monthly storage fees ASAP",
+      "Full wipeouts or partial removals — we only take what you mark",
+      "Works within facility access hours and loading rules",
+      "Help for renters, families, and storage facility managers",
+      "Donation and recycling when items are in usable condition",
     ],
     process: [
       {
-        title: "Share unit size and photos",
+        title: "Send unit size and photos",
         description:
-          "A few photos of the open unit let us quote without wasting your time on-site.",
+          "Open the door, photograph the aisle and the walls, and note the facility address and access window. That is usually enough to quote.",
       },
       {
-        title: "Meet at the facility",
+        title: "Confirm access and keepers",
         description:
-          "We arrive during your access window and load everything marked for removal.",
+          "You, a family member, or a facility manager meets us or shares a gate code. Mark anything that stays. We load the rest.",
       },
       {
-        title: "Leave it empty",
+        title: "Leave the unit empty",
         description:
-          "Sweep-out ready so you can return the unit and end the rental.",
+          "We sweep the floor so the unit can be returned or re-rented. Donation-worthy pieces go to local partners when they can take them.",
       },
     ],
     whatWeTake: [
       "Furniture and mattresses",
-      "Boxes and totes",
-      "Appliances",
-      "Exercise gear",
-      "Business inventory leftovers",
-      "Electronics",
+      "Boxes, totes, and bagged clutter",
+      "Appliances and electronics",
+      "Exercise equipment",
       "Seasonal decorations",
-      "General mixed junk",
+      "Business inventory leftovers",
+      "Garage overflow stored off-site",
+      "Mixed household junk",
     ],
     faqs: [
       {
-        question: "Do you need facility approval?",
+        question: "Can you empty an abandoned or unpaid storage unit?",
         answer:
-          "You are responsible for access. We work within the facility rules and hours you provide.",
+          "Yes, when you have the legal right to clear it. Facility managers and owners send photos and access instructions after their own notices and auctions are complete. Junk Command hauls the contents. We do not cut locks, post notices, or run the auction.",
       },
       {
-        question: "Can you clear a 10x20 unit in one trip?",
+        question: "Do you help storage facility managers?",
         answer:
-          "Often yes. Extremely dense units may need additional volume — we quote honestly from photos.",
+          "Yes. Managers in Port Huron, St. Clair County, and Macomb County can send photos of units that need to be emptied for turnover. Tell us the facility address, unit numbers, gate hours, and who will meet the crew. Invoicing can go to the facility when you give us a billing name.",
       },
       {
-        question: "What if I want to keep a few items?",
+        question: "What do you haul from a storage unit?",
         answer:
-          "Mark keepers clearly or move them aside before we arrive. We only take what you designate.",
+          "Furniture, mattresses, boxed household goods, appliances, electronics, exercise gear, seasonal decorations, and mixed junk. We do not take wet paint, fuels, chemicals, asbestos, or medical waste. If you are unsure, send a photo of the item.",
+      },
+      {
+        question: "Can I keep some items in the unit?",
+        answer:
+          "Yes. Move keepers to one side or mark them clearly before we arrive. We only load what you designate. If a relative still needs a few pieces delivered, say so — that may belong on our furniture delivery page instead of in the haul.",
+      },
+      {
+        question: "Do you donate or recycle storage unit contents?",
+        answer:
+          "When items are clean and usable, we can route them to local donation partners. Scrap metal and some electronics are recycled when an outlet accepts them. The rest is hauled. We do not appraise units or run a resale shop.",
+      },
+      {
+        question: "How much does a storage unit cleanout cost?",
+        answer:
+          "Pricing is quoted after we see the job. Photos of the open unit are the usual start. Curbside Command starts at $99 for qualifying items already outside. Full-service Command starts at $129. Dense 10x10 and 10x20 units are quoted by truck volume. You approve the price before we load.",
+      },
+      {
+        question: "Do I need facility approval?",
+        answer:
+          "You are responsible for access. We work within the hours, gate codes, and loading rules you give us. If a manager needs to escort the crew, include that in the notes.",
+      },
+      {
+        question: "How soon can you empty a unit?",
+        answer:
+          "We aim to offer same-day or next-day service whenever our schedule allows. Appointments are booked on a first-come, first-served basis. Facility hours and gate access set the window as much as our calendar does.",
       },
     ],
-    relatedSlugs: ["estate-cleanout", "garage-cleanout", "furniture-removal"],
-    startingPrice: "Volume-based",
+    relatedSlugs: ["estate-cleanout", "garage-cleanout", "senior-transition"],
+    startingPrice: "Custom quote",
+    ctaTitle: "READY TO EMPTY A STORAGE UNIT?",
+    ctaDescription:
+      "Send Junk Command photos of the open unit and the facility address. We quote from what we can see. You approve the price before we load.",
+    extraRelatedLinks: [
+      {
+        label: "Senior Downsizing",
+        href: "/senior-transition",
+        description:
+          "Overflow from a parent’s house often ends up in a locker. Pair a storage unit cleanout with senior downsizing help.",
+      },
+      {
+        label: "Estate Cleanouts",
+        href: "/estate-cleanout",
+        description:
+          "If the unit is leftover from an inherited house, the estate cleanout page covers the home itself.",
+      },
+      {
+        label: "Garage Cleanouts",
+        href: "/garage-cleanout",
+        description:
+          "A packed garage at the house is often the same pile, just closer to the driveway.",
+      },
+    ],
   },
   {
     slug: "hoarder-cleanout",

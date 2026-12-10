@@ -164,6 +164,13 @@ export const NORTH_MACOMB_LOCATIONS: LocationPage[] = [
           "We schedule Richmond with Memphis, New Haven, and Armada. We aim to offer same-day or next-day service whenever our schedule allows. Appointments are booked on a first-come, first-served basis. You approve the price before we load.",
         ],
       },
+      {
+        heading: "Helping parents downsize in Richmond",
+        body: [
+          "Helping a parent move into assisted living or a smaller home in Richmond? Start with [senior downsizing](/senior-transition). Whole-house jobs after a death or listing are an [estate cleanout](/estate-cleanout). A locker that still holds overflow is a [storage unit cleanout](/storage-unit-cleanout).",
+          "Families who live out of town can send walkthrough photos or a short video. Junk Command quotes from that, then coordinates access with a local relative, realtor, or facility staff. Pricing is quoted after we see the job. You approve the number before we load.",
+        ],
+      },
     ],
     faqs: [
       {

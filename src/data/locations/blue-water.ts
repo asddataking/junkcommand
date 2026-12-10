@@ -53,6 +53,15 @@ export const BLUE_WATER_LOCATIONS: LocationPage[] = [
       "st-clair",
       "smiths-creek",
     ],
+    extraSections: [
+      {
+        heading: "Helping parents downsize in Port Huron",
+        body: [
+          "Helping a parent move into assisted living, a smaller home, or a family member’s house in Port Huron? Start with [senior downsizing](/senior-transition). Whole-house jobs after a death or listing are an [estate cleanout](/estate-cleanout). A locker that still holds overflow is a [storage unit cleanout](/storage-unit-cleanout).",
+          "Families who live out of town can send walkthrough photos or a short video. Junk Command quotes from that, then coordinates access with a local relative, realtor, or facility staff. Pricing is quoted after we see the job. You approve the number before we load.",
+        ],
+      },
+    ],
     faqs: [
       {
         question: "How much does junk removal cost in Port Huron?",
@@ -129,6 +138,15 @@ export const BLUE_WATER_LOCATIONS: LocationPage[] = [
       "kimball-township",
       "st-clair",
       "smiths-creek",
+    ],
+    extraSections: [
+      {
+        heading: "Senior move-outs in Fort Gratiot Township",
+        body: [
+          "Helping a parent leave a lakeshore or township house in Fort Gratiot? Start with [senior downsizing](/senior-transition). Whole-house jobs after a death or listing are an [estate cleanout](/estate-cleanout). A locker that still holds overflow is a [storage unit cleanout](/storage-unit-cleanout).",
+          "Families who live out of town can send walkthrough photos or a short video. Junk Command quotes from that, then coordinates access with a local relative, realtor, or facility staff. Pricing is quoted after we see the job. You approve the number before we load.",
+        ],
+      },
     ],
     faqs: [
       {
@@ -216,6 +234,15 @@ export const BLUE_WATER_LOCATIONS: LocationPage[] = [
       "romeo",
       "marine-city",
     ],
+    extraSections: [
+      {
+        heading: "Helping parents downsize in Marysville",
+        body: [
+          "Helping a parent move into assisted living or a smaller home in Marysville? Start with [senior downsizing](/senior-transition). Whole-house jobs after a death or listing are an [estate cleanout](/estate-cleanout). A locker that still holds overflow is a [storage unit cleanout](/storage-unit-cleanout).",
+          "Families who live out of town can send walkthrough photos or a short video. Junk Command quotes from that, then coordinates access with a local relative, realtor, or facility staff. Pricing is quoted after we see the job. You approve the number before we load.",
+        ],
+      },
+    ],
     faqs: [
       {
         question: "How much does junk removal cost in Marysville?",
@@ -301,6 +328,15 @@ export const BLUE_WATER_LOCATIONS: LocationPage[] = [
       "fort-gratiot",
       "st-clair",
       "smiths-creek",
+    ],
+    extraSections: [
+      {
+        heading: "Senior downsizing in Kimball Township",
+        body: [
+          "Helping a parent leave a Kimball, Wadhams, or Smiths Creek house — including a second garage or barn? Start with [senior downsizing](/senior-transition). Whole-house jobs after a death or listing are an [estate cleanout](/estate-cleanout). A locker that still holds overflow is a [storage unit cleanout](/storage-unit-cleanout).",
+          "Families who live out of town can send walkthrough photos or a short video. Junk Command quotes from that, then coordinates access with a local relative, realtor, or facility staff. Pricing is quoted after we see the job. You approve the number before we load.",
+        ],
+      },
     ],
     faqs: [
       {
@@ -485,6 +521,15 @@ export const BLUE_WATER_LOCATIONS: LocationPage[] = [
       "kimball-township",
       "marine-city",
     ],
+    extraSections: [
+      {
+        heading: "Helping parents downsize in St. Clair",
+        body: [
+          "Helping a parent leave a riverfront or neighborhood house in St. Clair? Start with [senior downsizing](/senior-transition). Whole-house jobs after a death or listing are an [estate cleanout](/estate-cleanout). A locker that still holds overflow is a [storage unit cleanout](/storage-unit-cleanout).",
+          "Families who live out of town can send walkthrough photos or a short video. Junk Command quotes from that, then coordinates access with a local relative, realtor, or facility staff. Pricing is quoted after we see the job. You approve the number before we load.",
+        ],
+      },
+    ],
     faqs: [
       {
         question: "How much does junk removal cost in St. Clair?",
@@ -567,6 +612,15 @@ export const BLUE_WATER_LOCATIONS: LocationPage[] = [
     midCtaDescription:
       "Cottage furniture, a packed garage, or an inherited river house — send photos and we will quote the Marine City job before we roll down from Port Huron.",
     nearbySlugs: ["st-clair", "marysville", "port-huron", "smiths-creek"],
+    extraSections: [
+      {
+        heading: "Senior move-outs in Marine City",
+        body: [
+          "Helping a parent leave a river house or cottage in Marine City? Start with [senior downsizing](/senior-transition). Whole-house jobs after a death or listing are an [estate cleanout](/estate-cleanout). A locker that still holds overflow is a [storage unit cleanout](/storage-unit-cleanout).",
+          "Families who live out of town can send walkthrough photos or a short video. Junk Command quotes from that, then coordinates access with a local relative, realtor, or facility staff. Pricing is quoted after we see the job. You approve the number before we load.",
+        ],
+      },
+    ],
     faqs: [
       {
         question: "How far is Marine City from your Port Huron base?",
@@ -764,6 +818,13 @@ export const BLUE_WATER_LOCATIONS: LocationPage[] = [
           "We schedule New Baltimore with Chesterfield as an Anchor Bay / northeastern Macomb route from Port Huron. We aim to offer same-day or next-day service whenever our schedule allows. Appointments are booked on a first-come, first-served basis. You approve the price before we load.",
         ],
       },
+      {
+        heading: "Helping parents downsize in New Baltimore",
+        body: [
+          "Helping a parent move into assisted living or a smaller home in New Baltimore? Start with [senior downsizing](/senior-transition). Whole-house jobs after a death or listing are an [estate cleanout](/estate-cleanout). A locker that still holds overflow is a [storage unit cleanout](/storage-unit-cleanout).",
+          "Families who live out of town can send walkthrough photos or a short video. Junk Command quotes from that, then coordinates access with a local relative, realtor, or facility staff. Pricing is quoted after we see the job. You approve the number before we load.",
+        ],
+      },
     ],
     faqs: [
       {
@@ -848,6 +909,13 @@ export const BLUE_WATER_LOCATIONS: LocationPage[] = [
         body: [
           "If a sofa is already at the curb and it fits the township’s contracted hauler rules, that program may be the cheaper path — check the current Priority Waste guide. Call Junk Command when the pile is still in the garage, bigger than a handful of bulky items, includes a hot tub, or you need a confirmed photo quote and a scheduled crew instead of waiting on a cart day.",
           "Waterfront lots add soft yards, deck steps, and narrow Jefferson parking. HOA streets add loading rules. Send those details with the photos so the quote matches the carry.",
+        ],
+      },
+      {
+        heading: "Senior downsizing in Chesterfield Township",
+        body: [
+          "Helping a parent leave a subdivision, condo, or shoreline home in Chesterfield? Start with [senior downsizing](/senior-transition). Whole-house jobs after a death or listing are an [estate cleanout](/estate-cleanout). A locker that still holds overflow is a [storage unit cleanout](/storage-unit-cleanout).",
+          "Families who live out of town can send walkthrough photos or a short video. Junk Command quotes from that, then coordinates access with a local relative, realtor, or facility staff. Pricing is quoted after we see the job. You approve the number before we load.",
         ],
       },
     ],
