@@ -10,7 +10,7 @@ export function LandingServiceAreas({
   title = "AREAS WE SERVE",
   intro,
   areas,
-  allAreasHref = "/#service-areas",
+  allAreasHref = "/service-areas",
 }: {
   title?: string;
   intro: string;

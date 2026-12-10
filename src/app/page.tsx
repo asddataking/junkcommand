@@ -13,6 +13,7 @@ import { ServiceAreaSection } from "@/components/sections/ServiceAreaSection";
 import { ServicesGrid } from "@/components/sections/ServicesGrid";
 import { HomepageFaq } from "@/components/sections/HomepageFaq";
 import { HomepageIndexSections } from "@/components/sections/HomepageIndexSections";
+import { GoogleReviewsBlock } from "@/components/sections/GoogleReviewsBlock";
 import { FinalCTA } from "@/components/sections/FinalCTA";
 import { GoogleMapsListing } from "@/components/shared/GoogleMapsListing";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -26,7 +27,7 @@ import {
 } from "@/lib/schema";
 
 const HOME_TITLE =
-  "Junk Removal Port Huron & St. Clair County, MI | Curbside Pickup From $99";
+  "Junk Removal Port Huron, MI | Veteran-Owned | From $99";
 
 // Absolute title only. Do not set openGraph/twitter here — Next replaces those
 // objects instead of merging, which would drop the root layout share image.
@@ -55,6 +56,7 @@ export default function Home() {
         <HowItWorks />
         <QuoteForm />
         <WhyChooseUs />
+        <GoogleReviewsBlock />
         <ServiceAreaSection />
         <GoogleMapsListing />
         <ServicesGrid />

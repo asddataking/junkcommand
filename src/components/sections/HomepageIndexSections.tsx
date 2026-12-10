@@ -62,8 +62,7 @@ export function HomepageIndexSections() {
               garage overflow, hot tubs, and mixed construction debris that is
               not hazardous. What we do not haul is fuel, wet paint, asbestos,
               propane tanks, and medical waste. If you are unsure, send a photo.
-              Same-day or next-day windows may be available when the job fits a
-              route already moving through town.
+              We aim to offer same-day or next-day service whenever our schedule allows. Appointments are booked on a first-come, first-served basis.
             </p>
             <p>
               Call or text{" "}
@@ -144,13 +143,22 @@ export function HomepageIndexSections() {
             id="kept-areas-heading"
             className="mt-3 font-display text-4xl tracking-[0.08em] text-white sm:text-5xl"
           >
-            CITIES WE SERVE FROM PORT HURON
+            AREAS WE SERVE FROM PORT HURON
           </h2>
           <p className="mt-4 max-w-3xl text-muted">
-            Indexed city pages cover the stops we already run from Port Huron —
-            the Blue Water core plus Marine City, Smiths Creek, Romeo, Imlay
-            City, and Lapeer. Nearby towns still get service; older thin URLs
-            redirect to the closest kept page.
+            Every city page we keep in search is listed here, grouped on the{" "}
+            <Link href="/service-areas" className="font-semibold text-bright hover:text-white">
+              service areas hub
+            </Link>{" "}
+            by county. Macomb towns also live on{" "}
+            <Link
+              href="/service-areas/macomb-county"
+              className="font-semibold text-bright hover:text-white"
+            >
+              the Macomb County page
+            </Link>
+            . We are a Port Huron–based service-area crew — the truck comes to
+            your property.
           </p>
           <ul className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
             {AREA_PAGES.map((page) => (

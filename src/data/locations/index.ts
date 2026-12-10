@@ -8,6 +8,7 @@ import {
   COUNTY_LOCATIONS,
 } from "@/data/locations/existing-other";
 import { EXPANDED_AREA_LOCATIONS } from "@/data/locations/expanded-areas";
+import { MACOMB_OAKLAND_LOCATIONS } from "@/data/locations/macomb-oakland";
 import { LOCATION_REGIONS } from "@/data/locations/regions";
 import { isKeptCitySlug } from "@/data/indexing";
 
@@ -19,6 +20,7 @@ export const LOCATIONS: LocationPage[] = [
   ...ALSO_SERVED_LOCATIONS,
   ...COUNTY_LOCATIONS,
   ...EXPANDED_AREA_LOCATIONS,
+  ...MACOMB_OAKLAND_LOCATIONS,
 ];
 
 const bySlug = new Map(LOCATIONS.map((location) => [location.slug, location]));

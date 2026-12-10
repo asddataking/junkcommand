@@ -6,7 +6,8 @@ export type LocationRegionId =
   | "north-macomb"
   | "southern-lapeer"
   | "also-served"
-  | "county";
+  | "county"
+  | "oakland";
 
 export type LocationImageRole = "hero" | "intro" | "services" | "cleanout" | "gallery";
 
@@ -30,6 +31,11 @@ export type LocationLocalContext = {
   disposal: string;
 };
 
+export type LocationExtraSection = {
+  heading: string;
+  body: string[];
+};
+
 export type LocationPage = {
   slug: string;
   name: string;
@@ -42,14 +48,20 @@ export type LocationPage = {
   eyebrow: string;
   heroIntro: string;
   localIntro: string[];
+  introHeading?: string;
   localContext?: LocationLocalContext;
+  localContextHeading?: string;
   featuredServiceSlugs: string[];
   servicesIntro: string;
+  servicesHeading?: string;
   cleanoutHeading: string;
   cleanoutBody: string[];
+  extraSections?: LocationExtraSection[];
   midCtaTitle: string;
   midCtaDescription: string;
   nearbySlugs: string[];
+  nearbyHeading?: string;
+  mapHeading?: string;
   faqs: LocationFaq[];
   layout: LocationLayout;
   images: LocationImage[];

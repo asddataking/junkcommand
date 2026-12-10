@@ -21,9 +21,10 @@ const crumbs = [
 ];
 
 export const metadata = buildPageMetadata({
-  title: "Areas We Serve | Junk Removal Across SE Michigan | Junk Command",
+  title:
+    "Junk Removal Service Areas | St. Clair, Macomb & Lapeer Counties | Junk Command",
   description:
-    "Junk Command provides junk removal across the Blue Water Area, I-69 corridor, north Macomb, and southern Lapeer County. See the towns we serve and get a free estimate.",
+    "Junk Command hauls junk from Port Huron across St. Clair, Macomb, Lapeer, Oakland, Genesee, and Sanilac Counties. Free photo estimate. Call 810-242-0429.",
   path: "/service-areas",
 });
 
@@ -43,10 +44,17 @@ export default function ServiceAreasPage() {
             JUNK REMOVAL SERVICE AREAS
           </h1>
           <p className="mt-4 max-w-2xl text-muted">
-            Junk Command is based in Port Huron and serves customers throughout
-            the Blue Water Area and nearby corridors. These are service-area
-            pages — not branch offices. If your town is listed, we come to your
-            property.
+            Junk Command is based in Port Huron and serves St. Clair, Macomb,
+            Lapeer, Oakland, Genesee, and Sanilac Counties as a service-area
+            business — not a chain of offices. If your town is listed, the
+            truck comes to your property. Macomb customers can start on the{" "}
+            <Link
+              href="/service-areas/macomb-county"
+              className="font-semibold text-bright hover:text-white"
+            >
+              Macomb County
+            </Link>{" "}
+            page.
           </p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <FreeEstimateButton

@@ -95,7 +95,7 @@ export function GoogleMapsListing({
               variant="secondary"
             >
               <Star className="size-4" aria-hidden />
-              Leave a Google review
+              Leave us a Google review
             </Button>
           </div>
         </div>

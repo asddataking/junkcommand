@@ -152,7 +152,7 @@ export const GARAGE_SALE_TRAIL: DeliveryPage = {
     {
       title: "Get a fast delivery quote",
       description:
-        "We confirm pricing and timing — including same-day garage sale delivery when our route allows.",
+        "We confirm pricing and timing. We aim to offer same-day or next-day service whenever our schedule allows. Appointments are booked on a first-come, first-served basis.",
     },
     {
       title: "We pick up & bring it home",
@@ -162,9 +162,9 @@ export const GARAGE_SALE_TRAIL: DeliveryPage = {
   ],
   features: [
     {
-      title: "Same-Day Garage Sale Delivery",
+      title: "Fast Garage Sale Delivery",
       description:
-        "Found the perfect piece mid-trail? Call or text for same-day garage sale delivery across Port Huron, Fort Gratiot, Marysville, and nearby Thumb towns when scheduling allows. We specialize in large item delivery when you bought furniture but have no truck.",
+        "Found the perfect piece mid-trail? Call or text for fast garage sale delivery across Port Huron, Fort Gratiot, Marysville, and nearby Thumb towns. We aim to offer same-day or next-day service whenever our schedule allows. Appointments are booked on a first-come, first-served basis. We specialize in large item delivery when you bought furniture but have no truck.",
     },
     {
       title: "Furniture Pickup",
@@ -204,9 +204,9 @@ export const GARAGE_SALE_TRAIL: DeliveryPage = {
         "Yes. Each August, the trail stretches along M-29 and M-25 through Michigan's Thumb and the Blue Water Area — from communities near New Baltimore and Algonac up through Port Huron, Lexington, and beyond. Text us the pickup location and we will haul your find home.",
     },
     {
-      question: "Can you do same-day garage sale delivery?",
+      question: "How quickly can you deliver a garage sale find?",
       answer:
-        "Often yes when photos and addresses come in early and we have an open window. Same-day large item delivery is popular during Yard Sale Trail weekend — text 810-242-0429 as soon as you buy.",
+        "We aim to offer same-day or next-day service whenever our schedule allows. Appointments are booked on a first-come, first-served basis. Large item delivery is popular during Yard Sale Trail weekend — text 810-242-0429 as soon as you buy.",
     },
     {
       question: "What if I bought furniture but have no truck?",

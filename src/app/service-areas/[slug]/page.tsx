@@ -43,6 +43,7 @@ export default async function CityPage({ params }: Props) {
 
   const crumbs = [
     { name: "Home", href: "/" },
+    { name: "Service Areas", href: "/service-areas" },
     { name: city.name, href: `/service-areas/${city.slug}` },
   ];
 

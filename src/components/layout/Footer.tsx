@@ -130,19 +130,34 @@ export function Footer() {
           <h2 className="font-display text-xl tracking-[0.12em] text-white">
             Service Areas
           </h2>
-          <ul className="mt-4 space-y-2 text-sm text-muted">
-            {FOOTER_LINKS.areas.map((link) => (
-              <li key={link.href}>
-                <Link
-                  href={link.href}
-                  className="inline-flex items-center gap-2 hover:text-bright"
-                >
-                  <MapPin className="size-3.5 text-bright" aria-hidden />
-                  {link.label}
-                </Link>
-              </li>
-            ))}
-          </ul>
+          <p className="mt-3">
+            <Link
+              href={FOOTER_LINKS.areasHub.href}
+              className="text-sm font-semibold text-bright hover:text-white"
+            >
+              {FOOTER_LINKS.areasHub.label} →
+            </Link>
+          </p>
+          {FOOTER_LINKS.areaGroups.map((group) => (
+            <div key={group.heading} className="mt-5">
+              <p className="text-[10px] font-semibold uppercase tracking-[0.18em] text-bright">
+                {group.heading}
+              </p>
+              <ul className="mt-2 space-y-2 text-sm text-muted">
+                {group.links.map((link) => (
+                  <li key={link.href}>
+                    <Link
+                      href={link.href}
+                      className="inline-flex items-center gap-2 hover:text-bright"
+                    >
+                      <MapPin className="size-3.5 text-bright" aria-hidden />
+                      {link.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
           <h2 className="mt-8 font-display text-xl tracking-[0.12em] text-white">
             Follow Us
           </h2>

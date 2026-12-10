@@ -840,7 +840,7 @@ export const SERVICES: Service[] = [
       {
         question: "How fast can you turn a foreclosure?",
         answer:
-          "Often within a few days of booking, depending on volume and access. Rush jobs are available when scheduling allows.",
+          "We aim to offer same-day or next-day service whenever our schedule allows. Appointments are booked on a first-come, first-served basis. Volume and access still set how large the job is.",
       },
       {
         question: "Do you remove trash left on the lawn?",
