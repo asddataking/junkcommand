@@ -28,16 +28,6 @@ export function AreasWeServe({
           </li>
         ))}
       </ul>
-      <p className="mt-4 text-sm text-muted">
-        City trash and bulk pickup is a different service than a junk hauler.{" "}
-        <Link
-          href="/service-areas/port-huron"
-          className="font-semibold text-bright hover:text-white"
-        >
-          Port Huron trash &amp; bulk pickup
-        </Link>{" "}
-        explains when the city cart is enough and when to call us.
-      </p>
     </div>
   );
 }

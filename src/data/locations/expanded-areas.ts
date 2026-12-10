@@ -45,7 +45,7 @@ export const EXPANDED_AREA_LOCATIONS: LocationPage[] = [
       landmarks:
         "Well-known markers in the township include the Clinton River, Macomb Community College’s Center Campus, Henry Ford Macomb Hospital, and The Mall at Partridge Creek on Hall Road.",
       disposal:
-        "Household curbside trash is arranged through the township or its contracted hauler, and bulk rules can differ from a junk-hauler job. Furniture still inside, appliances, garage or property cleanouts, and hot tubs are the work Junk Command quotes from photos.",
+        "Household garbage is arranged through the township or its contracted hauler, and bulky-item rules can differ from a junk-hauler job. Furniture still inside, appliances, garage or property cleanouts, and hot tubs are the work Junk Command quotes from photos.",
     },
     featuredServiceSlugs: [...FEATURED],
     servicesIntro:
@@ -277,14 +277,14 @@ export const EXPANDED_AREA_LOCATIONS: LocationPage[] = [
       landmarks:
         "Port Sanilac is known for its harbor and the Port Sanilac Light on the Lake Huron shore. If a landmark or road name helps us find the property, include it with the photos.",
       disposal:
-        "Village or county curbside programs have their own limits for bulk items. Cottage cleanouts, items still inside, appliances, and hot tubs are quoted by Junk Command from photos.",
+        "Village or county garbage programs have their own limits for bulky items. Cottage cleanouts, items still inside, appliances, and hot tubs are quoted by Junk Command from photos.",
     },
     featuredServiceSlugs: [...FEATURED],
     servicesIntro:
       "Port Sanilac pickups are quoted for [furniture removal](/furniture-removal), [appliance removal](/appliance-removal), [garage cleanouts](/garage-cleanout), [property cleanouts](/property-cleanout), and [hot tub removal](/hot-tub-removal).",
     cleanoutHeading: "Cottage, Garage, and Property Cleanouts",
     cleanoutBody: [
-      "Seasonal homes and garages often hold furniture, appliances, and boxed items that will not fit a regular trash pickup. Send photos of the rooms or buildings in scope, plus the path to the truck.",
+      "Seasonal homes and garages often hold furniture, appliances, and boxed items that will not fit a regular garbage cart. Send photos of the rooms or buildings in scope, plus the path to the truck.",
       "We haul what you want gone and leave the space broom-clean. We do not do repairs or deep cleaning.",
     ],
     midCtaTitle: "Need Junk Gone in Port Sanilac?",

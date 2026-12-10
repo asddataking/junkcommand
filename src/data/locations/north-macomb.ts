@@ -323,7 +323,7 @@ export const NORTH_MACOMB_LOCATIONS: LocationPage[] = [
       landmarks:
         "Romeo’s historic village district is listed on the National Register of Historic Places. The village is known for orchard country along the M-53 corridor north of Metro Detroit.",
       disposal:
-        "The Village of Romeo contracts residential trash, recycling, yard waste, and limited bulk pickup. The village program allows a limited bulky item with regular service; extra items typically have to be scheduled with the hauler. Confirm current rules with the village. Construction debris, estate contents, and more than a curb item are junk-hauler jobs. Romeo is in Macomb County, so this is not a Smiths Creek Landfill municipal program — that landfill serves St. Clair County.",
+        "The Village of Romeo contracts residential garbage, recycling, and yard waste. Extra bulky items typically have to be scheduled with the hauler. Confirm current rules with the village. Construction debris, estate contents, and more than a curb item are junk-hauler jobs. Romeo is in Macomb County, so this is not a Smiths Creek Landfill municipal program — that landfill serves St. Clair County.",
     },
     featuredServiceSlugs: [...SERVICE_PRESETS.village],
     servicesIntro:
@@ -369,9 +369,9 @@ export const NORTH_MACOMB_LOCATIONS: LocationPage[] = [
           "Use the free estimate form on this page or text photos to 810-242-0429. Include parking notes for village streets. Romeo is a scheduled north Macomb stop from Port Huron. We aim to offer same-day or next-day service whenever our schedule allows. Appointments are booked on a first-come, first-served basis.",
       },
       {
-        question: "Does the Village of Romeo pick up bulk junk?",
+        question: "Does the Village of Romeo take bulky items with regular garbage?",
         answer:
-          "The village contracts limited bulk pickup with regular residential service. Extra items typically have to be scheduled with the hauler. Confirm current rules with the village. Construction debris, estate contents, and more than a curb item are why people call Junk Command.",
+          "Extra bulky items typically have to be scheduled with the village’s contracted hauler. Confirm current rules with the village. Construction debris, estate contents, and more than a curb item are why people call Junk Command.",
       },
     ],
     images: buildLocationImages(

@@ -250,7 +250,7 @@ export const I69_CORRIDOR_LOCATIONS: LocationPage[] = [
       landmarks:
         "The Lapeer County Courthouse is Michigan’s oldest operating courthouse still serving its original purpose, a Greek Revival building on Courthouse Square / West Nepessing Street listed on the National Register of Historic Places.",
       disposal:
-        "The City of Lapeer does not run municipal trash pickup. Residents and businesses hire a city-licensed private hauler, so bulk rules depend on that company. Construction debris, rental turnovers, and estate contents are junk-hauler jobs. Lapeer is in Lapeer County, not St. Clair County’s Smiths Creek Landfill program.",
+        "The City of Lapeer does not run municipal garbage collection. Residents and businesses hire a private hauler, so bulky-item rules depend on that company. Construction debris, rental turnovers, and estate contents are junk-hauler jobs. Lapeer is in Lapeer County, not St. Clair County’s Smiths Creek Landfill program.",
     },
     featuredServiceSlugs: [...SERVICE_PRESETS.countySeat],
     servicesIntro:
@@ -298,7 +298,7 @@ export const I69_CORRIDOR_LOCATIONS: LocationPage[] = [
       {
         question: "Does the City of Lapeer pick up bulk junk?",
         answer:
-          "No. Lapeer residents hire a city-licensed private hauler, so bulk rules depend on that company. Call Junk Command for rental turnovers, estate contents, construction debris, and loads you do not want to stage at the curb.",
+          "No. Lapeer residents hire a private hauler, so bulky-item rules depend on that company. Call Junk Command for rental turnovers, estate contents, construction debris, and loads you do not want to stage at the curb.",
       },
     ],
     images: buildLocationImages(

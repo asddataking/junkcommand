@@ -140,7 +140,7 @@ export const MACOMB_OAKLAND_LOCATIONS: LocationPage[] = [
       landmarks:
         "Clinton River through the center of the city; M-53 and M-59; Heritage Park on Van Dyke just south of M-59 (city park with a canoe launch). Downtown Detroit is about 21 miles south.",
       disposal:
-        "City curbside trash and bulk rules are set by Utica and its hauler, not by Junk Command. Confirm current set-out rules with the city. Furniture still inside, appliances, garage cleanouts, and piles larger than a regular bulk item are junk-hauler jobs we quote from photos.",
+        "City garbage rules are set by Utica and its hauler, not by Junk Command. Confirm current set-out rules with the city. Furniture still inside, appliances, garage cleanouts, and piles that will not fit a regular cart are junk-hauler jobs we quote from photos.",
     },
     featuredServiceSlugs: [...FEATURED],
     servicesHeading: "Utica furniture, appliances, and cleanouts",
@@ -232,7 +232,7 @@ export const MACOMB_OAKLAND_LOCATIONS: LocationPage[] = [
       landmarks:
         "M-53 (Van Dyke Expressway), M-59 (Hall Road), River Bends Park at 5700 22 Mile Road, and the Dequindre Road border with Rochester Hills. Schoenherr Road between 23 Mile and 26 Mile is a north–south local corridor.",
       disposal:
-        "Township roads are under the Macomb County Department of Roads; trash and bulk pickup are a separate municipal or contracted hauler program. Confirm current bulk rules with the township. Items still inside, garage and estate cleanouts, and piles larger than a regular bulk set-out are junk-hauler work Junk Command quotes from photos.",
+        "Township roads are under the Macomb County Department of Roads; garbage collection is a separate municipal or contracted hauler program. Confirm current set-out rules with the township. Items still inside, garage and estate cleanouts, and piles that will not fit a regular cart are junk-hauler work Junk Command quotes from photos.",
     },
     featuredServiceSlugs: [...FEATURED],
     servicesHeading: "What Shelby Township customers book",

@@ -21,7 +21,7 @@ export const BLUE_WATER_LOCATIONS: LocationPage[] = [
     localIntro: [
       "Port Huron is a working city with older housing, rentals around SC4, downtown storefronts, and lakefront blocks that turn over with the seasons. From Military Street and Pine Grove to Lakeside, Edison, and the Black River canal area, the jobs here are mixed: a basement full of boxes, a sofa that will not fit down a tight stair, a garage that has not been parked in for years, or a rental that needs to be empty before the next lease.",
       "Because we are based here, we already plan around bridge traffic, winter sidewalks, alley parking, and the kind of older trim and narrow halls you find in many Port Huron homes. We aim to offer same-day or next-day service whenever our schedule allows. Appointments are booked on a first-come, first-served basis.",
-      "If you are moving, listing a house, turning a rental, or just tired of staring at the pile, [furniture removal](/furniture-removal) and [appliance removal](/appliance-removal) are usually part of the same visit. Cleaning out an entire property? Our [estate cleanout](/estate-cleanout) crew can handle furniture, appliances, and miscellaneous household junk without turning it into a weekend project. A dead backyard spa is [hot tub removal](/hot-tub-removal), not a one-item week on the city bulk program.",
+      "If you are moving, listing a house, turning a rental, or just tired of staring at the pile, [furniture removal](/furniture-removal) and [appliance removal](/appliance-removal) are usually part of the same visit. Cleaning out an entire property? Our [estate cleanout](/estate-cleanout) crew can handle furniture, appliances, and miscellaneous household junk without turning it into a weekend project. A dead backyard spa is [hot tub removal](/hot-tub-removal), not a leftover for the weekly cart.",
       "Pricing here is the same as the rest of the site: curbside starts at $99 when qualifying items are already outside, and full-service starts at $129 when we carry items out. Larger Port Huron piles are quoted by truck volume from photos. You approve the number before we load. We do not publish a street address because this is a service-area business — the crew comes to you.",
       "Call or text 810-242-0429 or use the free estimate form on this page. Nearby we also run [Fort Gratiot](/service-areas/fort-gratiot), [Marysville](/service-areas/marysville), [Kimball Township](/service-areas/kimball-township), [St. Clair](/service-areas/st-clair), and [Smiths Creek](/service-areas/smiths-creek).",
     ],
@@ -33,7 +33,7 @@ export const BLUE_WATER_LOCATIONS: LocationPage[] = [
       landmarks:
         "Well-known markers include the Blue Water Bridge, Pine Grove Park and the Huron Lightship, Lakeside Park and Beach, Lighthouse Park with the Fort Gratiot Light Station (in Port Huron, not Fort Gratiot Township), McMorran Place, and the Thomas Edison Depot Museum.",
       disposal:
-        "The City of Port Huron’s residential refuse program includes limited bulky items with regular curbside collection — typically one bulk item per household per week, including furniture and many appliances, when the item is at the curb and follows city rules. Check the current City DPW refuse page for set-out rules; we do not publish pickup days here because they change. Construction debris, garage and estate cleanouts, items still inside the house, and piles larger than that one-item limit are when a junk hauler is the better fit. St. Clair County’s landfill is Smiths Creek Landfill on Smiths Creek Road.",
+        "St. Clair County’s landfill is Smiths Creek Landfill on Smiths Creek Road. Construction debris, garage and estate cleanouts, items still inside the house, and mixed household junk are the jobs Junk Command quotes from photos. We are a junk removal company, not the city’s garbage route.",
     },
     featuredServiceSlugs: [...SERVICE_PRESETS.urban],
     servicesIntro:
@@ -78,11 +78,6 @@ export const BLUE_WATER_LOCATIONS: LocationPage[] = [
         question: "Can I send photos for an estimate?",
         answer:
           "Yes. Photos are the fastest way to get a useful quote. Text them to 810-242-0429 or use the free estimate form on this page.",
-      },
-      {
-        question: "Does Port Huron city trash pickup take junk?",
-        answer:
-          "The City of Port Huron’s residential program includes limited bulky items with regular curbside collection, typically one bulk item per household per week when it is at the curb and follows city rules. Call Junk Command when the pile is larger than that, still inside the house, construction debris, a garage or estate cleanout, or you need it gone this week.",
       },
     ],
     images: buildLocationImages("Port Huron", "the Blue Water Area", "urban"),
@@ -287,7 +282,7 @@ export const BLUE_WATER_LOCATIONS: LocationPage[] = [
       landmarks:
         "St. Clair County International Airport is in Kimball Township. Smiths Creek Landfill, the county’s municipal landfill, is on Smiths Creek Road in the Smiths Creek community of the township.",
       disposal:
-        "Kimball Township does not run a township-wide trash contract. Residents hire their own licensed hauler, so bulk rules depend on that company. The township sometimes hosts cleanup dumpster events at the township office; those are occasional, not weekly curbside. Public and commercial customers can take acceptable municipal solid waste to Smiths Creek Landfill. Construction debris, barns, and multi-building piles are junk-hauler work.",
+        "Kimball Township does not run a township-wide garbage contract. Residents hire their own private hauler, so bulky-item rules depend on that company. The township sometimes hosts cleanup dumpster events at the township office; those are occasional, not a weekly cart. Public and commercial customers can take acceptable municipal solid waste to Smiths Creek Landfill. Construction debris, barns, and multi-building piles are junk-hauler work.",
     },
     featuredServiceSlugs: [...SERVICE_PRESETS.rural],
     servicesIntro:
@@ -341,7 +336,7 @@ export const BLUE_WATER_LOCATIONS: LocationPage[] = [
       {
         question: "Does Kimball Township pick up bulk junk at the curb?",
         answer:
-          "No township-wide trash contract. Residents hire their own licensed hauler, so bulk rules depend on that company. The township sometimes hosts cleanup dumpster events. Smiths Creek Landfill on Smiths Creek Road is the county landfill. Call Junk Command for barns, construction debris, and multi-building piles.",
+          "No township-wide garbage contract. Residents hire their own private hauler, so bulky-item rules depend on that company. The township sometimes hosts cleanup dumpster events. Smiths Creek Landfill on Smiths Creek Road is the county landfill. Call Junk Command for barns, construction debris, and multi-building piles.",
       },
     ],
     images: buildLocationImages(
@@ -380,7 +375,7 @@ export const BLUE_WATER_LOCATIONS: LocationPage[] = [
       landmarks:
         "Smiths Creek Landfill (St. Clair County Environmental Services) is the area landfill, on Smiths Creek Road. It is the county facility that receives municipal solid waste from commercial haulers and the public.",
       disposal:
-        "There is no city bulk-pickup program here because Smiths Creek is not a city. Household trash is whatever private hauler the property uses under Kimball Township’s hire-your-own-hauler model. Residents and haulers can take acceptable waste to Smiths Creek Landfill; hours and accepted materials are on the county landfill page. Barn contents, construction debris, and whole-property piles are why people call Junk Command instead of making landfill runs.",
+        "There is no city bulky-item program here because Smiths Creek is not a city. Household garbage is whatever private hauler the property uses under Kimball Township’s hire-your-own-hauler model. Residents and haulers can take acceptable waste to Smiths Creek Landfill; hours and accepted materials are on the county landfill page. Barn contents, construction debris, and whole-property piles are why people call Junk Command instead of making landfill runs.",
     },
     featuredServiceSlugs: [...SERVICE_PRESETS.rural],
     servicesIntro:
@@ -434,7 +429,7 @@ export const BLUE_WATER_LOCATIONS: LocationPage[] = [
       {
         question: "Is Smiths Creek Landfill in Smiths Creek?",
         answer:
-          "Yes. Smiths Creek Landfill is St. Clair County’s municipal landfill on Smiths Creek Road in this community. It accepts municipal solid waste from commercial haulers and the public. There is no city bulk-pickup program because Smiths Creek is not a city. Residents use a private hauler or the landfill; we haul the piles you do not want to trailer yourself.",
+          "Yes. Smiths Creek Landfill is St. Clair County’s municipal landfill on Smiths Creek Road in this community. It accepts municipal solid waste from commercial haulers and the public. There is no city bulky-item program because Smiths Creek is not a city. Residents use a private hauler or the landfill; we haul the piles you do not want to trailer yourself.",
       },
     ],
     images: buildLocationImages(
@@ -834,7 +829,7 @@ export const BLUE_WATER_LOCATIONS: LocationPage[] = [
       landmarks:
         "Anchor Bay / Lake St. Clair shoreline; 23 Mile Road (M-29); Gratiot Avenue; Brandenburg Park at 50050 Jefferson Avenue; Webber Paddle Park on Jefferson. Harrison Township is south of the township — it does not have its own Junk Command page yet.",
       disposal:
-        "Chesterfield Township contracts residential trash, recycling, yard waste, and bulk pickup with Priority Waste ([Garbage Collection](https://www.chesterfieldtwp.org/427/Garbage-Collection)). Priority’s resident guide allows up to five bulk items on the regular service day when they are at the curb (furniture, many appliances; Freon units need special handling). Construction debris, full basement or garage cleanouts, and items still inside the house are why people call a junk hauler. Confirm current rules with the township or Priority Waste. Junk Command is not the municipal hauler.",
+        "Chesterfield Township contracts residential garbage, recycling, and yard waste with Priority Waste ([Garbage Collection](https://www.chesterfieldtwp.org/427/Garbage-Collection)). Confirm current set-out rules with the township or Priority Waste. Construction debris, full basement or garage cleanouts, and items still inside the house are why people call a junk hauler. Junk Command is not the municipal hauler.",
     },
     featuredServiceSlugs: [
       "furniture-removal",
@@ -849,9 +844,9 @@ export const BLUE_WATER_LOCATIONS: LocationPage[] = [
       "Chesterfield pickups are quoted for [furniture removal](/furniture-removal), [appliance removal](/appliance-removal), [garage cleanouts](/garage-cleanout), [property cleanouts](/property-cleanout), and [hot tub removal](/hot-tub-removal).",
     extraSections: [
       {
-        heading: "When township bulk pickup is not enough",
+        heading: "When the township cart is not enough",
         body: [
-          "If a sofa is already at the curb and it fits the township bulk program, that program may be the cheaper path — check the current Priority Waste rules. Call Junk Command when the pile is still in the garage, bigger than a handful of bulk items, includes a hot tub, or you need a confirmed photo quote and a scheduled crew instead of waiting on a cart day.",
+          "If a sofa is already at the curb and it fits the township’s contracted hauler rules, that program may be the cheaper path — check the current Priority Waste guide. Call Junk Command when the pile is still in the garage, bigger than a handful of bulky items, includes a hot tub, or you need a confirmed photo quote and a scheduled crew instead of waiting on a cart day.",
           "Waterfront lots add soft yards, deck steps, and narrow Jefferson parking. HOA streets add loading rules. Send those details with the photos so the quote matches the carry.",
         ],
       },

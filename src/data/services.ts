@@ -201,7 +201,7 @@ export const SERVICES: Service[] = [
     imageAlt: "Junk Command hauling a mattress and box spring from a home",
     benefits: [
       "Mattresses, box springs, and bed frames in one visit",
-      "No waiting for bulk trash day",
+      "No waiting on a municipal bulky-item day"
       "Clean removal from bedrooms, basements, and storage",
       "Affordable single-item pricing starting at $129",
     ],
@@ -1198,7 +1198,7 @@ export const SERVICES: Service[] = [
     benefits: [
       "Storm debris and fallen limb piles",
       "Old patio furniture and outdoor junk",
-      "Faster than waiting for municipal bulk pickup",
+      "Faster than waiting on a municipal bulky-item calendar"
       "Bundle with brush removal for a full yard reset",
     ],
     process: [

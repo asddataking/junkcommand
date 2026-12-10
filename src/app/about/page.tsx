@@ -99,7 +99,7 @@ export default function AboutPage() {
             </h2>
             <p className="mt-4 text-muted">
               After years of seeing neighbors wrestle dumpsters, borrow trucks,
-              and wait weeks for bulk pickup, we launched Junk Command to make
+              and wait on slow municipal calendars, we launched Junk Command to make
               haul-away simple: honest quotes, strong crews, and respect for
               every driveway we pull into. Port Huron is a working city — older
               housing, rentals around SC4, downtown storefronts, and lakefront

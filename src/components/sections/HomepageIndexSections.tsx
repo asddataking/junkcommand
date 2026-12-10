@@ -48,7 +48,7 @@ export function HomepageIndexSections() {
             <p>
               The weekly cart will not take a sofa, a dead refrigerator, or a
               garage that has been used as storage since the last polar vortex.
-              Bulk pickup calendars are slow, and a dumpster sitting on a
+              Municipal bulky-item calendars are slow, and a dumpster sitting on a
               Marysville or Fort Gratiot apron for a week is more hassle than
               most households want. We price by how much space the load takes in
               the truck. Curbside Command starts at $99 when qualifying items
