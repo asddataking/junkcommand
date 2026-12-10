@@ -38,8 +38,8 @@ export const GBP = {
   name: "Junk Command",
   category: "Junk removal service",
   placeId: "",
-  mapsUrl: "",
-  reviewUrl: "",
+  mapsUrl: "https://g.page/r/Cd_5qmJAVgZxEBM",
+  reviewUrl: "https://g.page/r/Cd_5qmJAVgZxEBM/review",
 } as const;
 
 export const GBP_WEBSITE_UTM = `${SITE_URL}/?utm_source=google&utm_medium=organic&utm_campaign=gbp`;
@@ -101,7 +101,10 @@ export const SOCIAL_LINKS = [
 
 export function getSameAsLinks(): string[] {
   const links: string[] = SOCIAL_LINKS.map((link) => link.href);
-  links.push(getGbpMapsHref());
+  const gbpProfile = GBP.mapsUrl || getGbpMapsHref();
+  if (gbpProfile && !links.includes(gbpProfile)) {
+    links.push(gbpProfile);
+  }
   return links;
 }
 
@@ -131,7 +134,7 @@ export const HOURS_SUMMARY = "Mon–Sat 8:00 AM – 6:00 PM · Sunday Closed";
 export const NAV_LINKS = [
   { label: "How It Works", href: "/#how-it-works" },
   { label: "About", href: "/about" },
-  { label: "Service Areas", href: "/#service-areas" },
+  { label: "Service Areas", href: "/service-areas" },
 ] as const;
 
 /** Services dropdown in the header and mobile menu. */
@@ -197,6 +200,51 @@ export const FOOTER_LINKS = {
     { label: "Furniture Pickup & Delivery", href: "/furniture-delivery" },
     { label: "What We Take", href: "/what-we-take" },
   ],
+  areasHub: { label: "All service areas", href: "/service-areas" },
+  areaGroups: [
+    {
+      heading: "St. Clair County",
+      links: [
+        { label: "Port Huron", href: "/service-areas/port-huron" },
+        { label: "Fort Gratiot", href: "/service-areas/fort-gratiot" },
+        { label: "Marysville", href: "/service-areas/marysville" },
+        { label: "Kimball Township", href: "/service-areas/kimball-township" },
+        { label: "St. Clair", href: "/service-areas/st-clair" },
+        { label: "Marine City", href: "/service-areas/marine-city" },
+        { label: "Smiths Creek", href: "/service-areas/smiths-creek" },
+        { label: "Algonac", href: "/service-areas/algonac" },
+      ],
+    },
+    {
+      heading: "Macomb County",
+      links: [
+        { label: "Macomb County hub", href: "/service-areas/macomb-county" },
+        { label: "New Baltimore", href: "/service-areas/new-baltimore" },
+        { label: "Chesterfield", href: "/service-areas/chesterfield" },
+        { label: "Richmond", href: "/service-areas/richmond" },
+        { label: "Memphis", href: "/service-areas/memphis" },
+        { label: "New Haven", href: "/service-areas/new-haven" },
+        { label: "Armada", href: "/service-areas/armada" },
+        { label: "Lenox & Ray Twp", href: "/service-areas/lenox-township" },
+        { label: "Romeo", href: "/service-areas/romeo" },
+        { label: "Utica", href: "/service-areas/utica" },
+        { label: "Shelby Township", href: "/service-areas/shelby-township" },
+        { label: "Clinton Township", href: "/service-areas/clinton-township" },
+      ],
+    },
+    {
+      heading: "Lapeer, Oakland, Genesee & Sanilac",
+      links: [
+        { label: "Imlay City", href: "/service-areas/imlay-city" },
+        { label: "Lapeer", href: "/service-areas/lapeer" },
+        { label: "Rochester Hills", href: "/service-areas/rochester-hills" },
+        { label: "Burton", href: "/service-areas/burton" },
+        { label: "Grand Blanc", href: "/service-areas/grand-blanc" },
+        { label: "Lexington", href: "/service-areas/lexington" },
+        { label: "Port Sanilac", href: "/service-areas/port-sanilac" },
+      ],
+    },
+  ],
   areas: [
     { label: "Port Huron", href: "/service-areas/port-huron" },
     { label: "Fort Gratiot", href: "/service-areas/fort-gratiot" },
@@ -205,18 +253,26 @@ export const FOOTER_LINKS = {
     { label: "St. Clair", href: "/service-areas/st-clair" },
     { label: "Marine City", href: "/service-areas/marine-city" },
     { label: "Smiths Creek", href: "/service-areas/smiths-creek" },
+    { label: "Algonac", href: "/service-areas/algonac" },
     { label: "Romeo", href: "/service-areas/romeo" },
     { label: "Imlay City", href: "/service-areas/imlay-city" },
     { label: "Lapeer", href: "/service-areas/lapeer" },
     { label: "Clinton Township", href: "/service-areas/clinton-township" },
     { label: "Burton", href: "/service-areas/burton" },
     { label: "Grand Blanc", href: "/service-areas/grand-blanc" },
-    { label: "Algonac", href: "/service-areas/algonac" },
     { label: "Lexington", href: "/service-areas/lexington" },
     { label: "Port Sanilac", href: "/service-areas/port-sanilac" },
     { label: "Memphis", href: "/service-areas/memphis" },
     { label: "Richmond", href: "/service-areas/richmond" },
     { label: "New Baltimore", href: "/service-areas/new-baltimore" },
+    { label: "Chesterfield", href: "/service-areas/chesterfield" },
+    { label: "New Haven", href: "/service-areas/new-haven" },
+    { label: "Armada", href: "/service-areas/armada" },
+    { label: "Lenox & Ray Twp", href: "/service-areas/lenox-township" },
+    { label: "Utica", href: "/service-areas/utica" },
+    { label: "Shelby Township", href: "/service-areas/shelby-township" },
+    { label: "Rochester Hills", href: "/service-areas/rochester-hills" },
+    { label: "Macomb County", href: "/service-areas/macomb-county" },
   ],
 } as const;
 

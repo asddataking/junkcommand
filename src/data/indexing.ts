@@ -35,6 +35,14 @@ export const KEPT_CITY_SLUGS = [
   "memphis",
   "richmond",
   "new-baltimore",
+  "chesterfield",
+  "new-haven",
+  "armada",
+  "lenox-township",
+  "macomb-county",
+  "utica",
+  "shelby-township",
+  "rochester-hills",
 ] as const;
 
 export type KeptPath =
@@ -48,6 +56,7 @@ export type KeptPath =
   | "/downsizing-moving"
   | "/furniture-delivery"
   | `/${(typeof KEPT_SERVICE_SLUGS)[number]}`
+  | "/service-areas"
   | `/service-areas/${(typeof KEPT_CITY_SLUGS)[number]}`;
 
 export const KEPT_PAGES: {
@@ -93,6 +102,7 @@ export const KEPT_PAGES: {
     group: "services",
   },
   { path: "/what-we-take", label: "What We Take", group: "services" },
+  { path: "/service-areas", label: "All Service Areas", group: "areas" },
   { path: "/service-areas/port-huron", label: "Port Huron", group: "areas" },
   { path: "/service-areas/fort-gratiot", label: "Fort Gratiot", group: "areas" },
   { path: "/service-areas/marysville", label: "Marysville", group: "areas" },
@@ -126,6 +136,34 @@ export const KEPT_PAGES: {
   {
     path: "/service-areas/new-baltimore",
     label: "New Baltimore",
+    group: "areas",
+  },
+  {
+    path: "/service-areas/chesterfield",
+    label: "Chesterfield",
+    group: "areas",
+  },
+  { path: "/service-areas/new-haven", label: "New Haven", group: "areas" },
+  { path: "/service-areas/armada", label: "Armada", group: "areas" },
+  {
+    path: "/service-areas/lenox-township",
+    label: "Lenox & Ray Township",
+    group: "areas",
+  },
+  {
+    path: "/service-areas/macomb-county",
+    label: "Macomb County",
+    group: "areas",
+  },
+  { path: "/service-areas/utica", label: "Utica", group: "areas" },
+  {
+    path: "/service-areas/shelby-township",
+    label: "Shelby Township",
+    group: "areas",
+  },
+  {
+    path: "/service-areas/rochester-hills",
+    label: "Rochester Hills",
     group: "areas",
   },
   { path: "/about", label: "About", group: "company" },
@@ -178,10 +216,7 @@ const SERVICE_REDIRECTS: RedirectRule[] = [
 const CITY_REDIRECTS: RedirectRule[] = [
   { source: "/service-areas/kimball", destination: "/service-areas/kimball-township" },
   { source: "/service-areas/clyde-township", destination: "/service-areas/kimball-township" },
-  { source: "/service-areas/chesterfield", destination: "/service-areas/st-clair" },
-  { source: "/service-areas/lenox-township", destination: "/service-areas/marysville" },
   { source: "/service-areas/anchorville", destination: "/service-areas/marysville" },
-  { source: "/service-areas/armada", destination: "/service-areas/marysville" },
   { source: "/service-areas/yale", destination: "/service-areas/port-huron" },
   { source: "/service-areas/croswell", destination: "/service-areas/port-huron" },
   { source: "/service-areas/emmett", destination: "/service-areas/kimball-township" },
@@ -191,7 +226,6 @@ const CITY_REDIRECTS: RedirectRule[] = [
   { source: "/service-areas/dryden", destination: "/service-areas/port-huron" },
   { source: "/service-areas/metamora", destination: "/service-areas/port-huron" },
   { source: "/service-areas/st-clair-county", destination: "/service-areas/port-huron" },
-  { source: "/service-areas/macomb-county", destination: "/service-areas/port-huron" },
   { source: "/service-areas/marinecity", destination: "/service-areas/marine-city" },
   { source: "/service-areas/marine-city-mi", destination: "/service-areas/marine-city" },
   { source: "/service-areas/smithscreek", destination: "/service-areas/smiths-creek" },
@@ -211,7 +245,6 @@ const STATIC_REDIRECTS: RedirectRule[] = [
     destination: "/service-areas/port-huron",
   },
   { source: "/services", destination: "/" },
-  { source: "/service-areas", destination: "/" },
   { source: "/pricing", destination: "/" },
   { source: "/reviews", destination: "/" },
   { source: "/meet-the-crew", destination: "/about" },
@@ -299,4 +332,40 @@ export const PERMANENT_REDIRECTS: RedirectRule[] = [
 
 export function pagesInGroup(group: (typeof KEPT_PAGES)[number]["group"]) {
   return KEPT_PAGES.filter((page) => page.group === group);
+}
+
+/**
+ * Real last-content-change dates for sitemap lastmod.
+ * Use the date the page's unique copy last changed — never Date.now() on every build.
+ */
+export const DEFAULT_PAGE_LASTMOD = "2026-12-04";
+
+export const PAGE_LASTMOD: Partial<Record<KeptPath, string>> = {
+  "/": "2026-12-10",
+  "/furniture-removal": "2026-12-10",
+  "/appliance-removal": "2026-12-10",
+  "/service-areas": "2026-12-10",
+  "/service-areas/port-huron": "2026-12-10",
+  "/service-areas/clinton-township": "2026-12-10",
+  "/service-areas/burton": "2026-12-10",
+  "/service-areas/grand-blanc": "2026-12-10",
+  "/service-areas/algonac": "2026-12-10",
+  "/service-areas/lexington": "2026-12-10",
+  "/service-areas/port-sanilac": "2026-12-10",
+  "/service-areas/memphis": "2026-12-10",
+  "/service-areas/richmond": "2026-12-10",
+  "/service-areas/new-baltimore": "2026-12-10",
+  "/service-areas/chesterfield": "2026-12-10",
+  "/service-areas/new-haven": "2026-12-10",
+  "/service-areas/armada": "2026-12-10",
+  "/service-areas/lenox-township": "2026-12-10",
+  "/service-areas/macomb-county": "2026-12-10",
+  "/service-areas/utica": "2026-12-10",
+  "/service-areas/shelby-township": "2026-12-10",
+  "/service-areas/rochester-hills": "2026-12-10",
+  "/service-areas/imlay-city": "2026-12-10",
+};
+
+export function pageLastModified(path: KeptPath): Date {
+  return new Date(`${PAGE_LASTMOD[path] ?? DEFAULT_PAGE_LASTMOD}T00:00:00Z`);
 }

@@ -36,7 +36,7 @@ const dmSans = DM_Sans({
 });
 
 const HOME_TITLE =
-  "Junk Removal Port Huron & St. Clair County, MI | Curbside Pickup From $99";
+  "Junk Removal Port Huron, MI | Veteran-Owned | From $99";
 
 export const viewport: Viewport = {
   width: "device-width",
@@ -49,7 +49,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: HOME_TITLE,
   description:
-    "Affordable junk removal in Port Huron and St. Clair County, MI. Curbside pickup starts at $99 and full-service removal starts at $129. Send photos for a confirmed price.",
+    "Junk removal in Port Huron and St. Clair County, MI. Curbside from $99, full-service from $129. Photo quote you approve before we load. 810-242-0429.",
   alternates: {
     canonical: SITE_URL,
     types: {
@@ -67,7 +67,7 @@ export const metadata: Metadata = {
     url: SITE_URL,
     title: HOME_TITLE,
     description:
-      "Affordable junk removal in Port Huron and St. Clair County, MI. Curbside pickup starts at $99 and full-service removal starts at $129. Send photos for a confirmed price.",
+      "Junk removal in Port Huron and St. Clair County, MI. Curbside from $99, full-service from $129. Photo quote you approve before we load. 810-242-0429.",
     siteName: "Junk Command",
     images: [
       {

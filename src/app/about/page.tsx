@@ -120,7 +120,7 @@ export default function AboutPage() {
               load. We haul furniture, appliances, garage and estate contents,
               hot tubs, and mixed construction debris that is not hazardous.
             </p>
-            <Button href="/#service-areas" className="mt-6" variant="secondary">
+            <Button href="/service-areas" className="mt-6" variant="secondary">
               See Where We Serve
             </Button>
           </div>

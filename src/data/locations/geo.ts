@@ -221,6 +221,31 @@ export const LOCATION_GEO: Record<string, LocationGeo> = {
     searchName: "Port Sanilac",
     zips: ["48469"],
   },
+  "new-haven": {
+    latitude: 42.7325,
+    longitude: -82.7939,
+    searchName: "New Haven",
+    zips: ["48048"],
+  },
+  utica: {
+    latitude: 42.6294,
+    longitude: -83.0228,
+    searchName: "Utica",
+    zips: ["48317"],
+  },
+  "shelby-township": {
+    latitude: 42.6708,
+    longitude: -83.0331,
+    searchName: "Shelby Township",
+    aliases: ["Shelby Charter Township"],
+    zips: ["48315", "48316", "48317"],
+  },
+  "rochester-hills": {
+    latitude: 42.6586,
+    longitude: -83.1499,
+    searchName: "Rochester Hills",
+    zips: ["48306", "48307", "48309"],
+  },
 };
 
 export function getLocationGeo(slug: string): LocationGeo | undefined {

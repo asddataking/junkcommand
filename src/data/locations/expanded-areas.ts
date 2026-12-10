@@ -24,15 +24,16 @@ export const EXPANDED_AREA_LOCATIONS: LocationPage[] = [
     regionId: "also-served",
     layout: "split",
     eyebrow: "Serving Clinton Township",
-    metaTitle: "Junk Removal in Clinton Township, MI | Junk Command",
+    metaTitle: "Junk Removal Clinton Township, MI | Macomb County | Junk Command",
     metaDescription:
-      "Junk removal in Clinton Township, Macomb County. Furniture, appliances, garage and property cleanouts, and hot tub removal. Send photos for a free estimate. Call 810-242-0429.",
-    h1: "Junk Removal in Clinton Township, MI",
+      "Junk removal in Clinton Township, Macomb County. Furniture, appliances, garage and condo cleanouts. Text photos for a price you approve first. 810-242-0429.",
+    h1: "Junk Removal in Clinton Township, Macomb County",
+    introHeading: "Hall Road, Gratiot, and the Clinton River",
     heroIntro:
       "Junk Command provides junk removal in Clinton Township, Macomb County — furniture, appliances, garage and property cleanouts, and hot tub removal. Send photos for a free estimate. You approve the price before we load.",
     localIntro: [
       "Clinton Charter Township is in Macomb County, southwest of Junk Command’s Port Huron base. Hall Road (M-59) and Gratiot Avenue are the main corridors, and the Clinton River runs through the township. Housing here includes single-family neighborhoods as well as condo and apartment communities, so access, parking, and stairs matter when we quote a pickup.",
-      "We are a service-area crew based in Port Huron, not a Clinton Township storefront. If you live here, tell us the community or nearest cross streets, the floor if you are in a condo or apartment, and any loading rules when you send photos. [Romeo](/service-areas/romeo) is another Macomb County stop on our map, and [Imlay City](/service-areas/imlay-city) and [Lapeer](/service-areas/lapeer) sit farther north and west.",
+      "We are a service-area crew based in Port Huron, not a Clinton Township storefront. If you live here, tell us the community or nearest cross streets, the floor if you are in a condo or apartment, and any loading rules when you send photos. [Shelby Township](/service-areas/shelby-township), [Utica](/service-areas/utica), and [Chesterfield](/service-areas/chesterfield) are other Macomb stops. [Romeo](/service-areas/romeo) sits farther north on M-53.",
       "Typical loads are sofas, mattresses, refrigerators, washers, boxed household clutter, and garage overflow. [Furniture removal](/furniture-removal) and [appliance removal](/appliance-removal) can usually share one visit. A packed garage is a [garage cleanout](/garage-cleanout). A whole house or rental unit is a [property cleanout](/property-cleanout) or [estate cleanout](/estate-cleanout). A backyard spa is [hot tub removal](/hot-tub-removal).",
       "Pricing is the same published model as the rest of the site: Curbside Command starts at $99 when qualifying items are already outside, and full-service Command starts at $129 when we carry items out. Larger loads are quoted by how much space they take in the truck. Photos of the items and the path out get you a number. You approve it before we load.",
     ],
@@ -57,7 +58,22 @@ export const EXPANDED_AREA_LOCATIONS: LocationPage[] = [
     midCtaTitle: "Need Junk Gone in Clinton Township?",
     midCtaDescription:
       "Send photos of the items and the path out. Junk Command will quote a Clinton Township pickup before we load.",
-    nearbySlugs: ["romeo", "imlay-city", "lapeer", "marine-city", "port-huron"],
+    nearbySlugs: [
+      "chesterfield",
+      "shelby-township",
+      "utica",
+      "romeo",
+      "macomb-county",
+    ],
+    extraSections: [
+      {
+        heading: "Condos, apartments, and Hall Road access",
+        body: [
+          "Clinton Township housing includes single-family streets and a large share of condo and apartment communities. Upper-floor units need the floor, elevator or stairs, and any building loading rule in the photo request. Groesbeck, Gratiot, and Hall Road (M-59) are the corridors people use to describe parking. We stage neatly. We do not occupy a dock the association does not allow.",
+          "This is western-central Macomb, farther from Port Huron than Richmond or New Baltimore. We schedule it on a Macomb route. We do not promise same-day service.",
+        ],
+      },
+    ],
     faqs: [
       {
         question: "How much does junk removal cost in Clinton Township?",
@@ -93,10 +109,11 @@ export const EXPANDED_AREA_LOCATIONS: LocationPage[] = [
     regionId: "also-served",
     layout: "editorial",
     eyebrow: "Serving Burton",
-    metaTitle: "Junk Removal in Burton, MI | Junk Command",
+    metaTitle: "Junk Removal Burton, MI | Genesee County | Junk Command",
     metaDescription:
-      "Junk removal in Burton, Genesee County, near Flint. Furniture, appliances, garage and property cleanouts, and hot tub removal. Free photo estimate. Call 810-242-0429.",
-    h1: "Junk Removal in Burton, MI",
+      "Junk removal in Burton, Genesee County, east of Flint on I-69. Furniture, appliances, and garage cleanouts. Free photo estimate. Call 810-242-0429.",
+    h1: "Junk Removal in Burton, Michigan (East of Flint)",
+    introHeading: "I-69 east of Flint, not St. Clair County",
     heroIntro:
       "Junk Command provides junk removal in Burton, a Genesee County city next to Flint. We haul furniture, appliances, garage and property cleanouts, and hot tubs. Send photos for a free estimate.",
     localIntro: [
@@ -126,6 +143,15 @@ export const EXPANDED_AREA_LOCATIONS: LocationPage[] = [
     midCtaDescription:
       "Send photos and your address. Junk Command will quote a Burton pickup and confirm a window on a westbound route.",
     nearbySlugs: ["grand-blanc", "lapeer", "imlay-city", "port-huron"],
+    extraSections: [
+      {
+        heading: "A westbound I-69 stop from Port Huron",
+        body: [
+          "Burton is a Genesee County city next to Flint, not a Blue Water neighborhood. We plan the visit from photos and confirm a window that fits a westbound route past [Lapeer](/service-areas/lapeer) and [Imlay City](/service-areas/imlay-city). We do not promise same-day service at this distance.",
+          "Tell us the nearest I-69 exit or cross streets. Commercial corridors and residential streets have different truck parking. You approve the price before we load.",
+        ],
+      },
+    ],
     faqs: [
       {
         question: "Do you come to Burton from Port Huron?",
@@ -157,10 +183,11 @@ export const EXPANDED_AREA_LOCATIONS: LocationPage[] = [
     regionId: "also-served",
     layout: "split",
     eyebrow: "Serving Grand Blanc",
-    metaTitle: "Junk Removal in Grand Blanc, MI | Junk Command",
+    metaTitle: "Junk Removal Grand Blanc, MI | Genesee County | Junk Command",
     metaDescription:
-      "Junk removal in Grand Blanc, Genesee County. Furniture, appliances, garage and property cleanouts, and hot tub removal. Free photo estimate. Call 810-242-0429.",
-    h1: "Junk Removal in Grand Blanc, MI",
+      "Junk removal in the City of Grand Blanc, Genesee County. Furniture, appliances, and garage cleanouts. Note city vs township. Free photo estimate. 810-242-0429.",
+    h1: "Junk Removal in Grand Blanc, Michigan",
+    introHeading: "City of Grand Blanc, south of Flint",
     heroIntro:
       "Junk Command provides junk removal in the City of Grand Blanc, Genesee County, south of Flint. Send photos of the furniture, appliances, garage, or hot tub you need hauled. You approve the price before we load.",
     localIntro: [
@@ -190,6 +217,15 @@ export const EXPANDED_AREA_LOCATIONS: LocationPage[] = [
     midCtaDescription:
       "Send photos and note whether the address is in the city or the township. Junk Command will quote the pickup before we load.",
     nearbySlugs: ["burton", "lapeer", "imlay-city", "romeo"],
+    extraSections: [
+      {
+        heading: "City vs Grand Blanc Township",
+        body: [
+          "The City of Grand Blanc and Grand Blanc Township are separate municipalities. The address line is not enough if you skip which one. Tell us city or township when you send photos so we plan the stop correctly.",
+          "This is a scheduled western service-area visit from Port Huron, grouped with Burton on an I-75 / I-69 map — not a local Grand Blanc shop. We do not promise same-day service.",
+        ],
+      },
+    ],
     faqs: [
       {
         question: "Do you serve Grand Blanc Township as well as the city?",
@@ -221,10 +257,11 @@ export const EXPANDED_AREA_LOCATIONS: LocationPage[] = [
     regionId: "also-served",
     layout: "gallery",
     eyebrow: "Serving Port Sanilac",
-    metaTitle: "Junk Removal in Port Sanilac, MI | Junk Command",
+    metaTitle: "Junk Removal Port Sanilac, MI | Sanilac County | Junk Command",
     metaDescription:
-      "Junk removal in Port Sanilac, Sanilac County, on the Lake Huron shore. Furniture, appliances, cottage and garage cleanouts, and hot tub removal. Free photo estimate.",
-    h1: "Junk Removal in Port Sanilac, MI",
+      "Junk removal in Port Sanilac on Lake Huron. Cottage, garage, and furniture haul-away north of Lexington on M-25. Free photo estimate. 810-242-0429.",
+    h1: "Junk Removal in Port Sanilac on Lake Huron",
+    introHeading: "M-25 north of Lexington",
     heroIntro:
       "Junk Command provides junk removal in Port Sanilac, a Sanilac County village on Lake Huron, north of Lexington on M-25. Send photos of the furniture, appliances, cottage or garage items, or hot tub you need hauled.",
     localIntro: [
@@ -254,6 +291,15 @@ export const EXPANDED_AREA_LOCATIONS: LocationPage[] = [
     midCtaDescription:
       "Send photos of the items and the path out. Junk Command will quote a Port Sanilac pickup before we load.",
     nearbySlugs: ["lexington", "fort-gratiot", "port-huron"],
+    extraSections: [
+      {
+        heading: "Harbor village, not a dump run you do yourself",
+        body: [
+          "Port Sanilac is a small Lake Huron village. Harbor streets, M-25 parking, and a shed behind a seasonal house are the access problems. We come north from Port Huron on the lakeshore route with Lexington. We do not promise same-day service.",
+          "Cottage furniture plus a garage is usually one visit when the photos show both. Tell us about a long carry from a porch or a tight village street.",
+        ],
+      },
+    ],
     faqs: [
       {
         question: "Do you serve Port Sanilac from Port Huron?",

@@ -35,16 +35,28 @@ export function ServiceAreaSection() {
                   id="service-areas-heading"
                   className="font-display text-3xl tracking-[0.06em] text-white sm:text-4xl lg:text-[2.65rem] lg:leading-[1.05]"
                 >
-                  WE SERVE PORT HURON, ST. CLAIR COUNTY &amp; NEARBY
+                  AREAS WE SERVE
                 </h2>
                 <p className="mt-3 max-w-xl text-sm leading-relaxed text-muted sm:text-base">
-                  Junk Command provides fast, professional{" "}
+                  Junk Command provides{" "}
                   <span className="text-white">Port Huron junk removal</span>{" "}
-                  and{" "}
-                  <span className="text-white">Blue Water Area junk removal</span>
-                  , plus indexed pages for Marine City, Smiths Creek, Romeo,
-                  Imlay City, and Lapeer — residential and light commercial
-                  jobs quoted from photos.
+                  and hauling across St. Clair, Macomb, Lapeer, Oakland,
+                  Genesee, and Sanilac Counties. Every town below has its own
+                  page.{" "}
+                  <Link
+                    href="/service-areas"
+                    className="font-semibold text-bright hover:text-white"
+                  >
+                    See all service areas
+                  </Link>
+                  , including{" "}
+                  <Link
+                    href="/service-areas/macomb-county"
+                    className="font-semibold text-bright hover:text-white"
+                  >
+                    Macomb County
+                  </Link>
+                  .
                 </p>
 
                 <ul className="mt-6 grid grid-cols-1 gap-x-6 gap-y-2.5 sm:grid-cols-2">

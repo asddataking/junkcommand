@@ -12,10 +12,11 @@ export const NORTH_MACOMB_LOCATIONS: LocationPage[] = [
     regionId: "north-macomb",
     layout: "gallery",
     eyebrow: "Serving Memphis",
-    metaTitle: "Junk Removal in Memphis, MI | Junk Command",
+    metaTitle: "Junk Removal Memphis, MI | Macomb & St. Clair | Junk Command",
     metaDescription:
-      "Junk removal in Memphis, on the Macomb–St. Clair County line. Furniture, appliances, garage and property cleanouts, and hot tub removal. Send photos for a free estimate.",
-    h1: "Junk Removal in Memphis, MI",
+      "Junk removal in Memphis, MI on the Macomb–St. Clair line. Village lots, barns, and garage cleanouts on M-19. Free photo estimate. 810-242-0429.",
+    h1: "Junk Removal in Memphis, Michigan",
+    introHeading: "County-line village on M-19",
     heroIntro:
       "Junk Command provides junk removal in Memphis, a border city on the Macomb and St. Clair County line. Send photos of the furniture, appliances, garage items, or hot tub you need hauled. You approve the price before we load.",
     localIntro: [
@@ -51,7 +52,22 @@ export const NORTH_MACOMB_LOCATIONS: LocationPage[] = [
     midCtaTitle: "Need Junk Gone in Memphis?",
     midCtaDescription:
       "Send photos of the items and the path out. Junk Command will quote a Memphis pickup before we load.",
-    nearbySlugs: ["richmond", "marysville", "st-clair", "port-huron", "romeo"],
+    nearbySlugs: [
+      "richmond",
+      "new-haven",
+      "armada",
+      "romeo",
+      "port-huron",
+    ],
+    extraSections: [
+      {
+        heading: "One small city, two counties",
+        body: [
+          "Memphis sits on the Macomb and St. Clair County line along M-19 north of Richmond. Village streets and nearby rural roads are the same stop for us. Tell us about a long driveway, an outbuilding, or tight stairs.",
+          "We schedule Memphis with Richmond and New Haven. We do not promise same-day service. You approve the price before we load.",
+        ],
+      },
+    ],
     faqs: [
       {
         question: "Do you serve both the Macomb and St. Clair sides of Memphis?",
@@ -92,10 +108,12 @@ export const NORTH_MACOMB_LOCATIONS: LocationPage[] = [
     regionId: "north-macomb",
     layout: "editorial",
     eyebrow: "Serving Richmond",
-    metaTitle: "Junk Removal in Richmond, MI | Junk Command",
+    metaTitle:
+      "Junk Removal Richmond, MI | Macomb & St. Clair County | Junk Command",
     metaDescription:
-      "Junk removal in Richmond, on the Macomb and St. Clair County line. Furniture, appliances, garage and property cleanouts, and hot tub removal. Send photos for a free estimate.",
-    h1: "Junk Removal in Richmond, MI",
+      "Junk removal in Richmond, Macomb and St. Clair County. Main Street (M-19), Gratiot, furniture and garage cleanouts. Free photo estimate. 810-242-0429.",
+    h1: "Junk Removal in Richmond, Michigan",
+    introHeading: "Main Street, Gratiot, and the county line",
     heroIntro:
       "Junk Command provides junk removal in Richmond, a city that sits mostly in Macomb County with a small portion in St. Clair County. Send photos of the furniture, appliances, garage items, or hot tub you need hauled. You approve the price before we load.",
     localIntro: [
@@ -133,11 +151,19 @@ export const NORTH_MACOMB_LOCATIONS: LocationPage[] = [
       "Send photos of the items and the path out. Junk Command will quote a Richmond pickup before we load.",
     nearbySlugs: [
       "memphis",
+      "new-haven",
+      "armada",
+      "lenox-township",
       "new-baltimore",
-      "marysville",
-      "st-clair",
-      "romeo",
-      "port-huron",
+    ],
+    extraSections: [
+      {
+        heading: "Mostly Macomb, a sliver of St. Clair",
+        body: [
+          "Richmond sits mostly in Macomb County with a small portion in St. Clair County. M-19 (Main Street) and Gratiot Avenue are the corridors. Downtown, nearby neighborhoods, and rural roads toward the county line all show up. Parking or a long carry belongs in the photos.",
+          "We schedule Richmond with Memphis, New Haven, and Armada. We do not promise same-day service. You approve the price before we load.",
+        ],
+      },
     ],
     faqs: [
       {
@@ -178,60 +204,89 @@ export const NORTH_MACOMB_LOCATIONS: LocationPage[] = [
     county: "Macomb County",
     regionId: "north-macomb",
     layout: "split",
-    eyebrow: "Serving Armada",
-    metaTitle: "Junk Removal Armada MI | Junk Command",
+    eyebrow: "Armada Township & Village",
+    metaTitle:
+      "Junk Removal Armada, MI | Barns, Garages & Cleanouts | Junk Command",
     metaDescription:
-      "Need junk removal in Armada, Michigan? Junk Command handles village homes, estates, garages, and larger rural properties. Get a free estimate.",
-    h1: "Junk Removal in Armada, MI",
+      "Junk removal in Armada Township and Village, Macomb County. Barns, garages, and village cleanouts. Text photos for a price you approve. 810-242-0429.",
+    h1: "Junk Removal in Armada Township & Village",
     heroIntro:
-      "Armada is village streets, fairgrounds-area traffic, and rural north Macomb roads toward Romeo, Richmond, and Memphis. Junk Command provides junk removal and property cleanouts for homeowners who need a crew that can handle both a living room and a barn.",
+      "Junk Command provides junk removal in Armada Township and the Village of Armada, Macomb County — village lots, acreage, barns, and garages. Send photos. You approve the price before we load.",
+    introHeading: "Village streets and north Macomb acreage",
     localIntro: [
-      "Armada’s residential core is compact, but the surrounding roads open into larger lots, outbuildings, and farm-adjacent properties. Main Street, Armada Ridge Road, and 32 Mile are the corridors that connect this village to Romeo and Richmond. That mix is the point: a polite village pickup one hour and a gravel-drive cleanout the next.",
-      "Estate furniture, garage overflow, old appliances, and barn storage are the loads we see most. We ask about access before the truck rolls because village parking and long rural carries are both normal here.",
-      "If the job is bigger than a few pieces, [estate cleanouts](/estate-cleanout) and [garage cleanouts](/garage-cleanout) are the right fit. We also serve [Richmond](/service-areas/richmond), [Memphis](/service-areas/memphis), [Romeo](/service-areas/romeo), and [Almont](/service-areas/almont).",
+      "Armada is both a village and a surrounding township in northern Macomb County (ZIP 48005). The village is compact. A few minutes out, lots open into outbuildings, farm-adjacent properties, and long drives. Main Street, Armada Ridge Road, and 32 Mile Road are the names people use when they describe parking. Include whether the address is in the village or the township so we plan the truck correctly.",
+      "The Armada Fair is a real local landmark: the Armada Agricultural Society operates the fairgrounds at 74280 Fair Street, Armada, MI 48005 (armadafair.org). Fair week is an August tradition. We mention it because village parking and road congestion change that week — not because we work the fairgrounds. If your pickup is near Fair Street during fair week, say so in the estimate request so we can plan around it.",
+      "Junk Command is based in Port Huron. We schedule Armada with [Richmond](/service-areas/richmond), [Romeo](/service-areas/romeo), and [Memphis](/service-areas/memphis) as a north Macomb route. There is no Armada storefront. We do not promise same-day service.",
+      "The work is mixed: a living-room sofa on a village stair, a packed garage, a barn corner of furniture, appliances left after a delivery, or an inherited house plus a shed. [Furniture removal](/furniture-removal) and [appliance removal](/appliance-removal) share a visit. Larger jobs are a [garage cleanout](/garage-cleanout), [property cleanout](/property-cleanout), or [estate cleanout](/estate-cleanout). Light [construction debris](/construction-debris-removal) can ride along when it is mixed and non-hazardous.",
+      "Pricing is the published model: curbside from $99, full-service from $129, larger loads by volume, approved before we load. Nearby pages include Richmond, Romeo, Memphis, and [New Haven](/service-areas/new-haven).",
     ],
-    featuredServiceSlugs: [...SERVICE_PRESETS.rural],
+    localContextHeading: "Fairgrounds, 32 Mile, and rural lots",
+    localContext: {
+      municipality:
+        "Village of Armada and Armada Township, Macomb County, Michigan. ZIP 48005.",
+      neighborhoods:
+        "Compact village streets around Main Street, with township acreage, outbuildings, and farm-adjacent roads toward Romeo and Richmond. 32 Mile is a common east–west marker.",
+      landmarks:
+        "Armada Fairgrounds at 74280 Fair Street (armadafair.org). Fair week is held in August. Mention Fair Street access if your pickup falls that week.",
+      disposal:
+        "Village and township curbside programs have their own bulk rules. Confirm current set-out limits with the village or township. Barn contents, packed garages, items still inside, and construction debris are junk-hauler jobs. Hazardous farm chemicals stay off our truck.",
+    },
+    featuredServiceSlugs: [
+      "furniture-removal",
+      "appliance-removal",
+      "garage-cleanout",
+      "estate-cleanout",
+      "property-cleanout",
+      "construction-debris-removal",
+    ],
+    servicesHeading: "Barns, garages, and village furniture",
     servicesIntro:
-      "Armada customers book [furniture removal](/furniture-removal), [appliance removal](/appliance-removal), garage and shed contents, and [yard debris](/yard-debris-removal) that piled up around outbuildings. Larger properties often add [construction debris](/construction-debris-removal) after a remodel or tear-out.",
-    cleanoutHeading: "More Than Just Junk Pickup",
-    cleanoutBody: [
-      "Armada is where whole-property cleanouts show their value. Inherited homes, garages that became warehouses, and rural buildings with years of stored furniture are the jobs that stall a sale or a move.",
-      "Junk Command can work the house and the outbuildings together when photos show the full picture. We quote by volume, plan the drive, and leave the property clearer than we found it — without promising a storefront we do not have in town.",
+      "Armada pickups are quoted for [furniture removal](/furniture-removal), [appliance removal](/appliance-removal), [garage cleanouts](/garage-cleanout), [estate cleanouts](/estate-cleanout), and [construction debris](/construction-debris-removal) when it is mixed and non-hazardous.",
+    extraSections: [
+      {
+        heading: "Fair week is a scheduling note, not a marketing stunt",
+        body: [
+          "The Armada Fair is a genuine August event on Fair Street. We do not haul carnival equipment and we do not claim a booth. We mention it because a village driveway near the fairgrounds is a different access problem that week than a quiet Tuesday in October. Put the date and the street in the photo request.",
+          "Rural Armada jobs fail quotes when photos show only the living room and skip the barn. Send a shot of each building and the driveway surface. Gravel, mud, and a long carry change crew time. You still approve the number before we load.",
+        ],
+      },
     ],
-    midCtaTitle: "Got Junk in Armada?",
+    cleanoutHeading: "House, garage, and outbuilding in one quote",
+    cleanoutBody: [
+      "If a house, garage, or barn needs more than a few bulky items removed, send photos of each area and the path to the truck. We quote by volume and access, and you approve the price before we load.",
+      "We haul household junk, furniture, appliances, and non-hazardous debris. We do not take farm chemicals or drums. We do not do repairs or deep cleaning.",
+    ],
+    midCtaTitle: "Need Junk Gone in Armada?",
     midCtaDescription:
-      "Furniture, appliances, garage clutter, or an entire property — send Junk Command a few photos and we will help you figure out the easiest way to get it gone.",
-    nearbySlugs: ["richmond", "memphis", "romeo", "almont"],
+      "Village furniture, a packed garage, or a barn cleanout — send photos and Junk Command will quote an Armada pickup before we load.",
+    nearbySlugs: ["richmond", "romeo", "memphis", "new-haven"],
+    nearbyHeading: "North Macomb neighbors",
+    mapHeading: "Armada Township and Village",
     faqs: [
+      {
+        question: "Do you serve both the village and Armada Township?",
+        answer:
+          "Yes. Include the full address so we know whether the stop is in the village or the township.",
+      },
+      {
+        question: "Does fair week change pickup?",
+        answer:
+          "It can change parking near Fair Street. Mention the date if your job is that week. We do not promise a window during peak fair traffic.",
+      },
       {
         question: "How much does junk removal cost in Armada?",
         answer:
-          "Cost follows volume and access. A village sofa pickup and a rural garage-plus-barn cleanout are different quotes. Photos of each area are the fastest way to get a real number.",
+          "Volume and access set the price. Curbside Command starts at $99. Full-service Command starts at $129. A barn-plus-house job is quoted from photos of each area.",
       },
       {
-        question: "Does Junk Command provide same-day junk removal in Armada?",
+        question: "Do you offer same-day junk removal in Armada?",
         answer:
-          "Same-day or next-day service may be available depending on the schedule. Armada sits on our north Macomb route with Romeo, Richmond, and Memphis.",
+          "No. Armada is a scheduled north Macomb stop from Port Huron. We confirm the next available window from your photos.",
       },
       {
-        question: "Can you clean out an entire house?",
+        question: "How do I get a quote?",
         answer:
-          "Yes. Whole-home and estate cleanouts are a regular Armada request, especially on larger lots with extra buildings.",
-      },
-      {
-        question: "Do I have to move everything outside first?",
-        answer:
-          "No. We remove items from rooms, garages, sheds, and barns when they are safely accessible.",
-      },
-      {
-        question: "Can I send photos for an estimate?",
-        answer:
-          "Yes. Use the free estimate form or text 810-242-0429. Include the driveway or parking if access is tight.",
-      },
-      {
-        question: "Do you remove furniture and appliances?",
-        answer:
-          "Yes. Combining furniture and appliances in one Armada visit is common and usually more efficient.",
+          "Use the free estimate form on this page or text photos to 810-242-0429.",
       },
     ],
     images: buildLocationImages(

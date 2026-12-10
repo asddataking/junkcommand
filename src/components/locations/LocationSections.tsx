@@ -35,6 +35,7 @@ export function galleryImages(location: LocationPage): LocationImage[] {
 export function locationCrumbs(location: LocationPage) {
   return [
     { name: "Home", href: "/" },
+    { name: "Service Areas", href: "/service-areas" },
     { name: location.name, href: `/service-areas/${location.slug}` },
   ];
 }
@@ -182,7 +183,7 @@ export function LocationIntro({
   const copy = (
     <div>
       <h2 className="font-display text-3xl tracking-[0.06em] text-white sm:text-4xl">
-        JUNK REMOVAL IN {location.name.toUpperCase()}
+        {(location.introHeading ?? `Junk removal in ${location.name}`).toUpperCase()}
       </h2>
       <RichTextBlock paragraphs={location.localIntro} className="mt-4 space-y-4 leading-relaxed text-muted" />
     </div>
@@ -239,7 +240,7 @@ export function LocationLocalContext({ location }: { location: LocationPage }) {
   return (
     <div>
       <h2 className="font-display text-3xl tracking-[0.06em] text-white sm:text-4xl">
-        AROUND {location.name.toUpperCase()}
+        {(location.localContextHeading ?? `Around ${location.name}`).toUpperCase()}
       </h2>
       <div className="mt-4 space-y-4 text-base leading-relaxed text-muted">
         <p>
@@ -278,7 +279,7 @@ export function LocationServices({
   return (
     <div>
       <h2 className="font-display text-3xl tracking-[0.06em] text-white sm:text-4xl">
-        SERVICES IN {location.name.toUpperCase()}
+        {(location.servicesHeading ?? `Services in ${location.name}`).toUpperCase()}
       </h2>
       <RichText
         text={location.servicesIntro}
@@ -333,7 +334,7 @@ export function LocationServices({
         </Link>
         . City carts vs. a hauler:{" "}
         <Link
-          href="/port-huron-trash-bulk-pickup"
+          href="/service-areas/port-huron"
           className="text-bright hover:text-white"
         >
           Port Huron trash &amp; bulk pickup
@@ -341,6 +342,26 @@ export function LocationServices({
         .
       </p>
     </div>
+  );
+}
+
+export function LocationExtraSections({ location }: { location: LocationPage }) {
+  if (!location.extraSections?.length) return null;
+
+  return (
+    <>
+      {location.extraSections.map((section) => (
+        <div key={section.heading}>
+          <h2 className="font-display text-3xl tracking-[0.06em] text-white sm:text-4xl">
+            {section.heading.toUpperCase()}
+          </h2>
+          <RichTextBlock
+            paragraphs={section.body}
+            className="mt-4 space-y-4 leading-relaxed text-muted"
+          />
+        </div>
+      ))}
+    </>
   );
 }
 
@@ -438,7 +459,7 @@ export function LocationNearby({
       {heading ? (
         <>
           <h2 className="font-display text-3xl tracking-[0.06em] text-white sm:text-4xl">
-            JUNK COMMAND NEAR {location.name.toUpperCase()}
+            {(location.nearbyHeading ?? `Junk Command near ${location.name}`).toUpperCase()}
           </h2>
           <p className="mt-4 text-muted">
             Serving {location.name} and nearby communities
@@ -477,7 +498,7 @@ export function LocationMap({ location }: { location: LocationPage }) {
   return (
     <div>
       <h2 className="font-display text-3xl tracking-[0.06em] text-white sm:text-4xl">
-        JUNK REMOVAL NEAR {searchName.toUpperCase()}
+        {(location.mapHeading ?? `Junk removal near ${searchName}`).toUpperCase()}
       </h2>
       <p className="mt-3 text-sm text-muted">
         Coverage map for junk removal near {searchName}

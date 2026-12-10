@@ -3,6 +3,7 @@ import { TrustBar } from "@/components/sections/TrustBar";
 import { SidebarCta } from "@/components/shared/SidebarCta";
 import {
   LocationCleanouts,
+  LocationExtraSections,
   LocationFaqs,
   LocationFinalCta,
   LocationHeroEditorial,
@@ -56,6 +57,7 @@ function EditorialLayout({ location }: { location: LocationPage }) {
           <div className="space-y-12">
             <LocationIntro location={location} />
             <LocationLocalContext location={location} />
+            <LocationExtraSections location={location} />
             <LocationServices location={location} />
             <LocationMidCta location={location} />
             <LocationCleanouts location={location} split />
@@ -83,6 +85,7 @@ function SplitLayout({ location }: { location: LocationPage }) {
           <div className="space-y-12">
             <LocationIntro location={location} split withImage={false} />
             <LocationLocalContext location={location} />
+            <LocationExtraSections location={location} />
             <LocationMidCta location={location} />
             <LocationServices location={location} compact />
             <LocationCleanouts location={location} />
@@ -112,6 +115,7 @@ function GalleryLayout({ location }: { location: LocationPage }) {
           <div className="space-y-12">
             <LocationIntro location={location} withImage={false} />
             <LocationLocalContext location={location} />
+            <LocationExtraSections location={location} />
             <LocationServices location={location} visual />
             <LocationMidCta location={location} />
             <LocationCleanouts location={location} band />

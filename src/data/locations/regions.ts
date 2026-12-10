@@ -1,7 +1,7 @@
 import type { LocationRegionId } from "@/data/locations/types";
 
 export type LocationRegion = {
-  id: LocationRegionId;
+  id: LocationRegionId | "st-clair" | "macomb" | "lapeer" | "genesee" | "sanilac";
   name: string;
   heading: string;
   description: string;
@@ -11,11 +11,11 @@ export type LocationRegion = {
 /** Geographic clusters for the Areas We Serve hub. Order is display order. */
 export const LOCATION_REGIONS: LocationRegion[] = [
   {
-    id: "blue-water",
-    name: "Blue Water Area",
-    heading: "Blue Water Area",
+    id: "st-clair",
+    name: "St. Clair County",
+    heading: "St. Clair County",
     description:
-      "Port Huron and the river, lakeshore, and township communities that make up Junk Command’s home territory.",
+      "Junk Command’s home map — Port Huron, the river towns, lakeshore, and townships we already run from our Port Huron base.",
     slugs: [
       "port-huron",
       "fort-gratiot",
@@ -25,60 +25,59 @@ export const LOCATION_REGIONS: LocationRegion[] = [
       "st-clair",
       "marine-city",
       "algonac",
+    ],
+  },
+  {
+    id: "macomb",
+    name: "Macomb County",
+    heading: "Macomb County",
+    description:
+      "Northern and eastern Macomb County on routes we already run from Port Huron, plus a county hub for towns without their own page yet.",
+    slugs: [
+      "macomb-county",
       "new-baltimore",
       "chesterfield",
-    ],
-  },
-  {
-    id: "i69-corridor",
-    name: "I-69 Corridor",
-    heading: "I-69 Corridor",
-    description:
-      "Western St. Clair and Lapeer County towns along I-69 and M-53, from Capac through Lapeer.",
-    slugs: ["capac", "imlay-city", "attica", "lapeer"],
-  },
-  {
-    id: "north-macomb",
-    name: "North Macomb / M-19",
-    heading: "North Macomb / M-19",
-    description:
-      "Border-town and village communities connecting the Blue Water Area with northern Macomb County.",
-    slugs: ["memphis", "richmond", "armada", "romeo"],
-  },
-  {
-    id: "southern-lapeer",
-    name: "Southern Lapeer County",
-    heading: "Southern Lapeer County",
-    description:
-      "Residential and larger-lot communities along M-53 and the roads between Romeo, Imlay City, and Lapeer.",
-    slugs: ["almont", "dryden", "metamora"],
-  },
-  {
-    id: "also-served",
-    name: "Also Served",
-    heading: "Also Served",
-    description:
-      "Additional towns on our Blue Water, Sanilac, Macomb, and Genesee routes.",
-    slugs: [
-      "yale",
-      "croswell",
-      "lexington",
-      "port-sanilac",
-      "clinton-township",
-      "burton",
-      "grand-blanc",
-      "anchorville",
-      "emmett",
-      "clyde-township",
+      "richmond",
+      "memphis",
+      "new-haven",
+      "armada",
       "lenox-township",
+      "romeo",
+      "utica",
+      "shelby-township",
+      "clinton-township",
     ],
   },
   {
-    id: "county",
-    name: "Countywide",
-    heading: "Countywide Pages",
+    id: "lapeer",
+    name: "Lapeer County",
+    heading: "Lapeer County",
     description:
-      "Broader coverage pages for customers who want junk removal across St. Clair or northeastern Macomb County.",
-    slugs: ["st-clair-county", "macomb-county"],
+      "I-69 and M-53 stops west of Port Huron. Imlay City and Lapeer are scheduled corridor towns, not extra storefronts.",
+    slugs: ["imlay-city", "lapeer"],
+  },
+  {
+    id: "oakland",
+    name: "Oakland County",
+    heading: "Oakland County",
+    description:
+      "Rochester Hills sits in Oakland County, west of Shelby Township across Dequindre Road — farther than our Macomb stops, scheduled as a western route.",
+    slugs: ["rochester-hills"],
+  },
+  {
+    id: "genesee",
+    name: "Genesee County",
+    heading: "Genesee County",
+    description:
+      "Western I-69 / I-75 towns we serve as scheduled service-area stops from Port Huron.",
+    slugs: ["burton", "grand-blanc"],
+  },
+  {
+    id: "sanilac",
+    name: "Sanilac County",
+    heading: "Sanilac County",
+    description:
+      "Lake Huron villages north of Port Huron on the M-25 lakeshore.",
+    slugs: ["lexington", "port-sanilac"],
   },
 ];

@@ -20,10 +20,10 @@ export const BLUE_WATER_LOCATIONS: LocationPage[] = [
       "Junk Command is based in Port Huron, so junk removal here is a neighborhood stop — not a long-distance appointment. We haul furniture, appliances, garage clutter, and whole-property cleanouts across the Blue Water Area.",
     localIntro: [
       "Port Huron is a working city with older housing, rentals around SC4, downtown storefronts, and lakefront blocks that turn over with the seasons. From Military Street and Pine Grove to Lakeside, Edison, and the Black River canal area, the jobs here are mixed: a basement full of boxes, a sofa that will not fit down a tight stair, a garage that has not been parked in for years, or a rental that needs to be empty before the next lease.",
-      "Because we are based here, we already plan around bridge traffic, winter sidewalks, alley parking, and the kind of older trim and narrow halls you find in many Port Huron homes. Same-day or next-day service may be available depending on the schedule, especially when photos come in early and the load fits a route already running through town.",
+      "Because we are based here, we already plan around bridge traffic, winter sidewalks, alley parking, and the kind of older trim and narrow halls you find in many Port Huron homes. Next available window on a route already running through town is the honest schedule — we do not promise same-day service.",
       "If you are moving, listing a house, turning a rental, or just tired of staring at the pile, [furniture removal](/furniture-removal) and [appliance removal](/appliance-removal) are usually part of the same visit. Cleaning out an entire property? Our [estate cleanout](/estate-cleanout) crew can handle furniture, appliances, and miscellaneous household junk without turning it into a weekend project. A dead backyard spa is [hot tub removal](/hot-tub-removal), not a one-item week on the city bulk program.",
       "Pricing here is the same as the rest of the site: curbside starts at $99 when qualifying items are already outside, and full-service starts at $129 when we carry items out. Larger Port Huron piles are quoted by truck volume from photos. You approve the number before we load. We do not publish a street address because this is a service-area business — the crew comes to you.",
-      "Same-day or next-day windows may be available when the load fits a route already in town. Call or text 810-242-0429 or use the free estimate form on this page. Nearby we also run [Fort Gratiot](/service-areas/fort-gratiot), [Marysville](/service-areas/marysville), [Kimball Township](/service-areas/kimball-township), [St. Clair](/service-areas/st-clair), and [Smiths Creek](/service-areas/smiths-creek).",
+      "Call or text 810-242-0429 or use the free estimate form on this page. Nearby we also run [Fort Gratiot](/service-areas/fort-gratiot), [Marysville](/service-areas/marysville), [Kimball Township](/service-areas/kimball-township), [St. Clair](/service-areas/st-clair), and [Smiths Creek](/service-areas/smiths-creek).",
     ],
     localContext: {
       municipality:
@@ -35,6 +35,23 @@ export const BLUE_WATER_LOCATIONS: LocationPage[] = [
       disposal:
         "The City of Port Huron’s residential refuse program includes limited bulky items with regular curbside collection — typically one bulk item per household per week, including furniture and many appliances, when the item is at the curb and follows city rules. Check the current City DPW refuse page for set-out rules; we do not publish pickup days here because they change. Construction debris, garage and estate cleanouts, items still inside the house, and piles larger than that one-item limit are when a junk hauler is the better fit. St. Clair County’s landfill is Smiths Creek Landfill on Smiths Creek Road.",
     },
+    extraSections: [
+      {
+        heading: "Bulk trash, large-item and curbside pickup in Port Huron",
+        body: [
+          "Searches for “Port Huron trash service,” “curbside pickup,” and “trash haulers Port Huron” often mean the city’s regular garbage route. Junk Command is not that hauler. We are a junk removal company. We do not empty weekly carts, recycle bins, or yard-waste totes on a municipal schedule.",
+          "The City of Port Huron’s residential refuse program includes limited bulky items with regular curbside collection — typically one bulk item per household per week, including furniture and many appliances, when the item is already at the curb and follows city rules. Check the current City DPW refuse page for set-out rules; we do not publish pickup days here because they change. Construction debris, garage and estate cleanouts, items still inside the house, and piles larger than that one-item limit are when a junk hauler is the better fit.",
+          "If you need a sofa, appliance, or mixed pile gone on our schedule — from the room it sits in, not only from the curb — send photos. We quote before we load. St. Clair County’s landfill for municipal solid waste is Smiths Creek Landfill on Smiths Creek Road; that is a disposal destination, not a pickup service we operate.",
+        ],
+      },
+      {
+        heading: "Curbside pickup from $99",
+        body: [
+          "Curbside Command starts at $99 when qualifying items are already outside and ready to load. That is still a Junk Command photo-quoted job, not city bulk pickup. Full-service Command starts at $129 when we carry items out of the house, basement, or garage. Larger Port Huron piles are quoted by truck volume.",
+          "Use curbside pricing when the furniture or appliance is already at the driveway or tree lawn and you want it gone this week instead of waiting on the one-item city rule. Use full-service when it is still inside. You approve the number before we load.",
+        ],
+      },
+    ],
     featuredServiceSlugs: [...SERVICE_PRESETS.urban],
     servicesIntro:
       "Most Port Huron calls mix household junk with bulky pieces that will not go in the weekly cart. We take sofas, mattresses, refrigerators, washers, boxed clutter, and garage overflow from the room where it sits. A [garage cleanout](/garage-cleanout) is often the fastest way to get a house back in usable shape before a move or remodel.",
@@ -60,9 +77,9 @@ export const BLUE_WATER_LOCATIONS: LocationPage[] = [
           "Pricing is based mainly on how much space the load takes in the truck, plus access and any special handling. Photos usually get you a confirmed range before we arrive. Call or text 810-242-0429.",
       },
       {
-        question: "Do you offer same-day junk removal in Port Huron?",
+        question: "How soon can you schedule junk removal in Port Huron?",
         answer:
-          "Same-day or next-day service may be available depending on the schedule. Port Huron is our home base, so openings appear here more often than in farther towns. Send photos and your timeline and we will confirm the soonest window.",
+          "Port Huron is our home base, so openings appear here more often than in farther towns. Send photos and your timeline and we will confirm the soonest window. We do not promise same-day service.",
       },
       {
         question: "Can you clean out a rental or inherited house?",
@@ -599,9 +616,9 @@ export const BLUE_WATER_LOCATIONS: LocationPage[] = [
           "No. If items are safely accessible, we remove them from rooms, basements, garages, and porches.",
       },
       {
-        question: "Is same-day service available?",
+        question: "How soon can you schedule Marine City?",
         answer:
-          "Same-day or next-day service may be available depending on the schedule and how Marine City fits that day’s river-town route. Send photos and your timeline.",
+          "Marine City is on our river-town route south of Port Huron. Send photos and your timeline and we will confirm the soonest window. We do not promise same-day service.",
       },
       {
         question: "Does Marine City pick up bulky appliances with regular trash?",
@@ -622,10 +639,11 @@ export const BLUE_WATER_LOCATIONS: LocationPage[] = [
     regionId: "blue-water",
     layout: "editorial",
     eyebrow: "Serving Algonac",
-    metaTitle: "Junk Removal in Algonac, MI | Junk Command",
+    metaTitle: "Junk Removal Algonac, MI | St. Clair River | Junk Command",
     metaDescription:
-      "Junk removal in Algonac, St. Clair County, on the lower St. Clair River. Furniture, appliances, garage and property cleanouts, and hot tub removal. Free photo estimate.",
-    h1: "Junk Removal in Algonac, MI",
+      "Junk removal in Algonac on the lower St. Clair River. Canal homes, furniture, appliances, and cottage cleanouts. Free photo estimate. Call 810-242-0429.",
+    h1: "Junk Removal in Algonac on the St. Clair River",
+    introHeading: "Lower river town on M-29",
     heroIntro:
       "Junk Command provides junk removal in Algonac, a St. Clair County river town south of Marine City. Send photos of the furniture, appliances, garage or cottage items, or hot tub you need hauled. You approve the price before we load.",
     localIntro: [
@@ -661,7 +679,22 @@ export const BLUE_WATER_LOCATIONS: LocationPage[] = [
     midCtaTitle: "Need Junk Gone in Algonac?",
     midCtaDescription:
       "Send photos of the items and the path out. Junk Command will quote an Algonac pickup before we load.",
-    nearbySlugs: ["marine-city", "st-clair", "marysville", "port-huron"],
+    nearbySlugs: [
+      "marine-city",
+      "st-clair",
+      "new-baltimore",
+      "chesterfield",
+      "port-huron",
+    ],
+    extraSections: [
+      {
+        heading: "Canal lots, decks, and a truck that has to park",
+        body: [
+          "Algonac canal and riverfront homes often mean a deck, a narrow drive, and a long carry to M-29. Those details belong in the photos. We serve Algonac as a lower-river stop south of Marine City, not as a local shop.",
+          "Seasonal places and year-round houses use the same quote: volume plus access. We do not promise same-day service. You approve the price before we load.",
+        ],
+      },
+    ],
     faqs: [
       {
         question: "Do you serve canal and riverfront homes in Algonac?",
@@ -697,10 +730,12 @@ export const BLUE_WATER_LOCATIONS: LocationPage[] = [
     regionId: "blue-water",
     layout: "split",
     eyebrow: "Serving New Baltimore",
-    metaTitle: "Junk Removal in New Baltimore, MI | Junk Command",
+    metaTitle:
+      "Junk Removal New Baltimore, MI | Free Photo Quote | Junk Command",
     metaDescription:
-      "Junk removal in New Baltimore, Macomb County, on Anchor Bay. Furniture, appliances, garage and property cleanouts, and hot tub removal. Send photos for a free estimate.",
-    h1: "Junk Removal in New Baltimore, MI",
+      "Junk removal in New Baltimore and Anchor Bay, Macomb County. Furniture, appliances, garage and estate cleanouts. Text photos for a price you approve before we load. 810-242-0429.",
+    h1: "Junk Removal in New Baltimore, MI (Anchor Bay)",
+    introHeading: "Washington Street, 23 Mile, and Anchor Bay",
     heroIntro:
       "Junk Command provides junk removal in New Baltimore, a Macomb County city on Anchor Bay. Send photos of the furniture, appliances, garage items, or hot tub you need hauled. You approve the price before we load.",
     localIntro: [
@@ -737,12 +772,20 @@ export const BLUE_WATER_LOCATIONS: LocationPage[] = [
     midCtaDescription:
       "Send photos of the items and the path out. Junk Command will quote a New Baltimore pickup before we load.",
     nearbySlugs: [
+      "chesterfield",
       "algonac",
-      "marine-city",
       "richmond",
-      "st-clair",
-      "marysville",
-      "port-huron",
+      "lenox-township",
+      "marine-city",
+    ],
+    extraSections: [
+      {
+        heading: "Downtown waterfront vs inland toward 23 Mile",
+        body: [
+          "Downtown New Baltimore along Washington Street and the waterfront streets toward Walter and Mary Burke Park have tight parking and longer carries from the water. Inland neighborhoods toward 23 Mile and I-94 look more like ordinary suburban Macomb. Tell us which when you send photos.",
+          "We schedule New Baltimore with Chesterfield as an Anchor Bay / northeastern Macomb route from Port Huron. We do not promise same-day service. You approve the price before we load.",
+        ],
+      },
     ],
     faqs: [
       {
@@ -783,60 +826,95 @@ export const BLUE_WATER_LOCATIONS: LocationPage[] = [
     county: "Macomb County",
     regionId: "blue-water",
     layout: "gallery",
-    eyebrow: "Serving Chesterfield",
-    metaTitle: "Junk Removal Chesterfield MI | Junk Command",
+    eyebrow: "Chesterfield Township · Anchor Bay",
+    metaTitle:
+      "Junk Removal Chesterfield, MI | Free Photo Quote | Junk Command",
     metaDescription:
-      "Need junk removal in Chesterfield, Michigan? Junk Command hauls furniture, appliances, and garage clutter from subdivisions and Anchor Bay homes. Get a free estimate.",
-    h1: "Junk Removal in Chesterfield, MI",
+      "Junk removal in Chesterfield Township, Macomb County. Furniture, appliances, garage and estate cleanouts. Text photos for a price you approve first. 810-242-0429.",
+    h1: "Junk Removal in Chesterfield Township, MI",
     heroIntro:
-      "Chesterfield residents call Junk Command for clean, professional hauling from subdivisions, condos, lake-area homes, and garages along 23 Mile, Gratiot, and Jefferson. Get a free estimate without leaving this page.",
+      "Junk Command provides junk removal in Chesterfield Charter Township, Macomb County — subdivisions, condos, and Anchor Bay shoreline homes. Send photos. You approve the price before we load.",
+    introHeading: "23 Mile, Gratiot, and the Anchor Bay shore",
     localIntro: [
-      "Chesterfield Township is busy residential Macomb County — subdivisions, condos, commercial stretches on Gratiot, I-94 access, and lake-area streets toward Anchor Bay. Garages fill with seasonal storage, and HOA neighborhoods have little patience for a junk pile sitting at the curb.",
-      "We serve Chesterfield with New Baltimore, Anchorville, and Richmond on the same northeastern Macomb route. Condo furniture after a move, appliances left when a delivery crew will not haul the old one, estate contents, and patio sets are typical.",
-      "If association rules matter on your street, say so when you send photos. We stage neatly and work [furniture removal](/furniture-removal) and [appliance removal](/appliance-removal) as one load when we can. Nearby [New Baltimore](/service-areas/new-baltimore) and [Richmond](/service-areas/richmond) are on the same map.",
+      "Chesterfield Charter Township is in eastern Macomb County. ZIP codes are 48047 and 48051. The township’s official site describes a waterfront community along Anchor Bay and Lake St. Clair, with retail concentrated around 23 Mile Road and Gratiot, and more options along Hall Road at I-94. Fire Station 3 is at 33991 23 Mile Road (48047); Fire Station 1 is at 26001 22 Mile Road (48051). Municipal offices are at 47275 Sugarbush Road (chesterfieldtwp.org).",
+      "Anchor Bay shapes the southeastern part of the township — docks, marine businesses, and shoreline streets off Jefferson Avenue. Inland, 23 Mile Road (M-29 on the state trunk) and Gratiot are the corridors people use to describe a subdivision. Chesterfield is bordered north by Lenox Township and [New Haven](/service-areas/new-haven), east by Ira Township in St. Clair County and [New Baltimore](/service-areas/new-baltimore), south by Harrison Township, and west by Macomb Township.",
+      "Junk Command is based in Port Huron. Chesterfield is a scheduled northeastern Macomb stop with New Baltimore and Richmond — not a local shop on Gratiot. There is no Chesterfield office. We do not promise same-day service. Next available window on that route is the honest answer.",
+      "Typical jobs: waterfront patio sets and garage tear-outs after a remodel, HOA-street furniture after a move, a refrigerator a delivery crew will not take, and estate contents. [Furniture removal](/furniture-removal) and [appliance removal](/appliance-removal) share a visit. Larger jobs are a [garage cleanout](/garage-cleanout), [property cleanout](/property-cleanout), or [estate cleanout](/estate-cleanout). A spa is [hot tub removal](/hot-tub-removal).",
+      "Pricing is the published model: curbside from $99, full-service from $129, larger loads by volume, approved before we load. Nearby pages include [New Baltimore](/service-areas/new-baltimore), [Lenox & Ray Township](/service-areas/lenox-township), [Richmond](/service-areas/richmond), and [New Haven](/service-areas/new-haven).",
     ],
-    featuredServiceSlugs: [...SERVICE_PRESETS.urban],
+    localContextHeading: "Township, shoreline, and the 23 Mile corridor",
+    localContext: {
+      municipality:
+        "Chesterfield Charter Township, Macomb County. ZIPs 48047 and 48051. Offices at 47275 Sugarbush Road (chesterfieldtwp.org).",
+      neighborhoods:
+        "Anchor Bay shoreline streets off Jefferson Avenue; subdivision and condo streets inland toward 23 Mile Road and Gratiot; commercial stretches at 23 Mile & Gratiot and Hall Road at I-94.",
+      landmarks:
+        "Anchor Bay / Lake St. Clair shoreline; 23 Mile Road (M-29); Gratiot Avenue; Brandenburg Park at 50050 Jefferson Avenue; Webber Paddle Park on Jefferson. Harrison Township is south of the township — it does not have its own Junk Command page yet.",
+      disposal:
+        "Chesterfield Township contracts residential trash, recycling, yard waste, and bulk pickup with Priority Waste ([Garbage Collection](https://www.chesterfieldtwp.org/427/Garbage-Collection)). Priority’s resident guide allows up to five bulk items on the regular service day when they are at the curb (furniture, many appliances; Freon units need special handling). Construction debris, full basement or garage cleanouts, and items still inside the house are why people call a junk hauler. Confirm current rules with the township or Priority Waste. Junk Command is not the municipal hauler.",
+    },
+    featuredServiceSlugs: [
+      "furniture-removal",
+      "appliance-removal",
+      "garage-cleanout",
+      "estate-cleanout",
+      "hot-tub-removal",
+      "property-cleanout",
+    ],
+    servicesHeading: "Shoreline, subdivision, and garage hauling",
     servicesIntro:
-      "Chesterfield jobs often include sofas, sectionals, refrigerators, garage overflow, and [basement cleanouts](/basement-cleanout). Larger [estate cleanouts](/estate-cleanout) and [foreclosure cleanouts](/foreclosure-cleanout) come up when a property needs to be emptied on a deadline.",
-    cleanoutHeading: "More Than Just Junk Pickup",
-    cleanoutBody: [
-      "Subdivision and condo cleanouts in Chesterfield are frequently tied to a move, a tenant change, or a sale. Junk Command can clear furniture, appliances, boxed contents, and garage storage so the property is actually usable — or showable — the same day.",
-      "We also help with inherited homes, eviction leftovers where applicable, storage-unit overflow, and whole-property jobs. Property managers can send photos and access notes; we will tell you if it is a quick haul or a full turnover.",
+      "Chesterfield pickups are quoted for [furniture removal](/furniture-removal), [appliance removal](/appliance-removal), [garage cleanouts](/garage-cleanout), [property cleanouts](/property-cleanout), and [hot tub removal](/hot-tub-removal).",
+    extraSections: [
+      {
+        heading: "When township bulk pickup is not enough",
+        body: [
+          "If a sofa is already at the curb and it fits the township bulk program, that program may be the cheaper path — check the current Priority Waste rules. Call Junk Command when the pile is still in the garage, bigger than a handful of bulk items, includes a hot tub, or you need a confirmed photo quote and a scheduled crew instead of waiting on a cart day.",
+          "Waterfront lots add soft yards, deck steps, and narrow Jefferson parking. HOA streets add loading rules. Send those details with the photos so the quote matches the carry.",
+        ],
+      },
     ],
-    midCtaTitle: "Got Junk in Chesterfield?",
+    cleanoutHeading: "Garage, waterfront, and whole-house cleanouts",
+    cleanoutBody: [
+      "If a house, condo, or garage needs more than a few bulky items removed, send photos of each area and the path to the truck. We quote by volume and access, and you approve the price before we load.",
+      "We haul what you want gone and leave the space broom-clean. We do not do repairs or deep cleaning.",
+    ],
+    midCtaTitle: "Need Junk Gone in Chesterfield?",
     midCtaDescription:
-      "Condo furniture, a packed garage, or a whole-house cleanout — send photos and Junk Command will quote a Chesterfield pickup.",
+      "Send photos of the items and the path out. Junk Command will quote a Chesterfield Township pickup before we load.",
     nearbySlugs: [
       "new-baltimore",
       "richmond",
-      "anchorville",
       "lenox-township",
+      "new-haven",
+      "clinton-township",
     ],
+    nearbyHeading: "Anchor Bay and county-line neighbors",
+    mapHeading: "Chesterfield Township on the map",
     faqs: [
       {
-        question: "Do you follow HOA and condo loading rules?",
+        question: "Do you serve Chesterfield Township or only New Baltimore?",
         answer:
-          "Yes. Share any association rules, gate codes, or loading-zone limits with your photos so we can plan a clean stop.",
+          "Both. Chesterfield Charter Township and the City of New Baltimore are separate municipalities. Use this page for a Chesterfield address.",
+      },
+      {
+        question: "Is this the township trash service?",
+        answer:
+          "No. Chesterfield Township’s contracted hauler is Priority Waste. Junk Command is a junk removal company based in Port Huron. We haul furniture, appliances, garage and estate cleanouts, and piles that will not fit a regular bulk set-out.",
       },
       {
         question: "How much does junk removal cost in Chesterfield?",
         answer:
-          "Quotes are based on truck volume and access. A single sofa prices differently than a garage or whole-home cleanout.",
+          "Volume and access set the price. Curbside Command starts at $99. Full-service Command starts at $129. You approve the price before we load.",
       },
       {
-        question: "Can you remove a refrigerator and living-room furniture together?",
+        question: "Do you follow HOA and condo loading rules?",
         answer:
-          "Yes. Combining appliances and furniture is common and usually more efficient.",
-      },
-      {
-        question: "Do you clean out entire houses?",
-        answer:
-          "Yes. Estate, move-out, and foreclosure cleanouts are part of our Chesterfield work. We confirm the scope from photos before we schedule the crew size.",
+          "Share association rules, gate codes, or loading-zone limits with your photos so we can plan a clean stop.",
       },
       {
         question: "How do I get a quote?",
         answer:
-          "Open the free estimate form on this page or text photos to 810-242-0429.",
+          "Use the free estimate form on this page or text photos to 810-242-0429.",
       },
     ],
     images: buildLocationImages(

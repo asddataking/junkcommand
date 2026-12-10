@@ -57,7 +57,7 @@ export const PRICING_ITEMS: PricingItem[] = [
     name: "Stove",
     startingPrice: 129,
     image: "/images/pricing/refrigerator.webp",
-    alt: "Stove ready for appliance removal pickup",
+    alt: "Kitchen appliance ready for junk removal pickup",
     href: "/appliance-removal",
   },
   {
@@ -81,7 +81,7 @@ export const PRICING_ITEMS: PricingItem[] = [
     name: "BBQ Grill",
     startingPrice: 129,
     image: "/images/pricing/hot-tub.webp",
-    alt: "BBQ grill ready for junk removal haul-away",
+    alt: "Hot tub staged for junk removal haul-away",
   },
   {
     id: "treadmill",
