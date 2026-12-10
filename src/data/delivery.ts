@@ -152,7 +152,7 @@ export const GARAGE_SALE_TRAIL: DeliveryPage = {
     {
       title: "Get a fast delivery quote",
       description:
-        "We confirm pricing and timing — we'll get you on the schedule quickly when our route allows, often within a few days.",
+        "We confirm pricing and timing. We aim to offer same-day or next-day service whenever our schedule allows. Appointments are booked on a first-come, first-served basis.",
     },
     {
       title: "We pick up & bring it home",
@@ -164,7 +164,7 @@ export const GARAGE_SALE_TRAIL: DeliveryPage = {
     {
       title: "Fast Garage Sale Delivery",
       description:
-        "Found the perfect piece mid-trail? Call or text for fast garage sale delivery across Port Huron, Fort Gratiot, Marysville, and nearby Thumb towns. We'll get you on the schedule quickly — often within a few days. We specialize in large item delivery when you bought furniture but have no truck.",
+        "Found the perfect piece mid-trail? Call or text for fast garage sale delivery across Port Huron, Fort Gratiot, Marysville, and nearby Thumb towns. We aim to offer same-day or next-day service whenever our schedule allows. Appointments are booked on a first-come, first-served basis. We specialize in large item delivery when you bought furniture but have no truck.",
     },
     {
       title: "Furniture Pickup",
@@ -206,7 +206,7 @@ export const GARAGE_SALE_TRAIL: DeliveryPage = {
     {
       question: "How quickly can you deliver a garage sale find?",
       answer:
-        "We'll get you on the schedule quickly — often within a few days — when photos and addresses come in early. Large item delivery is popular during Yard Sale Trail weekend — text 810-242-0429 as soon as you buy.",
+        "We aim to offer same-day or next-day service whenever our schedule allows. Appointments are booked on a first-come, first-served basis. Large item delivery is popular during Yard Sale Trail weekend — text 810-242-0429 as soon as you buy.",
     },
     {
       question: "What if I bought furniture but have no truck?",

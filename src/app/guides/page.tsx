@@ -13,7 +13,7 @@ import { MediaImage } from "@/components/ui/MediaImage";
 export const metadata: Metadata = buildPageMetadata({
   title: "Junk Removal Guides | Port Huron Tips | Junk Command",
   description:
-    "Practical junk removal guides from Junk Command in Port Huron — pricing, fast scheduling, furniture and appliance haul-away, cleanouts, and Blue Water Area service.",
+    "Practical junk removal guides from Junk Command in Port Huron — pricing, same-day or next-day scheduling when the calendar allows, furniture and appliance haul-away, cleanouts, and Blue Water Area service.",
   path: "/guides",
 });
 

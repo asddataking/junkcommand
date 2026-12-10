@@ -195,7 +195,7 @@ export default function CommercialJunkRemovalPage() {
 
       <CtaBanner
         title="NEED A JOB SITE CLEARED?"
-        description="Send photos, the address, and your deadline. We will confirm price and the soonest window."
+        description="Send photos, the address, and your deadline. We aim to offer same-day or next-day service whenever our schedule allows. Appointments are booked on a first-come, first-served basis."
       />
     </SiteShell>
   );

@@ -12,7 +12,7 @@ function migratedFaqs(name: string): LocationPage["faqs"] {
     },
     {
       question: `How soon can you schedule junk removal in ${name}?`,
-      answer: `${name} is part of our regular service area. We'll get you on the schedule quickly — often within a few days. Send photos and your timeline so we can confirm the soonest window.`,
+      answer: `${name} is part of our regular service area. We aim to offer same-day or next-day service whenever our schedule allows. Appointments are booked on a first-come, first-served basis. Send photos and your timeline.`,
     },
     {
       question: "Do I have to move everything to the curb?",
@@ -151,7 +151,7 @@ export const ALSO_SERVED_LOCATIONS: LocationPage[] = [
         heading: "Huron Avenue, the harbor, and seasonal houses",
         body: [
           "Lexington’s harbor, downtown Huron Avenue, and inland roads off M-25 are different truck problems. Seasonal cottages often mix porch furniture, a garage, and a shed. Send photos of each area and the parking.",
-          "We come north from Port Huron on the lakeshore route. Port Sanilac is the next village up M-25. We'll confirm the soonest window from your photos — often within a few days.",
+          "We come north from Port Huron on the lakeshore route. Port Sanilac is the next village up M-25. We aim to offer same-day or next-day service whenever our schedule allows. Appointments are booked on a first-come, first-served basis.",
         ],
       },
     ],
@@ -312,7 +312,7 @@ export const ALSO_SERVED_LOCATIONS: LocationPage[] = [
     localIntro: [
       "Lenox Township is a civil township in northeastern Macomb County (lenox-mi.gov). Township offices are at 63775 Gratiot Avenue, Lenox, MI 48050. ZIP codes include 48048 and 48050. The city of [Richmond](/service-areas/richmond) borders the township to the northeast. The Village of [New Haven](/service-areas/new-haven) sits in the south of Lenox Township and is the largest incorporated place there. Lenox is bordered to the east by St. Clair Township in St. Clair County.",
       "Ray Township sits west of this corridor (raytwp.org; offices at 64255 Wolcott Road, Ray, MI 48096). Ray’s published boundaries are 32 Mile on the north, 26 Mile on the south, a line one mile east of North Avenue on the east, and a line one mile west of Romeo Plank on the west. North Avenue and Romeo Plank are the major north–south roads; 26, 29, and 32 Mile run east–west. Wolcott Mill Metropark is a real Ray Township landmark — about 2,600 acres, described by the township as roughly ten percent of its land. We do not work in the metropark; we use it to find your road.",
-      "This is a combined page because the jobs look alike: acreage, outbuildings, and village-edge houses rather than a dense suburban grid. Junk Command is based in Port Huron. We schedule Lenox and Ray with Richmond, New Haven, and [Chesterfield](/service-areas/chesterfield). There is no township storefront. We'll confirm the soonest window from your photos — often within a few days.",
+      "This is a combined page because the jobs look alike: acreage, outbuildings, and village-edge houses rather than a dense suburban grid. Junk Command is based in Port Huron. We schedule Lenox and Ray with Richmond, New Haven, and [Chesterfield](/service-areas/chesterfield). There is no township storefront. We aim to offer same-day or next-day service whenever our schedule allows. Appointments are booked on a first-come, first-served basis.",
       "Typical loads: furniture from an inherited house, appliances, a packed garage, a barn that became storage, and leftover remodel debris that is mixed and non-hazardous. [Furniture removal](/furniture-removal) and [appliance removal](/appliance-removal) share a visit. Larger jobs are a [garage cleanout](/garage-cleanout), [property cleanout](/property-cleanout), or [estate cleanout](/estate-cleanout).",
       "Pricing is the published model: curbside from $99, full-service from $129, larger loads by volume, approved before we load. Nearby pages include New Haven, Richmond, Chesterfield, New Baltimore, and Armada.",
     ],
@@ -463,7 +463,7 @@ export const COUNTY_LOCATIONS: LocationPage[] = [
     localIntro: [
       "Macomb County is large. We do not claim a storefront in Mount Clemens or a franchise lot on Hall Road. We are a service-area business based in Port Huron. The realistic path is the northern and eastern towns we already drive: Anchor Bay and 23 Mile toward [New Baltimore](/service-areas/new-baltimore) and [Chesterfield](/service-areas/chesterfield); M-19 toward [Richmond](/service-areas/richmond), [Memphis](/service-areas/memphis), and [New Haven](/service-areas/new-haven); M-53 toward [Romeo](/service-areas/romeo), [Armada](/service-areas/armada), [Utica](/service-areas/utica), and [Shelby Township](/service-areas/shelby-township); and [Clinton Township](/service-areas/clinton-township) on the Hall Road / Gratiot side of the map.",
       "Southern Macomb — Warren, Sterling Heights, Mount Clemens, and much of Shelby’s south-county neighbors — is farther, denser, and dominated by national brands. We may still quote those addresses from photos when the job and the calendar fit. They do not have dedicated pages yet. This hub is the honest place to start.",
-      "Drive time from Kimball / Smiths Creek is longer than a Port Huron neighborhood stop. Richmond and Memphis are the closer Macomb jobs. Clinton Township, Utica, and Shelby Township are western Macomb. We schedule them; we'll confirm the soonest window from your photos — often within a few days. You send photos, we confirm a window, you approve the price before we load.",
+      "Drive time from Kimball / Smiths Creek is longer than a Port Huron neighborhood stop. Richmond and Memphis are the closer Macomb jobs. Clinton Township, Utica, and Shelby Township are western Macomb. We schedule them. We aim to offer same-day or next-day service whenever our schedule allows. Appointments are booked on a first-come, first-served basis. You send photos, we confirm a window, you approve the price before we load.",
       "Services are the same as the rest of the site: [furniture removal](/furniture-removal), [appliance removal](/appliance-removal), [garage cleanouts](/garage-cleanout), [property cleanouts](/property-cleanout), [estate cleanouts](/estate-cleanout), and [hot tub removal](/hot-tub-removal). Curbside Command starts at $99 when qualifying items are already outside. Full-service Command starts at $129 when we carry items out. Larger loads are quoted by truck volume. Stairs, long carries, HOA rules, and extra buildings change the number.",
       "Photo estimates work the same way in every town: text 810-242-0429 or use the free estimate form. Include the city or township name. Macomb mail sometimes says one place and the tax bill says another.",
     ],
@@ -530,7 +530,7 @@ export const COUNTY_LOCATIONS: LocationPage[] = [
       {
         question: "How far will you come from Port Huron?",
         answer:
-          "Northern and eastern Macomb (Richmond, Memphis, New Haven, Armada, Chesterfield, New Baltimore, Romeo) are regular scheduled stops. Utica, Shelby Township, and Clinton Township are farther west and scheduled when the calendar fits. We confirm the window from photos — we'll confirm the soonest window from your photos — often within a few days.",
+          "Northern and eastern Macomb (Richmond, Memphis, New Haven, Armada, Chesterfield, New Baltimore, Romeo) are regular scheduled stops. Utica, Shelby Township, and Clinton Township are farther west and scheduled when the calendar fits. We aim to offer same-day or next-day service whenever our schedule allows. Appointments are booked on a first-come, first-served basis.",
       },
       {
         question: "How much does junk removal cost in Macomb County?",

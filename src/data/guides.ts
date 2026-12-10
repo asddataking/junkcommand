@@ -27,18 +27,18 @@ export type Guide = {
 export const GUIDES: Guide[] = [
   {
     slug: "same-day-junk-removal-port-huron",
-    title: "How Fast Can Junk Command Schedule a Pickup in Port Huron?",
-    metaTitle: "Fast Junk Removal Scheduling Port Huron MI | Junk Command",
+    title: "Same-Day Junk Removal in Port Huron: What to Expect",
+    metaTitle: "Same-Day Junk Removal Port Huron MI | Junk Command",
     metaDescription:
-      "Learn how Junk Command schedules junk removal in Port Huron, when to call, what affects availability, and how to get on the calendar quickly.",
+      "We aim to offer same-day or next-day service whenever our schedule allows. Appointments are booked on a first-come, first-served basis.",
     excerpt:
-      "We'll get you on the schedule quickly — often within a few days — when the load size, weather, and disposal timing line up. Here is how to plan a fast pickup.",
+      "We aim to offer same-day or next-day service whenever our schedule allows. Appointments are booked on a first-come, first-served basis. Here is how to plan a pickup.",
     intro: [
       "When junk is in the way, it rarely feels like a next-week problem. Maybe the closing date moved up, the new furniture arrives tomorrow, a landlord walkthrough is coming, or a garage project suddenly created a pile that blocks the car. In Port Huron and the surrounding Blue Water Area, Junk Command gets a lot of calls that start with the same question: how soon can you come?",
-      "The honest answer is that we schedule as soon as the route, load size, access, and disposal hours allow — often within a few days. Timing is never guaranteed until we lock in a window. Junk Command is a veteran-owned local hauler, not a call center routing work from another state, so scheduling is practical and direct. If you are in or near Port Huron, start with a call or text to 810-242-0429, share a few photos, and we will tell you what is realistic before you plan around it.",
+      "We aim to offer same-day or next-day service whenever our schedule allows. Appointments are booked on a first-come, first-served basis. Junk Command is a veteran-owned local hauler, not a call center routing work from another state, so scheduling is practical and direct. If you are in or near Port Huron, start with a call or text to 810-242-0429, share a few photos, and we will tell you what is realistic before you plan around it.",
     ],
     quickAnswer:
-      "We'll get you on the schedule quickly — often within a few days — for Port Huron, Fort Gratiot, Marysville, and nearby Blue Water Area communities when the load can be handled before disposal facilities close. Call or text 810-242-0429 with your address, photos, and any deadline. For planned cleanouts, booking through /book-online gives more control over the arrival window. Timing is never guaranteed until we confirm it.",
+      "We aim to offer same-day or next-day service whenever our schedule allows. Appointments are booked on a first-come, first-served basis. Call or text 810-242-0429 with your address, photos, and any deadline. For planned cleanouts, booking through /book-online gives more control over the arrival window.",
     image: "/images/services/garage-cleanout.webp",
     imageAlt:
       "Junk Command truck ready for scheduled junk removal in Port Huron Michigan",
@@ -50,7 +50,7 @@ export const GUIDES: Guide[] = [
     sections: [
       {
         id: "detailed-explanation",
-        heading: "Detailed explanation: how fast scheduling works",
+        heading: "Detailed explanation: same-day and next-day scheduling",
         paragraphs: [
           "Fast scheduling starts with clear information. A crew can move quickly when we know where the job is, what needs to go, whether the items are inside or outside, and whether there are stairs, elevators, narrow driveways, or parking limits. Photos are especially helpful because they let us estimate truck space and labor before arrival. A single couch at the curb is very different from a basement full of boxes, even if both jobs sound simple over the phone.",
           "Port Huron scheduling also depends on geography. If a truck is already working near the south side, downtown, Fort Gratiot, Marysville, or along the river, a nearby stop may fit naturally into the route. If the crew is finishing a large estate cleanout in another part of St. Clair County, we may offer a later window, the next morning, or a different crew day. The goal is to give a real answer, not a vague promise that leaves you waiting.",
@@ -69,7 +69,7 @@ export const GUIDES: Guide[] = [
       },
       {
         id: "tips",
-        heading: "Tips to get on the schedule quickly",
+        heading: "Tips to get on the calendar",
         paragraphs: [
           "Call early when you can. Morning requests give us more room to adjust routes, especially during busy moving seasons, spring cleanups, and weekends around holidays. If you already know the items are ready, say so. A ready-to-load pile on the driveway can sometimes be squeezed into a route more easily than a job that requires sorting, decision-making, and multiple walkthroughs.",
           "Be specific about the deadline. If you need the junk gone before a real estate photographer arrives, before a city inspection, before a tenant turns in keys, or before family comes to help with an estate, tell us the real time you are working against. That helps us decide whether a soon window is responsible or whether a later appointment would be more dependable.",
@@ -90,7 +90,7 @@ export const GUIDES: Guide[] = [
       {
         question: "What is the fastest way to request junk removal?",
         answer:
-          "Call or text 810-242-0429 with your address, photos, and deadline. Photos help us confirm truck space and quote the job faster than a long description alone. We'll get you on the schedule quickly — often within a few days.",
+          "Call or text 810-242-0429 with your address, photos, and deadline. Photos help us confirm truck space and quote the job faster than a long description alone. We aim to offer same-day or next-day service whenever our schedule allows. Appointments are booked on a first-come, first-served basis.",
       },
       {
         question: "Can you remove junk while I am not home?",
@@ -351,7 +351,7 @@ export const GUIDES: Guide[] = [
         paragraphs: [
           "Professional removal is worth it when the job would take multiple personal trips, require a rental truck, risk injury, or consume a day you do not have. The quote includes more than the final dump fee. It includes labor, loading skill, route planning, disposal knowledge, fuel, insurance, and the responsibility of getting the material off your property.",
           "It is also worth it when you are comparing the true cost of doing it yourself. A rental trailer, fuel, dump fees, protective gear, vehicle wear, and a few hours of help can add up quickly. If the load includes heavy appliances, upstairs furniture, or dense debris, the physical risk adds another cost that does not show on a receipt. Hiring a crew keeps the project contained.",
-          "The best value often comes from calling before the pile becomes an emergency. When you can plan the pickup, combine items, and provide photos, the schedule and pricing are easier. We'll get you on the schedule quickly — often within a few days — and planned work through /book-online gives more flexibility to match your move, renovation, or cleanup.",
+          "The best value often comes from calling before the pile becomes an emergency. When you can plan the pickup, combine items, and provide photos, the schedule and pricing are easier. We aim to offer same-day or next-day service whenever our schedule allows. Appointments are booked on a first-come, first-served basis. Planned work through /book-online gives more flexibility to match your move, renovation, or cleanup.",
         ],
       },
     ],
@@ -431,7 +431,7 @@ export const GUIDES: Guide[] = [
         heading: "Tips for scheduling service in your community",
         paragraphs: [
           "Share your city, nearest major road, and photos when you reach out. In rural or lake-adjacent areas, include gate codes, driveway notes, seasonal access issues, or parking limitations. If GPS commonly sends drivers to the wrong entrance, say so. A few details can prevent wasted time and keep the pickup on schedule.",
-          "If your timeline is flexible, ask whether there is a route day that works best. Grouping jobs by area keeps pricing fair and reduces drive time. This is especially helpful for smaller loads outside the center of Port Huron. If you need a soon window, say that too, but understand that availability will depend on where trucks already are. We'll get you on the schedule quickly — often within a few days.",
+          "If your timeline is flexible, ask whether there is a route day that works best. Grouping jobs by area keeps pricing fair and reduces drive time. This is especially helpful for smaller loads outside the center of Port Huron. If you need a soon window, say that too, but understand that availability will depend on where trucks already are. We aim to offer same-day or next-day service whenever our schedule allows. Appointments are booked on a first-come, first-served basis.",
           "For properties with multiple decision-makers, such as estates, inherited homes, or family cottages, confirm the removal list before the appointment. A crew can travel to your area and remove items quickly, but only if everyone agrees on what goes. Use labels, separate rooms, or a written list if you cannot be there in person.",
           "If you are booking for someone else, share the on-site contact's name and phone number. Many service-area delays happen because a gate is locked, a tenant is not home, or the person who approved the quote is not the person with access. A direct contact keeps the crew from losing the appointment window to avoidable confusion.",
           "For multi-property projects, such as a storage unit plus a house or a garage plus a cottage, mention every stop before we quote. Multiple nearby stops may fit into one planned route, but the crew needs to know the addresses, access rules, and item lists so the day is scheduled honestly.",
@@ -466,7 +466,7 @@ export const GUIDES: Guide[] = [
       {
         question: "Does service area affect how soon you can schedule?",
         answer:
-          "Yes. The soonest window is easiest when your address fits a route already scheduled. Calling early improves your chances. We'll get you on the schedule quickly — often within a few days.",
+          "We aim to offer same-day or next-day service whenever our schedule allows. Appointments are booked on a first-come, first-served basis. Calling early improves your chances when your address fits a route already scheduled.",
       },
     ],
     relatedSlugs: [

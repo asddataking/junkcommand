@@ -11,14 +11,14 @@ export const SERVICE_LONGFORM: Record<string, string[]> = {
     "We haul sofas, sectionals, recliners, mattresses, box springs, bed frames, dressers, dining sets, desks, bookshelves, and broken pieces that will not sell. If the item is in usable shape, we route it toward donation when a local partner can take it. If it is water-damaged, torn, or past saving, it leaves with the rest of the load. You do not need to disassemble everything first. Tell us about stairs, tight halls, and whether the piece is on a second floor when you send photos so we can plan the crew.",
     "Pricing is not a mystery hourly clock. Curbside Command starts at $99 when qualifying furniture is already outside and ready to load. Full-service Command starts at $129 when we come inside, protect the path, and carry the piece out. Larger living-room sets and whole-house furniture piles are priced by how much space they take in the truck. Photos almost always produce a confirmed range before we roll. You approve the number before anything goes on the trailer.",
     "Families call us after a move, a rental turnover, or an inheritance when the keepers are already claimed and the rest is still blocking a room. Realtors and landlords in St. Clair County use the same visit to clear staging space. If the job is more than a few bulky pieces, it may belong with an estate cleanout or a garage cleanout in the same visit. We would rather combine the haul than send you two invoices for one driveway.",
-    "Text photos to 810-242-0429 or open the free estimate form on this page. Point at the sofa. We will take it from the room it sits in and confirm the soonest window on a Port Huron or Blue Water route.",
+    "Text photos to 810-242-0429 or open the free estimate form on this page. Point at the sofa. We will take it from the room it sits in. We aim to offer same-day or next-day service whenever our schedule allows. Appointments are booked on a first-come, first-served basis.",
   ],
   "appliance-removal": [
     "Appliance removal around Port Huron is a heavy, awkward job in houses that were not designed for a refrigerator to leave the way it came in. Basement laundry rooms, galley kitchens, and older side entries are common from the Black River canal area out through Fort Gratiot and Kimball Township. Junk Command disconnects guidance, carries the unit, and hauls it so you are not recruiting neighbors to walk a dead washer down a flight of stairs.",
     "We take refrigerators, freezers, washers, dryers, stoves, ovens, ranges, dishwashers, microwaves, range hoods, drained water heaters, window air conditioners, and similar household appliances. Empty and defrost fridges when you can — they move safer and faster. Unplug electric units and shut off water or gas when it is safe. If you are not sure about a hookup, say so when you book and we will talk you through it before we arrive.",
     "A single appliance often lands at the full-service starting price of $129 when we come inside. Curbside pickup starts at $99 when the unit is already outside, emptied, and ready to load. Pairing a fridge with a washer, or bundling appliances with furniture, is usually cheaper than two separate visits because we price by volume of truck space. There is no invented per-item menu beyond those starting figures. Photos get you a confirmed quote.",
     "Delivery crews will drop a new range and leave the old one in the kitchen. Landlords turning a Marysville or Port Huron rental need the leftover fridge gone before the next showing. Lake-area homes in Fort Gratiot replace window units and spare freezers after a season. Those are the calls we already run. Scrap metal is recycled when the destination accepts it. We do not dump appliances on a back road or leave doors unsecured in a driveway.",
-    "If the appliance is in a basement, send a stair photo with the estimate request. Call or text 810-242-0429, or use the free estimate button on this page, and we will confirm the soonest window on a Blue Water route.",
+    "If the appliance is in a basement, send a stair photo with the estimate request. Call or text 810-242-0429, or use the free estimate button on this page. We aim to offer same-day or next-day service whenever our schedule allows. Appointments are booked on a first-come, first-served basis.",
   ],
   "hot-tub-removal": [
     "A dead hot tub is a common leftover in St. Clair County. [Port Huron](/service-areas/port-huron) backyards, [Marysville](/service-areas/marysville) patios, [Fort Gratiot](/service-areas/fort-gratiot) lakeshore decks, and [St. Clair](/service-areas/st-clair) river lots all collect a spa that stopped heating and will not fit through the gate in one piece. [Marine City](/service-areas/marine-city) cottages and [Smiths Creek](/service-areas/smiths-creek) acreage run into the same tub, with a longer or tighter carry to the truck. Junk Command cuts, sections, and hauls it so the pad or deck is usable again.",
@@ -37,7 +37,7 @@ export const SERVICE_LONGFORM: Record<string, string[]> = {
     "We take boxed clutter, old tools, workbenches, sports gear, tires within reason, broken mowers, furniture that migrated to the garage, and mixed household junk. Basement overflow that has been staged in the garage counts. You do not have to bag everything first. Mark what stays or walk us through the stall before we load. If the garage is only the front door to a larger house cleanout, we will say so and point you toward an estate cleanout instead of pretending a single stall quote covers the whole property.",
     "Most garage jobs are priced by volume. The published starting points on this site are curbside from $99 and full-service from $129. A packed two-car garage is not a minimum pickup. Photos of the interior, the door opening, and anything blocking the truck get you a confirmed range. We quote before we start, and we do not leave you with a half-cleared floor because the pile was “more than expected” unless you approve extra truck space.",
     "Kimball Township and Smiths Creek properties often mix a garage with a barn or a shed. Marysville families want the stall empty before guests or a listing. Port Huron rentals turn over with bikes, leftover furniture, and bags that never made it to bulk pickup. Construction leftovers from a small remodel can ride along when they are mixed, non-hazardous, and already in the garage. Hazardous paint, fuels, and chemicals are a no — send a photo if you are unsure.",
-    "We'll get you on the schedule quickly — often within a few days — on our Blue Water routes. Use the free estimate button or text 810-242-0429. Point at the pile. We will take it.",
+    "We aim to offer same-day or next-day service whenever our schedule allows. Appointments are booked on a first-come, first-served basis. Use the free estimate button or text 810-242-0429. Point at the pile. We will take it.",
   ],
   "construction-debris-removal": [
     "Construction debris in St. Clair County does not wait for a dumpster company to drop a box that sits in the driveway for a week. Port Huron remodels, Fort Gratiot cottage work, Marysville kitchen tear-outs, and Kimball Township additions all produce drywall, lumber, flooring, cabinets, and fixture scrap that trades need gone so the next crew can work. Junk Command hauls that debris on a scheduled visit instead of leaving a container blocking the apron.",
@@ -67,26 +67,6 @@ export type ServiceDetailSection = {
 
 /** Extra H2 sections for service pages that need more than the intro. */
 export const SERVICE_DETAIL_SECTIONS: Record<string, ServiceDetailSection[]> = {
-  "furniture-removal": [
-    {
-      heading: "CURBSIDE PICKUP FROM $99",
-      id: "curbside-pickup",
-      paragraphs: [
-        "Curbside Command starts at $99 when qualifying furniture is already outside and ready to load. That is a junk-hauler pickup, not city trash service. A sofa, mattress, or small set at the curb on a Port Huron or Blue Water route is the usual fit. You still send photos and approve the price before we load.",
-        "If the furniture is still inside — upstairs, in a basement, or blocking a hallway — that is full-service Command, starting at $129. We carry it out. Large living-room sets and whole-house piles are quoted by truck volume. [Port Huron bulk trash](/service-areas/port-huron) is a different program run by the city; call us when the pile is bigger than one bulk item, still inside, or you need it gone on our schedule.",
-      ],
-    },
-  ],
-  "appliance-removal": [
-    {
-      heading: "CURBSIDE PICKUP FROM $99",
-      id: "curbside-pickup",
-      paragraphs: [
-        "Curbside Command starts at $99 when a qualifying appliance is already outside, emptied, and ready to load. Full-service starts at $129 when we come inside for a refrigerator, washer, dryer, or stove. Pairing appliances with furniture is usually one visit, priced by truck space — not a city garbage route.",
-        "We are not the municipal trash hauler. [Port Huron bulk pickup](/service-areas/port-huron) has its own one-item curbside rules. Call Junk Command when the appliance is still in the kitchen or basement, when you have more than one unit, or when you want a confirmed photo quote before the truck rolls.",
-      ],
-    },
-  ],
   "property-cleanout": [
     {
       heading: "RENTAL PROPERTY CLEANOUTS",
@@ -180,7 +160,7 @@ export const SERVICE_DETAIL_SECTIONS: Record<string, ServiceDetailSection[]> = {
     {
       heading: "TIMING IN PORT HURON AND ST. CLAIR COUNTY",
       paragraphs: [
-        "We'll get you on the schedule quickly — often within a few days — when the job fits a route already leaving Port Huron. Marysville and Fort Gratiot are minutes from that base. St. Clair and Marine City sit on the river route south. Smiths Creek and Kimball Township are the west-county run, about 15 to 20 minutes out in ordinary traffic. [Romeo](/service-areas/romeo), [Imlay City](/service-areas/imlay-city), and [Lapeer](/service-areas/lapeer) are stops we already make. A spa there uses the same photo quote.",
+        "We aim to offer same-day or next-day service whenever our schedule allows. Appointments are booked on a first-come, first-served basis. Marysville and Fort Gratiot are minutes from that base. St. Clair and Marine City sit on the river route south. Smiths Creek and Kimball Township are the west-county run, about 15 to 20 minutes out in ordinary traffic. [Romeo](/service-areas/romeo), [Imlay City](/service-areas/imlay-city), and [Lapeer](/service-areas/lapeer) are stops we already make. A spa there uses the same photo quote.",
         "Winter ice and spring mud change footing on decks. We would rather move a window than load a shell on a slick lakeshore deck after a blow off Lake Huron. If you have a closing, a tenant date, or listing photos, say so when you send the address. Call or text 810-242-0429 or use the free estimate form on this page. Drain it if you can. We will take the rest.",
       ],
     },

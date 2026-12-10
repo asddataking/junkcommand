@@ -308,9 +308,7 @@ export default function AboutPage() {
             <p className="mt-4 text-muted">
               We do not take hazardous waste, fuels, wet paint, asbestos,
               propane tanks, or medical waste. If you are unsure, send a photo.
-              We'll get you on the schedule quickly — often within a few days — when the load fits a
-              route already running through Port Huron or the Blue Water towns
-              on this site.
+              We aim to offer same-day or next-day service whenever our schedule allows. Appointments are booked on a first-come, first-served basis.
             </p>
           </div>
         </div>

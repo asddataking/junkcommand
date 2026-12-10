@@ -59,7 +59,7 @@ export const I69_CORRIDOR_LOCATIONS: LocationPage[] = [
       {
         question: "How soon can you get to Capac?",
         answer:
-          "Capac is on our I-69 corridor route. We'll get you on the schedule quickly — often within a few days.",
+          "Capac is on our I-69 corridor route. We aim to offer same-day or next-day service whenever our schedule allows. Appointments are booked on a first-come, first-served basis.",
       },
     ],
     images: buildLocationImages("Capac", "the I-69 corridor", "rural"),
@@ -80,7 +80,7 @@ export const I69_CORRIDOR_LOCATIONS: LocationPage[] = [
       "Imlay City sits on I-69 and M-53 in Lapeer County — village lots, Main Street businesses, and acreage just outside town. Junk Command comes west from Port Huron to haul furniture, appliances, garage overflow, and whole-property cleanouts with a confirmed price before we load.",
     localIntro: [
       "Imlay City is a small Lapeer County city at the I-69 and M-53 crossroads, ZIP 48444. Downtown and neighborhood streets sit close together; a few minutes out, the lots open into farm roads toward Capac and Attica. The housing mix is village interiors, older stairs, rental turnovers, and properties where a garage and a shed both have a decade of overflow. That mix is why a one-line “junk pickup” description rarely matches the actual job.",
-      "The drive from our Port Huron base is about 35 to 45 minutes west on I-69 in ordinary traffic. We already run this corridor. It is farther than [Smiths Creek](/service-areas/smiths-creek) or [Kimball Township](/service-areas/kimball-township). Imlay City is a scheduled westbound stop. We'll confirm the soonest window from your photos — often within a few days. There is no Imlay City storefront. We are a service-area business based in Port Huron. The truck comes to you.",
+      "The drive from our Port Huron base is about 35 to 45 minutes west on I-69 in ordinary traffic. We already run this corridor. It is farther than [Smiths Creek](/service-areas/smiths-creek) or [Kimball Township](/service-areas/kimball-township). Imlay City is a scheduled westbound stop. We aim to offer same-day or next-day service whenever our schedule allows. Appointments are booked on a first-come, first-served basis. There is no Imlay City storefront. We are a service-area business based in Port Huron. The truck comes to you.",
       "Jobs here are [furniture removal](/furniture-removal) from living rooms and upstairs bedrooms, [appliance removal](/appliance-removal) after a delivery leaves the old fridge, [garage cleanouts](/garage-cleanout) before winter parking, and [estate cleanouts](/estate-cleanout) when a house has to be empty for a sale or a family settlement. Light [construction debris](/construction-debris-removal) from a kitchen or bath remodel can ride along when it is mixed, non-hazardous, and already piled. Storefront leftovers after a Main Street reset are the commercial cousin of the same load.",
       "We do not invent a local price list. Curbside Command starts at $99 when qualifying items are already outside. Full-service Command starts at $129 when we carry items out of the house, garage, or basement. Larger Imlay City piles — a packed two-car garage, a whole house, a storage unit plus the garage — are quoted by truck volume from photos. You approve the number before we load.",
       "M-53 south of town is the road people take toward Romeo; I-69 is the road we take from Port Huron. Village lots near downtown need alley or street parking notes. Properties a few minutes out toward Capac or Attica need driveway photos. We will not quote Imlay City as if it were a Port Huron neighborhood — the drive is real, and the window follows the westbound route.",
@@ -120,7 +120,7 @@ export const I69_CORRIDOR_LOCATIONS: LocationPage[] = [
       {
         question: "How far is Imlay City from Port Huron?",
         answer:
-          "About 35 to 45 minutes west on I-69 in ordinary traffic. We already run this corridor. We confirm the next available westbound window from your photos — we'll confirm the soonest window from your photos.",
+          "About 35 to 45 minutes west on I-69 in ordinary traffic. We already run this corridor. We aim to offer same-day or next-day service whenever our schedule allows. Appointments are booked on a first-come, first-served basis.",
       },
       {
         question: "How much does junk removal cost in Imlay City?",
@@ -145,7 +145,7 @@ export const I69_CORRIDOR_LOCATIONS: LocationPage[] = [
       {
         question: "How do I get an estimate?",
         answer:
-          "Use the free estimate form on this page or text photos to 810-242-0429. Include parking if downtown access is tight. Imlay City is a westbound I-69 stop from Port Huron, a scheduled westbound stop. We'll confirm the soonest window from your photos.",
+          "Use the free estimate form on this page or text photos to 810-242-0429. Include parking if downtown access is tight. Imlay City is a westbound I-69 stop from Port Huron, a scheduled westbound stop. We aim to offer same-day or next-day service whenever our schedule allows. Appointments are booked on a first-come, first-served basis.",
       },
       {
         question: "Does Imlay City pick up construction debris or a packed garage?",
@@ -213,7 +213,7 @@ export const I69_CORRIDOR_LOCATIONS: LocationPage[] = [
       {
         question: "How soon can you schedule Attica?",
         answer:
-          "Attica fits our I-69 corridor routing. We'll get you on the schedule quickly — often within a few days.",
+          "Attica fits our I-69 corridor routing. We aim to offer same-day or next-day service whenever our schedule allows. Appointments are booked on a first-come, first-served basis.",
       },
     ],
     images: buildLocationImages(
@@ -241,7 +241,7 @@ export const I69_CORRIDOR_LOCATIONS: LocationPage[] = [
       "The jobs are county-seat jobs. Landlords need leftover furniture and appliances out of a unit. Families settling an estate need rooms emptied on a timeline. Homeowners need a [garage cleanout](/garage-cleanout) so the car can park inside again. [Furniture removal](/furniture-removal) and [appliance removal](/appliance-removal) are the everyday bulky pieces. [Estate cleanouts](/estate-cleanout) cover the whole house. Light [construction debris](/construction-debris-removal) after a remodel can ride along when it is mixed and non-hazardous.",
       "Pricing is volume-based, same published floors as every other page: curbside from $99 when qualifying items are already outside, full-service from $129 when we carry items out. A storage unit, a single stove, and a whole house are different quotes. Photos get you a useful number. You approve it before we load. We will not invent a Lapeer-only rate that is not on the rest of the site.",
       "Downtown Lapeer and the blocks around the county courthouse are older mixed-use buildings: apartments over storefronts, tight stairs, and alley parking that does not love a long trailer. Neighborhoods off M-24 are more likely to be a ranch with an attached garage, a rental that needs to be empty between tenants, or a house where an estate left rooms of furniture that will not fit in a weekly cart. If you are in Lapeer Township or just off I-69 rather than downtown, say so when you send photos. The quote is volume plus access, not a Lapeer surcharge we made up.",
-      "Call or text 810-242-0429 or use the free estimate form. We'll get you on the schedule quickly — often within a few days. Next available westbound window is the honest answer. Indexed neighbors include [Imlay City](/service-areas/imlay-city), [Romeo](/service-areas/romeo) down M-53, and [Port Huron](/service-areas/port-huron) as home base.",
+      "Call or text 810-242-0429 or use the free estimate form. We aim to offer same-day or next-day service whenever our schedule allows. Appointments are booked on a first-come, first-served basis. Indexed neighbors include [Imlay City](/service-areas/imlay-city), [Romeo](/service-areas/romeo) down M-53, and [Port Huron](/service-areas/port-huron) as home base.",
     ],
     localContext: {
       municipality: "City of Lapeer, the county seat of Lapeer County, on M-24 and I-69.",
@@ -268,7 +268,7 @@ export const I69_CORRIDOR_LOCATIONS: LocationPage[] = [
       {
         question: "How far is Lapeer from Port Huron?",
         answer:
-          "About 45 to 55 minutes west on I-69 in ordinary traffic. We already run this corridor. We'll get you on the schedule quickly — often within a few days. We will be honest about the next westbound window.",
+          "About 45 to 55 minutes west on I-69 in ordinary traffic. We already run this corridor. We aim to offer same-day or next-day service whenever our schedule allows. Appointments are booked on a first-come, first-served basis.",
       },
       {
         question: "Do you have an office in Lapeer?",

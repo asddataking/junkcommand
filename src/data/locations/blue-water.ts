@@ -20,7 +20,7 @@ export const BLUE_WATER_LOCATIONS: LocationPage[] = [
       "Junk Command is based in Port Huron, so junk removal here is a neighborhood stop — not a long-distance appointment. We haul furniture, appliances, garage clutter, and whole-property cleanouts across the Blue Water Area.",
     localIntro: [
       "Port Huron is a working city with older housing, rentals around SC4, downtown storefronts, and lakefront blocks that turn over with the seasons. From Military Street and Pine Grove to Lakeside, Edison, and the Black River canal area, the jobs here are mixed: a basement full of boxes, a sofa that will not fit down a tight stair, a garage that has not been parked in for years, or a rental that needs to be empty before the next lease.",
-      "Because we are based here, we already plan around bridge traffic, winter sidewalks, alley parking, and the kind of older trim and narrow halls you find in many Port Huron homes. Next available window on a route already running through town is the honest schedule — we'll confirm the soonest window from your photos — often within a few days.",
+      "Because we are based here, we already plan around bridge traffic, winter sidewalks, alley parking, and the kind of older trim and narrow halls you find in many Port Huron homes. We aim to offer same-day or next-day service whenever our schedule allows. Appointments are booked on a first-come, first-served basis.",
       "If you are moving, listing a house, turning a rental, or just tired of staring at the pile, [furniture removal](/furniture-removal) and [appliance removal](/appliance-removal) are usually part of the same visit. Cleaning out an entire property? Our [estate cleanout](/estate-cleanout) crew can handle furniture, appliances, and miscellaneous household junk without turning it into a weekend project. A dead backyard spa is [hot tub removal](/hot-tub-removal), not a one-item week on the city bulk program.",
       "Pricing here is the same as the rest of the site: curbside starts at $99 when qualifying items are already outside, and full-service starts at $129 when we carry items out. Larger Port Huron piles are quoted by truck volume from photos. You approve the number before we load. We do not publish a street address because this is a service-area business — the crew comes to you.",
       "Call or text 810-242-0429 or use the free estimate form on this page. Nearby we also run [Fort Gratiot](/service-areas/fort-gratiot), [Marysville](/service-areas/marysville), [Kimball Township](/service-areas/kimball-township), [St. Clair](/service-areas/st-clair), and [Smiths Creek](/service-areas/smiths-creek).",
@@ -35,23 +35,6 @@ export const BLUE_WATER_LOCATIONS: LocationPage[] = [
       disposal:
         "The City of Port Huron’s residential refuse program includes limited bulky items with regular curbside collection — typically one bulk item per household per week, including furniture and many appliances, when the item is at the curb and follows city rules. Check the current City DPW refuse page for set-out rules; we do not publish pickup days here because they change. Construction debris, garage and estate cleanouts, items still inside the house, and piles larger than that one-item limit are when a junk hauler is the better fit. St. Clair County’s landfill is Smiths Creek Landfill on Smiths Creek Road.",
     },
-    extraSections: [
-      {
-        heading: "Bulk trash, large-item and curbside pickup in Port Huron",
-        body: [
-          "Searches for “Port Huron trash service,” “curbside pickup,” and “trash haulers Port Huron” often mean the city’s regular garbage route. Junk Command is not that hauler. We are a junk removal company. We do not empty weekly carts, recycle bins, or yard-waste totes on a municipal schedule.",
-          "The City of Port Huron’s residential refuse program includes limited bulky items with regular curbside collection — typically one bulk item per household per week, including furniture and many appliances, when the item is already at the curb and follows city rules. Check the current City DPW refuse page for set-out rules; we do not publish pickup days here because they change. Construction debris, garage and estate cleanouts, items still inside the house, and piles larger than that one-item limit are when a junk hauler is the better fit.",
-          "If you need a sofa, appliance, or mixed pile gone on our schedule — from the room it sits in, not only from the curb — send photos. We quote before we load. St. Clair County’s landfill for municipal solid waste is Smiths Creek Landfill on Smiths Creek Road; that is a disposal destination, not a pickup service we operate.",
-        ],
-      },
-      {
-        heading: "Curbside pickup from $99",
-        body: [
-          "Curbside Command starts at $99 when qualifying items are already outside and ready to load. That is still a Junk Command photo-quoted job, not city bulk pickup. Full-service Command starts at $129 when we carry items out of the house, basement, or garage. Larger Port Huron piles are quoted by truck volume.",
-          "Use curbside pricing when the furniture or appliance is already at the driveway or tree lawn and you want it gone this week instead of waiting on the one-item city rule. Use full-service when it is still inside. You approve the number before we load.",
-        ],
-      },
-    ],
     featuredServiceSlugs: [...SERVICE_PRESETS.urban],
     servicesIntro:
       "Most Port Huron calls mix household junk with bulky pieces that will not go in the weekly cart. We take sofas, mattresses, refrigerators, washers, boxed clutter, and garage overflow from the room where it sits. A [garage cleanout](/garage-cleanout) is often the fastest way to get a house back in usable shape before a move or remodel.",
@@ -77,9 +60,9 @@ export const BLUE_WATER_LOCATIONS: LocationPage[] = [
           "Pricing is based mainly on how much space the load takes in the truck, plus access and any special handling. Photos usually get you a confirmed range before we arrive. Call or text 810-242-0429.",
       },
       {
-        question: "How soon can you schedule junk removal in Port Huron?",
+        question: "Do you offer same-day junk removal in Port Huron?",
         answer:
-          "Port Huron is our home base, so openings appear here more often than in farther towns. Send photos and your timeline and we will confirm the soonest window. We'll confirm the soonest window from your photos — often within a few days.",
+          "Port Huron is our home base, so openings appear here more often than in farther towns. We aim to offer same-day or next-day service whenever our schedule allows. Appointments are booked on a first-come, first-served basis.",
       },
       {
         question: "Can you clean out a rental or inherited house?",
@@ -174,9 +157,9 @@ export const BLUE_WATER_LOCATIONS: LocationPage[] = [
           "Someone who can confirm what goes and what stays should be available, or you can leave clear instructions and photos. We walk the pile before loading.",
       },
       {
-        question: "How soon can you get to Fort Gratiot?",
+        question: "Do you offer same-day junk removal in Fort Gratiot?",
         answer:
-          "Fort Gratiot is minutes from our Port Huron base. We'll get you on the schedule quickly — often within a few days.",
+          "Fort Gratiot is minutes from our Port Huron base. We aim to offer same-day or next-day service whenever our schedule allows. Appointments are booked on a first-come, first-served basis.",
       },
       {
         question: "Does Fort Gratiot Township pick up bulk junk?",
@@ -208,7 +191,7 @@ export const BLUE_WATER_LOCATIONS: LocationPage[] = [
       "Because Marysville is minutes from our shop, we treat it as a local route, not a long haul. Finished floors, attached garages, and well-kept entries are common, so careful carrying matters as much as getting the truck loaded. We protect doorways, confirm keepers, and leave the driveway presentable.",
       "If you are clearing space before winter parking, summer guests, or a listing, [furniture removal](/furniture-removal) and a [garage cleanout](/garage-cleanout) are the two calls we hear most. We are also nearby when you need junk hauled in [Port Huron](/service-areas/port-huron) or [St. Clair](/service-areas/st-clair).",
       "Marysville pricing uses the same published floors: curbside from $99 and full-service from $129, then volume for larger piles. Photos of the furniture, appliances, or garage get you a confirmed range. You approve the price before we load. This is still a service-area pickup — we come to the house; there is no shop counter to visit.",
-      "We'll get you on the schedule quickly — often within a few days — when Marysville fits that day’s river route. Call or text 810-242-0429 or open the free estimate form. We also serve [Fort Gratiot](/service-areas/fort-gratiot), [Kimball Township](/service-areas/kimball-township), [Marine City](/service-areas/marine-city), and [Romeo](/service-areas/romeo).",
+      "We aim to offer same-day or next-day service whenever our schedule allows. Appointments are booked on a first-come, first-served basis. Call or text 810-242-0429 or open the free estimate form. We also serve [Fort Gratiot](/service-areas/fort-gratiot), [Kimball Township](/service-areas/kimball-township), [Marine City](/service-areas/marine-city), and [Romeo](/service-areas/romeo).",
     ],
     localContext: {
       municipality: "City of Marysville, St. Clair County, south of Port Huron on the St. Clair River.",
@@ -294,7 +277,7 @@ export const BLUE_WATER_LOCATIONS: LocationPage[] = [
       "The hard part of these jobs is rarely just weight. Gravel drives, uneven barn floors, low basement ceilings, and items stored far from the truck all change how we stage a crew. Photos of the buildings and the path out save time on estimate day.",
       "If the garage, barn, and house all have stuff that needs to leave, that is a [property cleanout](/estate-cleanout), not a single-item pickup. We also handle [construction debris](/construction-debris-removal) that built up around outbuildings. Nearby, we also serve [Port Huron](/service-areas/port-huron), [Fort Gratiot](/service-areas/fort-gratiot), and dedicated [Smiths Creek](/service-areas/smiths-creek) pickups on the same west-county roads.",
       "Rural Kimball quotes still start from the published floors: curbside from $99 and full-service from $129. Multi-building cleanouts are priced by volume and may take more than one load. Photos of the driveway, the buildings, and the pile get you a number before we roll west of Port Huron. You approve the price before we load.",
-      "We'll get you on the schedule quickly — often within a few days — on our everyday Blue Water routes. Call or text 810-242-0429 or use the free estimate form. We also serve [Marysville](/service-areas/marysville) and [St. Clair](/service-areas/st-clair).",
+      "We aim to offer same-day or next-day service whenever our schedule allows. Appointments are booked on a first-come, first-served basis. Call or text 810-242-0429 or use the free estimate form. We also serve [Marysville](/service-areas/marysville) and [St. Clair](/service-areas/st-clair).",
     ],
     localContext: {
       municipality:
@@ -328,7 +311,7 @@ export const BLUE_WATER_LOCATIONS: LocationPage[] = [
       {
         question: "Do you offer junk removal near Kimball MI?",
         answer:
-          "Yes. Kimball, Wadhams, and Smiths Creek (48074 / 48094) are everyday stops on our Port Huron routes. Call or text 810-242-0429 with photos and your address — we will confirm the soonest window.",
+          "Yes. Kimball, Wadhams, and Smiths Creek (48074 / 48094) are everyday stops on our Port Huron routes. Call or text 810-242-0429 with photos and your address — we will confirm the appointment.",
       },
       {
         question: "Do you clean out barns and pole buildings in Kimball?",
@@ -351,9 +334,9 @@ export const BLUE_WATER_LOCATIONS: LocationPage[] = [
           "You should set aside anything you want to keep. We can help identify junk versus keepers on site, but we do not provide full estate-sale packing services.",
       },
       {
-        question: "How soon can you schedule Kimball Township?",
+        question: "Do you offer same-day junk removal in Kimball Township?",
         answer:
-          "Kimball is on our everyday Blue Water routes. We'll get you on the schedule quickly — often within a few days.",
+          "Kimball is on our everyday Blue Water routes. We aim to offer same-day or next-day service whenever our schedule allows. Appointments are booked on a first-come, first-served basis.",
       },
       {
         question: "Does Kimball Township pick up bulk junk at the curb?",
@@ -387,7 +370,7 @@ export const BLUE_WATER_LOCATIONS: LocationPage[] = [
       "The work we do here is [garage cleanouts](/garage-cleanout), barn and shed contents, [estate cleanouts](/estate-cleanout) when a family is emptying an inherited property, [furniture removal](/furniture-removal), and [appliance removal](/appliance-removal) — often all on the same load. [Construction debris](/construction-debris-removal) from a small addition or a torn-down shed can ride along when it is mixed, non-hazardous, and already on the ground. We are not a hazardous-waste contractor. Fuels, wet paint, and asbestos stay off the truck.",
       "Pricing follows volume and access, same as every other Junk Command page. Curbside Command starts at $99 when qualifying items are already outside. Full-service Command starts at $129 when we carry items out of a house, garage, or barn. Multi-building cleanouts may take more than one load. We say that up front from photos. You approve the price before we load.",
       "Addresses people call Smiths Creek are often on Smiths Creek Road, Range Road, or the grid west of Wadhams — a house, a garage, and at least one extra building. If your mail says Kimball Township but you tell neighbors you live in Smiths Creek, use this page. The [Kimball Township](/service-areas/kimball-township) page is the broader township stop. This one is for the 48074 community people actually name when they call.",
-      "We'll get you on the schedule quickly — often within a few days — when Smiths Creek fits a west-county route already leaving Port Huron. Call or text 810-242-0429 or use the free estimate form. Nearby we also serve [Port Huron](/service-areas/port-huron), [Marysville](/service-areas/marysville), and [Fort Gratiot](/service-areas/fort-gratiot).",
+      "We aim to offer same-day or next-day service whenever our schedule allows. Appointments are booked on a first-come, first-served basis. Call or text 810-242-0429 or use the free estimate form. Nearby we also serve [Port Huron](/service-areas/port-huron), [Marysville](/service-areas/marysville), and [Fort Gratiot](/service-areas/fort-gratiot).",
     ],
     localContext: {
       municipality:
@@ -565,7 +548,7 @@ export const BLUE_WATER_LOCATIONS: LocationPage[] = [
       "Jobs we actually do here include [furniture removal](/furniture-removal) through older doorways, [appliance removal](/appliance-removal) after a delivery crew leaves the old unit, [garage cleanouts](/garage-cleanout) before the stall has to become parking again, and [estate cleanouts](/estate-cleanout) when an inherited river house needs to be empty. Patio sets, cottage mattresses, and mixed household junk ride on the same load when they fit the truck. Light [construction debris](/construction-debris-removal) can come along after a small remodel if it is mixed, non-hazardous, and already on the property.",
       "Pricing is the same published model as the rest of the site. Curbside Command starts at $99 when qualifying items are already outside and ready to load. Full-service Command starts at $129 when we come inside and carry items out. Larger cottage or whole-house piles are quoted by how much space they take in the truck. Photos of the items, the stairs, and the parking get you a confirmed range. You approve the number before we load.",
       "Summer traffic on M-29 and the ferry-area blocks near Water Street change how we stage a truck. Tell us if the pickup is downtown versus west of the river corridor so we do not plan the wrong parking. We are not a Broadway storefront. We roll down from Port Huron, load, and leave the curb clean.",
-      "We'll get you on the schedule quickly — often within a few days — when Marine City fits that day’s river route. Call or text 810-242-0429 or use the free estimate form on this page. We also run [Port Huron](/service-areas/port-huron) and upriver stops on the same map.",
+      "We aim to offer same-day or next-day service whenever our schedule allows. Appointments are booked on a first-come, first-served basis. Call or text 810-242-0429 or use the free estimate form on this page. We also run [Port Huron](/service-areas/port-huron) and upriver stops on the same map.",
     ],
     localContext: {
       municipality:
@@ -618,7 +601,7 @@ export const BLUE_WATER_LOCATIONS: LocationPage[] = [
       {
         question: "How soon can you schedule Marine City?",
         answer:
-          "Marine City is on our river-town route south of Port Huron. Send photos and your timeline and we will confirm the soonest window. We'll confirm the soonest window from your photos — often within a few days.",
+          "Marine City is on our river-town route south of Port Huron. We aim to offer same-day or next-day service whenever our schedule allows. Appointments are booked on a first-come, first-served basis.",
       },
       {
         question: "Does Marine City pick up bulky appliances with regular trash?",
@@ -691,7 +674,7 @@ export const BLUE_WATER_LOCATIONS: LocationPage[] = [
         heading: "Canal lots, decks, and a truck that has to park",
         body: [
           "Algonac canal and riverfront homes often mean a deck, a narrow drive, and a long carry to M-29. Those details belong in the photos. We serve Algonac as a lower-river stop south of Marine City, not as a local shop.",
-          "Seasonal places and year-round houses use the same quote: volume plus access. We'll confirm the soonest window from your photos — often within a few days. You approve the price before we load.",
+          "Seasonal places and year-round houses use the same quote: volume plus access. We aim to offer same-day or next-day service whenever our schedule allows. Appointments are booked on a first-come, first-served basis. You approve the price before we load.",
         ],
       },
     ],
@@ -783,7 +766,7 @@ export const BLUE_WATER_LOCATIONS: LocationPage[] = [
         heading: "Downtown waterfront vs inland toward 23 Mile",
         body: [
           "Downtown New Baltimore along Washington Street and the waterfront streets toward Walter and Mary Burke Park have tight parking and longer carries from the water. Inland neighborhoods toward 23 Mile and I-94 look more like ordinary suburban Macomb. Tell us which when you send photos.",
-          "We schedule New Baltimore with Chesterfield as an Anchor Bay / northeastern Macomb route from Port Huron. We'll confirm the soonest window from your photos — often within a few days. You approve the price before we load.",
+          "We schedule New Baltimore with Chesterfield as an Anchor Bay / northeastern Macomb route from Port Huron. We aim to offer same-day or next-day service whenever our schedule allows. Appointments are booked on a first-come, first-served basis. You approve the price before we load.",
         ],
       },
     ],
@@ -838,7 +821,7 @@ export const BLUE_WATER_LOCATIONS: LocationPage[] = [
     localIntro: [
       "Chesterfield Charter Township is in eastern Macomb County. ZIP codes are 48047 and 48051. The township’s official site describes a waterfront community along Anchor Bay and Lake St. Clair, with retail concentrated around 23 Mile Road and Gratiot, and more options along Hall Road at I-94. Fire Station 3 is at 33991 23 Mile Road (48047); Fire Station 1 is at 26001 22 Mile Road (48051). Municipal offices are at 47275 Sugarbush Road (chesterfieldtwp.org).",
       "Anchor Bay shapes the southeastern part of the township — docks, marine businesses, and shoreline streets off Jefferson Avenue. Inland, 23 Mile Road (M-29 on the state trunk) and Gratiot are the corridors people use to describe a subdivision. Chesterfield is bordered north by Lenox Township and [New Haven](/service-areas/new-haven), east by Ira Township in St. Clair County and [New Baltimore](/service-areas/new-baltimore), south by Harrison Township, and west by Macomb Township.",
-      "Junk Command is based in Port Huron. Chesterfield is a scheduled northeastern Macomb stop with New Baltimore and Richmond — not a local shop on Gratiot. There is no Chesterfield office. We'll confirm the soonest window from your photos — often within a few days. Next available window on that route is the honest answer.",
+      "Junk Command is based in Port Huron. Chesterfield is a scheduled northeastern Macomb stop with New Baltimore and Richmond — not a local shop on Gratiot. There is no Chesterfield office. We aim to offer same-day or next-day service whenever our schedule allows. Appointments are booked on a first-come, first-served basis.",
       "Typical jobs: waterfront patio sets and garage tear-outs after a remodel, HOA-street furniture after a move, a refrigerator a delivery crew will not take, and estate contents. [Furniture removal](/furniture-removal) and [appliance removal](/appliance-removal) share a visit. Larger jobs are a [garage cleanout](/garage-cleanout), [property cleanout](/property-cleanout), or [estate cleanout](/estate-cleanout). A spa is [hot tub removal](/hot-tub-removal).",
       "Pricing is the published model: curbside from $99, full-service from $129, larger loads by volume, approved before we load. Nearby pages include [New Baltimore](/service-areas/new-baltimore), [Lenox & Ray Township](/service-areas/lenox-township), [Richmond](/service-areas/richmond), and [New Haven](/service-areas/new-haven).",
     ],

@@ -59,7 +59,7 @@ export const SOUTHERN_LAPEER_LOCATIONS: LocationPage[] = [
       {
         question: "How soon can you schedule Almont?",
         answer:
-          "Almont sits between our north Macomb and I-69 routes. We'll get you on the schedule quickly — often within a few days.",
+          "Almont sits between our north Macomb and I-69 routes. We aim to offer same-day or next-day service whenever our schedule allows. Appointments are booked on a first-come, first-served basis.",
       },
     ],
     images: buildLocationImages(
@@ -122,7 +122,7 @@ export const SOUTHERN_LAPEER_LOCATIONS: LocationPage[] = [
       {
         question: "How soon can you come to Dryden?",
         answer:
-          "Dryden fits our southern Lapeer routing. We'll get you on the schedule quickly — often within a few days.",
+          "Dryden fits our southern Lapeer routing. We aim to offer same-day or next-day service whenever our schedule allows. Appointments are booked on a first-come, first-served basis.",
       },
     ],
     images: buildLocationImages(
@@ -185,7 +185,7 @@ export const SOUTHERN_LAPEER_LOCATIONS: LocationPage[] = [
       {
         question: "How soon can you schedule Metamora?",
         answer:
-          "Metamora fits our southern Lapeer routing with Lapeer, Dryden, and Almont. We'll get you on the schedule quickly — often within a few days.",
+          "Metamora fits our southern Lapeer routing with Lapeer, Dryden, and Almont. We aim to offer same-day or next-day service whenever our schedule allows. Appointments are booked on a first-come, first-served basis.",
       },
     ],
     images: buildLocationImages(

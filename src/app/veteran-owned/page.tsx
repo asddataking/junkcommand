@@ -106,7 +106,8 @@ export default function VeteranOwnedPage() {
           </p>
           <p className="leading-relaxed text-muted">
             We are proud to serve St. Clair County and nearby communities with
-            fast scheduling when openings are available, volume-based pricing you
+            same-day or next-day service whenever our schedule allows —
+            appointments are first-come, first-served — volume-based pricing you
             see before we load, and a crew that treats your driveway and doorways
             with respect. That is what veteran-owned junk removal should feel
             like in the Blue Water Area.

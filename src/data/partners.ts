@@ -252,7 +252,7 @@ export const PARTNER_INDUSTRIES: PartnerIndustry[] = [
       {
         question: "How quickly can you clear a listing?",
         answer:
-          "Many jobs are scheduled within a few days. Rush windows are available when closings demand it — send photos early.",
+          "We aim to offer same-day or next-day service whenever our schedule allows. Appointments are booked on a first-come, first-served basis. Send photos early when a closing is on the calendar.",
       },
     ],
   },
@@ -439,7 +439,7 @@ export const PARTNER_INDUSTRIES: PartnerIndustry[] = [
       {
         question: "How quickly can you haul after a tear-out?",
         answer:
-          "We'll get you on the schedule quickly — often within a few days. Message us early with the address and photos and we will confirm the soonest window.",
+          "We aim to offer same-day or next-day service whenever our schedule allows. Appointments are booked on a first-come, first-served basis. Message us early with the address and photos.",
       },
     ],
   },

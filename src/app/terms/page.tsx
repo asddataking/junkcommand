@@ -188,6 +188,8 @@ export default function TermsPage() {
             SCHEDULING AND ACCESS
           </h2>
           <p>
+            We aim to offer same-day or next-day service whenever our schedule
+            allows. Appointments are booked on a first-come, first-served basis.
             Arrival windows are estimates and may shift due to weather, traffic,
             prior job duration, or emergencies. Arrival times are not
             guaranteed and depend on routing. You agree to provide reasonable

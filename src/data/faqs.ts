@@ -388,9 +388,9 @@ export function getFaqsByCategory(category: Faq["category"]): Faq[] {
 export const HOMEPAGE_FAQS: Faq[] = [
   {
     id: "home-scheduling",
-    question: "How quickly can you schedule junk removal?",
+    question: "Do you offer same-day junk removal?",
     answer:
-      "We'll get you on the schedule quickly — often within a few days. Call or text 810-242-0429 with photos and your address and we will confirm the soonest window. Timing is never guaranteed until we lock it in. Local Blue Water Area jobs usually move fastest.",
+      "We aim to offer same-day or next-day service whenever our schedule allows. Appointments are booked on a first-come, first-served basis. Call or text 810-242-0429 with photos and your address. Local Blue Water Area jobs usually move fastest.",
     category: "scheduling",
   },
   {
