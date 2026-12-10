@@ -64,7 +64,7 @@ export const NORTH_MACOMB_LOCATIONS: LocationPage[] = [
         heading: "One small city, two counties",
         body: [
           "Memphis sits on the Macomb and St. Clair County line along M-19 north of Richmond. Village streets and nearby rural roads are the same stop for us. Tell us about a long driveway, an outbuilding, or tight stairs.",
-          "We schedule Memphis with Richmond and New Haven. We do not promise same-day service. You approve the price before we load.",
+          "We schedule Memphis with Richmond and New Haven. We'll confirm the soonest window from your photos — often within a few days. You approve the price before we load.",
         ],
       },
     ],
@@ -161,7 +161,7 @@ export const NORTH_MACOMB_LOCATIONS: LocationPage[] = [
         heading: "Mostly Macomb, a sliver of St. Clair",
         body: [
           "Richmond sits mostly in Macomb County with a small portion in St. Clair County. M-19 (Main Street) and Gratiot Avenue are the corridors. Downtown, nearby neighborhoods, and rural roads toward the county line all show up. Parking or a long carry belongs in the photos.",
-          "We schedule Richmond with Memphis, New Haven, and Armada. We do not promise same-day service. You approve the price before we load.",
+          "We schedule Richmond with Memphis, New Haven, and Armada. We'll confirm the soonest window from your photos — often within a few days. You approve the price before we load.",
         ],
       },
     ],
@@ -216,7 +216,7 @@ export const NORTH_MACOMB_LOCATIONS: LocationPage[] = [
     localIntro: [
       "Armada is both a village and a surrounding township in northern Macomb County (ZIP 48005). The village is compact. A few minutes out, lots open into outbuildings, farm-adjacent properties, and long drives. Main Street, Armada Ridge Road, and 32 Mile Road are the names people use when they describe parking. Include whether the address is in the village or the township so we plan the truck correctly.",
       "The Armada Fair is a real local landmark: the Armada Agricultural Society operates the fairgrounds at 74280 Fair Street, Armada, MI 48005 (armadafair.org). Fair week is an August tradition. We mention it because village parking and road congestion change that week — not because we work the fairgrounds. If your pickup is near Fair Street during fair week, say so in the estimate request so we can plan around it.",
-      "Junk Command is based in Port Huron. We schedule Armada with [Richmond](/service-areas/richmond), [Romeo](/service-areas/romeo), and [Memphis](/service-areas/memphis) as a north Macomb route. There is no Armada storefront. We do not promise same-day service.",
+      "Junk Command is based in Port Huron. We schedule Armada with [Richmond](/service-areas/richmond), [Romeo](/service-areas/romeo), and [Memphis](/service-areas/memphis) as a north Macomb route. There is no Armada storefront. We'll confirm the soonest window from your photos — often within a few days.",
       "The work is mixed: a living-room sofa on a village stair, a packed garage, a barn corner of furniture, appliances left after a delivery, or an inherited house plus a shed. [Furniture removal](/furniture-removal) and [appliance removal](/appliance-removal) share a visit. Larger jobs are a [garage cleanout](/garage-cleanout), [property cleanout](/property-cleanout), or [estate cleanout](/estate-cleanout). Light [construction debris](/construction-debris-removal) can ride along when it is mixed and non-hazardous.",
       "Pricing is the published model: curbside from $99, full-service from $129, larger loads by volume, approved before we load. Nearby pages include Richmond, Romeo, Memphis, and [New Haven](/service-areas/new-haven).",
     ],
@@ -279,9 +279,9 @@ export const NORTH_MACOMB_LOCATIONS: LocationPage[] = [
           "Volume and access set the price. Curbside Command starts at $99. Full-service Command starts at $129. A barn-plus-house job is quoted from photos of each area.",
       },
       {
-        question: "Do you offer same-day junk removal in Armada?",
+        question: "How soon can you schedule Armada?",
         answer:
-          "No. Armada is a scheduled north Macomb stop from Port Huron. We confirm the next available window from your photos.",
+          "Armada is a scheduled north Macomb stop from Port Huron. We'll get you on the schedule quickly — often within a few days. We confirm the next available window from your photos.",
       },
       {
         question: "How do I get a quote?",
@@ -314,7 +314,7 @@ export const NORTH_MACOMB_LOCATIONS: LocationPage[] = [
       "The work is careful village work plus larger lots outside town. Historic homes, finished interiors, and businesses that cannot have a messy pile on Main Street are common. Estate furniture, basement boxes, garage overflow, patio sets after a downsizing, and leftover remodel debris from a shop are the usual loads. [Furniture removal](/furniture-removal) and [appliance removal](/appliance-removal) overlap on almost every visit. A [garage cleanout](/garage-cleanout) is often what people book first. An [estate cleanout](/estate-cleanout) is the right call when the whole house has to be empty.",
       "Richmond-area jobs that used to live on a thin template now land on this page or on [Marysville](/service-areas/marysville), depending on which town is closer to the address. If you are in Romeo proper, use this page. Pricing is the published model: curbside from $99 when qualifying items are already outside, full-service from $129 when we carry items out. Larger village or whole-house piles are quoted by volume from photos. You approve the number before we load.",
       "Romeo’s village core is walkable and historic; a few minutes out you are on orchard and acreage roads where a packed barn or a detached garage is the real job. We do not keep a crew sitting on Main Street. We schedule Romeo with other north Macomb and Richmond-area stops so the drive from Port Huron is used, not wasted. Tight village parking, older trim, and a long gravel carry outside town are the three things photos should show. We take the household side — furniture, appliances, boxed clutter, non-hazardous debris. Farm chemicals stay off the truck.",
-      "Same-day is not something we promise at this distance. Next available window on a north Macomb route is the honest answer. Call or text 810-242-0429 or use the free estimate form. Indexed neighbors include [Marysville](/service-areas/marysville), [Imlay City](/service-areas/imlay-city) up M-53, [Lapeer](/service-areas/lapeer), and [Port Huron](/service-areas/port-huron).",
+      "We'll get you on the schedule quickly — often within a few days. Next available window on a north Macomb route is the honest answer. Call or text 810-242-0429 or use the free estimate form. Indexed neighbors include [Marysville](/service-areas/marysville), [Imlay City](/service-areas/imlay-city) up M-53, [Lapeer](/service-areas/lapeer), and [Port Huron](/service-areas/port-huron).",
     ],
     localContext: {
       municipality: "Village of Romeo, Macomb County (ZIP 48065) — not St. Clair County.",
@@ -341,7 +341,7 @@ export const NORTH_MACOMB_LOCATIONS: LocationPage[] = [
       {
         question: "How far is Romeo from Port Huron?",
         answer:
-          "About 40 to 50 minutes southwest in ordinary traffic. Romeo is on our north Macomb / Richmond-area corridor. Same-day service is not guaranteed at this distance.",
+          "About 40 to 50 minutes southwest in ordinary traffic. Romeo is on our north Macomb / Richmond-area corridor. We'll confirm the soonest window from your photos — often within a few days.",
       },
       {
         question: "Can you work in the historic village with limited parking?",
@@ -366,7 +366,7 @@ export const NORTH_MACOMB_LOCATIONS: LocationPage[] = [
       {
         question: "How do I get an estimate?",
         answer:
-          "Use the free estimate form on this page or text photos to 810-242-0429. Include parking notes for village streets. Romeo is a scheduled north Macomb stop from Port Huron, not a same-day promise.",
+          "Use the free estimate form on this page or text photos to 810-242-0429. Include parking notes for village streets. Romeo is a scheduled north Macomb stop from Port Huron. We'll confirm the soonest window from your photos — often within a few days.",
       },
       {
         question: "Does the Village of Romeo pick up bulk junk?",

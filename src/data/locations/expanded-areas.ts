@@ -14,7 +14,7 @@ const FEATURED = [
 /**
  * New indexed city pages (Clinton Township, Burton, Grand Blanc, Port Sanilac).
  * Copy is limited to verifiable geography and the site's published service model.
- * No past-job claims, no same-day promises, no invented landmarks or stats.
+ * No past-job claims, no guaranteed timeframes, no invented landmarks or stats.
  */
 export const EXPANDED_AREA_LOCATIONS: LocationPage[] = [
   {
@@ -70,7 +70,7 @@ export const EXPANDED_AREA_LOCATIONS: LocationPage[] = [
         heading: "Condos, apartments, and Hall Road access",
         body: [
           "Clinton Township housing includes single-family streets and a large share of condo and apartment communities. Upper-floor units need the floor, elevator or stairs, and any building loading rule in the photo request. Groesbeck, Gratiot, and Hall Road (M-59) are the corridors people use to describe parking. We stage neatly. We do not occupy a dock the association does not allow.",
-          "This is western-central Macomb, farther from Port Huron than Richmond or New Baltimore. We schedule it on a Macomb route. We do not promise same-day service.",
+          "This is western-central Macomb, farther from Port Huron than Richmond or New Baltimore. We schedule it on a Macomb route. We'll confirm the soonest window from your photos — often within a few days.",
         ],
       },
     ],
@@ -147,7 +147,7 @@ export const EXPANDED_AREA_LOCATIONS: LocationPage[] = [
       {
         heading: "A westbound I-69 stop from Port Huron",
         body: [
-          "Burton is a Genesee County city next to Flint, not a Blue Water neighborhood. We plan the visit from photos and confirm a window that fits a westbound route past [Lapeer](/service-areas/lapeer) and [Imlay City](/service-areas/imlay-city). We do not promise same-day service at this distance.",
+          "Burton is a Genesee County city next to Flint, not a Blue Water neighborhood. We plan the visit from photos and confirm a window that fits a westbound route past [Lapeer](/service-areas/lapeer) and [Imlay City](/service-areas/imlay-city). We'll confirm the soonest window from your photos — often within a few days.",
           "Tell us the nearest I-69 exit or cross streets. Commercial corridors and residential streets have different truck parking. You approve the price before we load.",
         ],
       },
@@ -222,7 +222,7 @@ export const EXPANDED_AREA_LOCATIONS: LocationPage[] = [
         heading: "City vs Grand Blanc Township",
         body: [
           "The City of Grand Blanc and Grand Blanc Township are separate municipalities. The address line is not enough if you skip which one. Tell us city or township when you send photos so we plan the stop correctly.",
-          "This is a scheduled western service-area visit from Port Huron, grouped with Burton on an I-75 / I-69 map — not a local Grand Blanc shop. We do not promise same-day service.",
+          "This is a scheduled western service-area visit from Port Huron, grouped with Burton on an I-75 / I-69 map — not a local Grand Blanc shop. We'll confirm the soonest window from your photos — often within a few days.",
         ],
       },
     ],
@@ -295,7 +295,7 @@ export const EXPANDED_AREA_LOCATIONS: LocationPage[] = [
       {
         heading: "Harbor village, not a dump run you do yourself",
         body: [
-          "Port Sanilac is a small Lake Huron village. Harbor streets, M-25 parking, and a shed behind a seasonal house are the access problems. We come north from Port Huron on the lakeshore route with Lexington. We do not promise same-day service.",
+          "Port Sanilac is a small Lake Huron village. Harbor streets, M-25 parking, and a shed behind a seasonal house are the access problems. We come north from Port Huron on the lakeshore route with Lexington. We'll confirm the soonest window from your photos — often within a few days.",
           "Cottage furniture plus a garage is usually one visit when the photos show both. Tell us about a long carry from a porch or a tight village street.",
         ],
       },

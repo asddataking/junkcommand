@@ -387,10 +387,10 @@ export function getFaqsByCategory(category: Faq["category"]): Faq[] {
 /** Homepage-visible FAQ set — keep in sync with FAQPage schema in layout.tsx */
 export const HOMEPAGE_FAQS: Faq[] = [
   {
-    id: "home-same-day",
-    question: "Do you offer same day junk removal?",
+    id: "home-scheduling",
+    question: "How quickly can you schedule junk removal?",
     answer:
-      "Same-day Port Huron junk removal is often available when our route has an opening. Call or text 810-242-0429 with photos and your address — we will tell you the soonest confirmed window. Timing is never guaranteed until we lock it in, but local Blue Water Area jobs usually move fastest.",
+      "We'll get you on the schedule quickly — often within a few days. Call or text 810-242-0429 with photos and your address and we will confirm the soonest window. Timing is never guaranteed until we lock it in. Local Blue Water Area jobs usually move fastest.",
     category: "scheduling",
   },
   {

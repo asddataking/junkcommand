@@ -437,9 +437,9 @@ export const PARTNER_INDUSTRIES: PartnerIndustry[] = [
           "Yes. Flooring tear-out debris is a regular construction debris job for our crew.",
       },
       {
-        question: "Can you haul the same day as tear-out?",
+        question: "How quickly can you haul after a tear-out?",
         answer:
-          "When the schedule allows. Message us early with address and photos for same-day windows.",
+          "We'll get you on the schedule quickly — often within a few days. Message us early with the address and photos and we will confirm the soonest window.",
       },
     ],
   },

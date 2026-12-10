@@ -92,8 +92,9 @@ export default function ContactPage() {
           </p>
           <p className="mt-4 max-w-2xl text-muted">
             Hours are Monday through Saturday, 8:00 AM to 6:00 PM. Sunday is
-            closed. Same-day or next-day windows may be available when the job
-            fits a route already moving through the Blue Water Area. If you want
+            closed. We'll get you on the schedule quickly — often within a few
+            days — when the job fits a route already moving through the Blue
+            Water Area. If you want
             to work on the crew instead of booking a haul, see{" "}
             <a href="/work-with-junk-command" className="text-bright hover:text-white">
               Work With Junk Command

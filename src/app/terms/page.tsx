@@ -189,8 +189,8 @@ export default function TermsPage() {
           </h2>
           <p>
             Arrival windows are estimates and may shift due to weather, traffic,
-            prior job duration, or emergencies. Same-day service is not
-            guaranteed and depends on routing. You agree to provide reasonable
+            prior job duration, or emergencies. Arrival times are not
+            guaranteed and depend on routing. You agree to provide reasonable
             access to the items and parking as needed for safe loading.
           </p>
         </section>

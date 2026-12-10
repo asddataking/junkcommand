@@ -62,7 +62,7 @@ export function HomepageIndexSections() {
               garage overflow, hot tubs, and mixed construction debris that is
               not hazardous. What we do not haul is fuel, wet paint, asbestos,
               propane tanks, and medical waste. If you are unsure, send a photo.
-              Same-day or next-day windows may be available when the job fits a
+              We'll get you on the schedule quickly — often within a few days — when the job fits a
               route already moving through town.
             </p>
             <p>
