@@ -269,11 +269,6 @@ export const BLUE_WATER_LOCATIONS: LocationPage[] = [
         answer:
           "Use the free estimate form on this page or text photos to 810-242-0429. Include access notes if items are in a basement or tight garage.",
       },
-      {
-        question: "Does Marysville pick up bulky items with city trash?",
-        answer:
-          "Yes — the City of Marysville collects bulky items with regular residential trash when they are at the curb and follow city rules. Construction materials and large indoor piles are not a city-cart job. Confirm current rules with Marysville Public Services, or send photos if you want Junk Command to carry it out.",
-      },
     ],
     images: buildLocationImages(
       "Marysville",
